@@ -2553,6 +2553,32 @@
   }
  },
  {
+  "id": "roberts1997history",
+  "type": "book",
+  "note": "Roberts, Richard C., and Richard W. Sadler. A History of Weber County. Utah Centennial County History Series. Salt Lake City: Utah State Historical Society and Weber County Commission, 1997. The Morrisite episode at pp. 168–70 is a summary from secondary sources; its casualty count (“six Morrisites—two men and four women”) differs from the eyewitness accounts. Useful for South Weber and Uintah: the 1855 county boundary at Kington’s fort (p. 6), the fort’s location (p. 59), the bishops of South Weber (pp. 167–68) and the names East Weber, Easton and Deseret for Uintah (p. 167).",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Roberts",
+    "given": "Richard C."
+   },
+   {
+    "family": "Sadler",
+    "given": "Richard W."
+   }
+  ],
+  "title": "A History of Weber County",
+  "publisher": "Utah State Historical Society and Weber County Commission",
+  "publisher-place": "Utah Centennial County History Series. Salt Lake City",
+  "issued": {
+   "date-parts": [
+    [
+     1997
+    ]
+   ]
+  }
+ },
+ {
   "id": "shupe1930caribou",
   "type": "book",
   "note": "Shupe, Verna Irene. Caribou County Chronology. Colorado Springs, CO: Print Craft Press, [1930]. Soda Springs from 1863, with an early list of the Morrisite families who came with Connor (p. 13). HathiTrust (full view)",
