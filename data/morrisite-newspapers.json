@@ -978,6 +978,25 @@
   "URL": "https://washingtondigitalnewspapers.org/?a=d&d=WALLAWALLASTATE18810101.1.2"
  },
  {
+  "id": "ogdenherald18830417",
+  "type": "article-newspaper",
+  "title": "Elder William Kendell. Another Valiant Veteran of Truth Laid to Rest from His Earthly Labors",
+  "note": "Ogden Herald, April 17, 1883, p. 3. “Elder William Kendell. Another Valiant Veteran of Truth Laid to Rest from His Earthly Labors.” Letter of Samuel Dye, Uintah Ward, Weber Stake, April 16, 1883. The funeral at Uintah of William Kendell, one of the six founding members of Morris’s church, conducted by the acting bishop, with Bishop David Cook of South Weber and Elder Job Pingree among the speakers. Dye says that in his death “the Church was losing one more of those that had borne the burden and heat of the day.” The life sketch passes over the Morrisite years: Kendell moved from South Weber to Uintah “early in the spring of the year 1862.” Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Ogden Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1883,
+     4,
+     17
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.lib.utah.edu/details?id=7178697"
+ },
+ {
   "id": "saltlakedemocrat18851124",
   "type": "article-newspaper",
   "title": "Their Destiny",
@@ -1072,6 +1091,26 @@
   },
   "page": "12",
   "URL": "https://newspapers.lib.utah.edu/details?id=2722950"
+ },
+ {
+  "id": "daviscountyclipper19000309",
+  "type": "article-newspaper",
+  "title": "Funeral of Grandma Kendell",
+  "note": "Davis County Clipper (Bountiful), March 9, 1900, p. 4. “Funeral of Grandma Kendell.” Signed G. W. Kendell. The funeral at Uintah of Joanna Kendell, William Kendell’s widow, conducted by Bishop Alma Keyes, with the Uintah Ward choir. “Sister Kendell died in full faith in the gospel and with hopes of a glorious hereafter.” Like her husband’s, the life sketch does not mention Morris; it dates the move from South Weber to Uintah to the spring of 1861. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Davis County Clipper",
+  "publisher-place": "Bountiful",
+  "issued": {
+   "date-parts": [
+    [
+     1900,
+     3,
+     9
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://newspapers.lib.utah.edu/details?id=1125915"
  },
  {
   "id": "newnorthwest18800416",
