@@ -1073,6 +1073,26 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=10960446"
  },
  {
+  "id": "dailynonpareil18980506",
+  "type": "article-newspaper",
+  "title": "James Mather",
+  "note": "Daily Nonpareil (Council Bluffs, Iowa), May 6, 1898, p. 2. “James Mather.” Obituary. The death at Council Bluffs of James Mather, called as a Morrisite apostle in 1861, aged 72; born in Scotland, he had lived in the city only about five years. Names no church and does not mention Utah. See John O. Mather’s page. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Daily Nonpareil",
+  "publisher-place": "Council Bluffs, Iowa",
+  "issued": {
+   "date-parts": [
+    [
+     1898,
+     5,
+     6
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.newspapers.com/image/959213134/"
+ },
+ {
   "id": "deseretweekly18980226",
   "type": "article-newspaper",
   "title": "Among Scattered Israel",
@@ -1706,6 +1726,64 @@
   },
   "page": "6",
   "URL": "https://trove.nla.gov.au/newspaper/article/206482947"
+ },
+ {
+  "id": "daviscountyclipper19090129",
+  "type": "article-newspaper",
+  "title": "Deaths and Funerals",
+  "note": "Davis County Clipper (Bountiful), January 29, 1909, p. 1. “Deaths and Funerals”: “William Jones of South Weber, a Prominent Figure in Early History of the County Passes Away.” “The deceased was in the Morrisite trouble. He was a member of that sect for a while, but since has stood by himself and never again joined any religious denomination.” See William J. Jones. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Davis County Clipper",
+  "publisher-place": "Bountiful",
+  "issued": {
+   "date-parts": [
+    [
+     1909,
+     1,
+     29
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://newspapers.lib.utah.edu/details?id=1152604"
+ },
+ {
+  "id": "saltlakeheraldrepubl19100119",
+  "type": "article-newspaper",
+  "title": "Last Rites Are Said",
+  "note": "Salt Lake Herald-Republican, January 19, 1910, p. 3. “Last Rites Are Said.” The funeral of the former Morrisite apostle John O. Mather at his home in Salt Lake City, conducted by the minister of the First Congregational Church, to which his daughters belonged. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Salt Lake Herald-Republican",
+  "issued": {
+   "date-parts": [
+    [
+     1910,
+     1,
+     19
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.lib.utah.edu/details?id=10466726"
+ },
+ {
+  "id": "saltlaketelegram19111025",
+  "type": "article-newspaper",
+  "title": "Robert Mather Well Known in Salt Lake",
+  "note": "Salt Lake Telegram, October 25, 1911, p. 3. “Robert Mather Well Known in Salt Lake.” On the death of Robert Mather, chairman of Westinghouse Electric and former president of the Rock Island railroad, a native of Salt Lake City and “a son of James Mather and a nephew of John O. Mather,” both on the roll; he “went to Illinois with his mother when he was 4 years old.” Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Salt Lake Telegram",
+  "issued": {
+   "date-parts": [
+    [
+     1911,
+     10,
+     25
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.lib.utah.edu/details?id=15940066"
  },
  {
   "id": "anacondastandard19150705",
