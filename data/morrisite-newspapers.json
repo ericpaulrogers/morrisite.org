@@ -1748,6 +1748,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=1152604"
  },
  {
+  "id": "desereteveningnews19100104",
+  "type": "article-newspaper",
+  "title": "Death of John Cook",
+  "note": "Deseret Evening News, January 4, 1910, p. 12. “Death of John Cook.” The death of the Morrisite apostle John Cook, “one of the 1849 pioneers,” at his son’s home in Salt Lake City. It says he had lived in Salt Lake “ever since” and passes over South Weber; two of his children were then at Sheridan, Nevada, in the Carson Valley. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Deseret Evening News",
+  "issued": {
+   "date-parts": [
+    [
+     1910,
+     1,
+     4
+    ]
+   ]
+  },
+  "page": "12",
+  "URL": "https://newspapers.lib.utah.edu/details?id=2540471"
+ },
+ {
   "id": "saltlakeheraldrepubl19100119",
   "type": "article-newspaper",
   "title": "Last Rites Are Said",
