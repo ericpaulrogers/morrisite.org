@@ -1748,6 +1748,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=1152604"
  },
  {
+  "id": "ogdensun19090209",
+  "type": "article-newspaper",
+  "title": "James Harbertson",
+  "note": "Ogden Sun, February 9, 1909, p. 6. “James Harbertson.” The funeral of James Harbertson at the South Weber meeting house, “Bishop Geo. Kendall presiding,” two weeks after William J. Jones’s: George W. Kendell, son of the early Morrisite William Kendell, was the sitting bishop of South Weber. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Ogden Sun",
+  "issued": {
+   "date-parts": [
+    [
+     1909,
+     2,
+     9
+    ]
+   ]
+  },
+  "page": "6",
+  "URL": "https://newspapers.lib.utah.edu/details?id=30988276"
+ },
+ {
   "id": "desereteveningnews19100104",
   "type": "article-newspaper",
   "title": "Death of John Cook",
@@ -2013,6 +2032,44 @@
   },
   "page": "1",
   "URL": "https://www.newspapers.com/image/890059657/"
+ },
+ {
+  "id": "saltlaketribune19241026",
+  "type": "article-newspaper",
+  "title": "George W. Kendell Dies at Home in South Weber",
+  "note": "Salt Lake Tribune, October 26, 1924, p. 8. “George W. Kendell Dies at Home in South Weber.” George W. Kendell, son of the early Morrisite William Kendell, “was for twenty-three years bishop of the L. D. S. ward” at South Weber. The notice does not mention Morris. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Salt Lake Tribune",
+  "issued": {
+   "date-parts": [
+    [
+     1924,
+     10,
+     26
+    ]
+   ]
+  },
+  "page": "8",
+  "URL": "https://newspapers.lib.utah.edu/details?id=24408907"
+ },
+ {
+  "id": "ogdenstandardexamine19480108",
+  "type": "article-newspaper",
+  "title": "Pioneer Resident of Uintah Dead",
+  "note": "Ogden Standard-Examiner, January 8, 1948, p. 8. “Pioneer Resident of Uintah Dead.” Obituary of Timothy Kendell, son of the early Morrisite William Kendell, born in 1861 at “what was known at the time as Kingston’s Fort”: “an authority on the causes and events leading up to the conflict of the Morrisite movement,” and author of a history of Uintah printed as a booklet. It does not say his father was a Morrisite. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Ogden Standard-Examiner",
+  "issued": {
+   "date-parts": [
+    [
+     1948,
+     1,
+     8
+    ]
+   ]
+  },
+  "page": "8",
+  "URL": "https://newspapers.lib.utah.edu/details?id=30880318"
  },
  {
   "id": "renogazettejournal19331012",
