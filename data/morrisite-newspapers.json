@@ -2288,6 +2288,26 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=30921579"
  },
  {
+  "id": "sunchronicle19551006",
+  "type": "article-newspaper",
+  "title": "Community Portraits",
+  "note": "Sun Chronicle (Roy), October 6, 1955, p. 1. “Community Portraits”: Mrs. Emma Prophet Bambrough. A profile of South Weber’s longest resident (born 1872), daughter of Parley P. Prophet and Ann Brooks. She remembers helping to feed and care for an old “Marsite” who lived in a small cabin in the corner of her yard, on the old fort square, waiting “for the Savior to come and get him”: almost certainly Joseph Warner. The clipping was shared by Richard Schoenfeld, her great-great-grandson. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
+  "keyword": "Recent retellings, 1951 to the present",
+  "container-title": "Sun Chronicle",
+  "publisher-place": "Roy",
+  "issued": {
+   "date-parts": [
+    [
+     1955,
+     10,
+     6
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://www.newspapers.com/image/638047791/"
+ },
+ {
   "id": "sunchronicle19560607",
   "type": "article-newspaper",
   "title": "Story of the Morrisite War",
