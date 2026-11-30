@@ -210,6 +210,28 @@
   }
  },
  {
+  "id": "dove1891pearls",
+  "type": "book",
+  "note": "Dove, George S. Pearls; or, Selected Paragraphs from the Revelations of Jesus Christ given through Joseph Morris. San Francisco: J. A. Dove & Co., 1891. Cited by Holzapfel, “The Flight of the Doves,” p. 218 n. 49; a copy has not yet been located for this guide.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Dove",
+    "given": "George S."
+   }
+  ],
+  "title": "Pearls; or, Selected Paragraphs from the Revelations of Jesus Christ given through Joseph Morris",
+  "publisher": "J. A. Dove & Co.",
+  "publisher-place": "San Francisco",
+  "issued": {
+   "date-parts": [
+    [
+     1891
+    ]
+   ]
+  }
+ },
+ {
   "id": "dove1892few",
   "type": "book",
   "note": "Dove, James. A Few Items in the History of the Morrisites. San Francisco: Church of the Firstborn, [1892]. 20 pp. A printed copy is in the Church History Library, MS 31876, folder “Letters to Andrew Hendrickson, 1892.”",
@@ -232,6 +254,66 @@
   }
  },
  {
+  "id": "dove1884present",
+  "type": "book",
+  "note": "Dove, James. Present Knowledge and Past Revealments Combined. San Francisco, n.d. (before 1884). Named in Dove, A Few Items, p. 6; not located.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Dove",
+    "given": "James"
+   }
+  ],
+  "title": "Present Knowledge and Past Revealments Combined",
+  "issued": {
+   "date-parts": [
+    [
+     1884
+    ]
+   ]
+  }
+ },
+ {
+  "id": "dove1893man",
+  "type": "book",
+  "note": "Dove, James. “The Man of Sin in the Old and New Church.” San Francisco: Dove & Taylor, printers, 1893. Cited by Holzapfel, p. 215 n. 17; not located.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Dove",
+    "given": "James"
+   }
+  ],
+  "title": "The Man of Sin in the Old and New Church",
+  "issued": {
+   "date-parts": [
+    [
+     1893
+    ]
+   ]
+  }
+ },
+ {
+  "id": "dove1891treatise",
+  "type": "book",
+  "note": "Dove, James. A Treatise on the Priesthood, by Spiritual Birthright; Reprobation and Election. San Francisco: Dove and Taylor, printers, 1891. Cited by Holzapfel, p. 218 n. 50; not located.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Dove",
+    "given": "James"
+   }
+  ],
+  "title": "A Treatise on the Priesthood, by Spiritual Birthright; Reprobation and Election",
+  "issued": {
+   "date-parts": [
+    [
+     1891
+    ]
+   ]
+  }
+ },
+ {
   "id": "dove1892treatise",
   "type": "book",
   "note": "Dove, James. A Treatise on Re-Incarnation or Re-Embodiment. San Francisco, 1892. Reprinted in Kirk Watson, ed., The Morrisites: Writings and Revelations (2026), pp. 208–64.",
@@ -247,6 +329,26 @@
    "date-parts": [
     [
      1892
+    ]
+   ]
+  }
+ },
+ {
+  "id": "dove1891resurrection",
+  "type": "book",
+  "note": "Dove, James A. The Resurrection by Regeneration Compared with a Resurrection from the Grave. San Francisco: J. A. Dove, printer, 1891. Cited by Holzapfel, p. 219 n. 62; not located.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Dove",
+    "given": "James A."
+   }
+  ],
+  "title": "The Resurrection by Regeneration Compared with a Resurrection from the Grave",
+  "issued": {
+   "date-parts": [
+    [
+     1891
     ]
    ]
   }
@@ -1643,6 +1745,26 @@
    "date-parts": [
     [
      2008
+    ]
+   ]
+  }
+ },
+ {
+  "id": "allphin2017tell",
+  "type": "article-journal",
+  "note": "Allphin, Jolene S. Tell My Story, Too: A Collection of Biographical Sketches of Mormon Pioneers and Rescuers of the Willie Handcart, Martin Handcart, Hodgett Wagon, and Hunt Wagon Companies of 1856. 8th ed., PDF ed., 2017. The sketch of John Henry Latey (pp. 353–54) quotes John Bond’s account of a “George H. Dove” carrying the weak across the North Platte.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Allphin",
+    "given": "Jolene S."
+   }
+  ],
+  "title": "Tell My Story, Too: A Collection of Biographical Sketches of Mormon Pioneers and Rescuers of the Willie Handcart, Martin Handcart, Hodgett Wagon, and Hunt Wagon Companies of 1856",
+  "issued": {
+   "date-parts": [
+    [
+     2017
     ]
    ]
   }

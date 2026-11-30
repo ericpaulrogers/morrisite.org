@@ -106,6 +106,17 @@ ID  - dove1879voice
 ER  - 
 
 TY  - BOOK
+AU  - Dove, George S.
+TI  - Pearls; or, Selected Paragraphs from the Revelations of Jesus Christ given through Joseph Morris
+PB  - J. A. Dove & Co.
+CY  - San Francisco
+PY  - 1891
+KW  - Primary texts
+N1  - Dove, George S. Pearls; or, Selected Paragraphs from the Revelations of Jesus Christ given through Joseph Morris. San Francisco: J. A. Dove & Co., 1891. Cited by Holzapfel, “The Flight of the Doves,” p. 218 n. 49; a copy has not yet been located for this guide.
+ID  - dove1891pearls
+ER  - 
+
+TY  - BOOK
 AU  - Dove, James
 TI  - A Few Items in the History of the Morrisites
 PB  - Church of the Firstborn
@@ -118,11 +129,47 @@ ER  -
 
 TY  - BOOK
 AU  - Dove, James
+TI  - Present Knowledge and Past Revealments Combined
+PY  - 1884
+KW  - Primary texts
+N1  - Dove, James. Present Knowledge and Past Revealments Combined. San Francisco, n.d. (before 1884). Named in Dove, A Few Items, p. 6; not located.
+ID  - dove1884present
+ER  - 
+
+TY  - BOOK
+AU  - Dove, James
+TI  - The Man of Sin in the Old and New Church
+PY  - 1893
+KW  - Primary texts
+N1  - Dove, James. “The Man of Sin in the Old and New Church.” San Francisco: Dove & Taylor, printers, 1893. Cited by Holzapfel, p. 215 n. 17; not located.
+ID  - dove1893man
+ER  - 
+
+TY  - BOOK
+AU  - Dove, James
+TI  - A Treatise on the Priesthood, by Spiritual Birthright; Reprobation and Election
+PY  - 1891
+KW  - Primary texts
+N1  - Dove, James. A Treatise on the Priesthood, by Spiritual Birthright; Reprobation and Election. San Francisco: Dove and Taylor, printers, 1891. Cited by Holzapfel, p. 218 n. 50; not located.
+ID  - dove1891treatise
+ER  - 
+
+TY  - BOOK
+AU  - Dove, James
 TI  - A Treatise on Re-Incarnation or Re-Embodiment
 PY  - 1892
 KW  - Primary texts
 N1  - Dove, James. A Treatise on Re-Incarnation or Re-Embodiment. San Francisco, 1892. Reprinted in Kirk Watson, ed., The Morrisites: Writings and Revelations (2026), pp. 208–64.
 ID  - dove1892treatise
+ER  - 
+
+TY  - BOOK
+AU  - Dove, James A.
+TI  - The Resurrection by Regeneration Compared with a Resurrection from the Grave
+PY  - 1891
+KW  - Primary texts
+N1  - Dove, James A. The Resurrection by Regeneration Compared with a Resurrection from the Grave. San Francisco: J. A. Dove, printer, 1891. Cited by Holzapfel, p. 219 n. 62; not located.
+ID  - dove1891resurrection
 ER  - 
 
 TY  - BOOK
@@ -826,6 +873,15 @@ UR  - https://issuu.com/utah10/docs/uhq_volume76_2008_number3
 KW  - Articles and papers
 N1  - Holley, Val. “Slouching Towards Slaterville: Joseph Morris’s Wide Swath in Weber County.” Utah Historical Quarterly 76, no. 3 (Summer 2008): 247–64. Names eleven Slaterville and Marriott men among the prisoners of June 1862. Issuu
 ID  - holley2008slouching
+ER  - 
+
+TY  - JOUR
+AU  - Allphin, Jolene S.
+TI  - Tell My Story, Too: A Collection of Biographical Sketches of Mormon Pioneers and Rescuers of the Willie Handcart, Martin Handcart, Hodgett Wagon, and Hunt Wagon Companies of 1856
+PY  - 2017
+KW  - Articles and papers
+N1  - Allphin, Jolene S. Tell My Story, Too: A Collection of Biographical Sketches of Mormon Pioneers and Rescuers of the Willie Handcart, Martin Handcart, Hodgett Wagon, and Hunt Wagon Companies of 1856. 8th ed., PDF ed., 2017. The sketch of John Henry Latey (pp. 353–54) quotes John Bond’s account of a “George H. Dove” carrying the weak across the North Platte.
+ID  - allphin2017tell
 ER  - 
 
 TY  - CHAP
