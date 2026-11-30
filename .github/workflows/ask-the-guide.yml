@@ -23,13 +23,13 @@ jobs:
       - name: Check setup
         if: env.READY != 'true'
         run: echo "Ask the guide is not set up yet (one or more repository secrets missing). Nothing was deployed." | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         if: env.READY == 'true'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         if: env.READY == 'true'
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         if: env.READY == 'true'
         with:
           node-version: "22"
@@ -47,8 +47,9 @@ jobs:
       - name: Deploy to Cloudflare
         id: deploy
         if: env.READY == 'true'
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@v4
         with:
+          wranglerVersion: "4"
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: _ask
