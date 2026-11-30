@@ -961,6 +961,26 @@
   }
  },
  {
+  "id": "just2026coyote",
+  "type": "book",
+  "note": "Just, Rick, with Judith Austin. Coyote Moon: How a Pioneer Woman Survived a Religious Cult, Personal Heartbreak, and Denied Justice. Cedar Creek Press, 2026. A novel about Emma Thompson (Emma Thompson Just of the roll), drawn by a relative from her journals and from what she told her daughter Agnes, with gaps filled by the author’s conjecture; Kirkus Reviews, 2026. Fiction: not cited as a source in this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Just",
+    "given": "Rick, with Judith Austin"
+   }
+  ],
+  "title": "Coyote Moon: How a Pioneer Woman Survived a Religious Cult, Personal Heartbreak, and Denied Justice",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  }
+ },
+ {
   "id": "kraut1991one",
   "type": "book",
   "note": "Kraut, Ogden. The One Mighty and Strong. Salt Lake City: Pioneer Press, 1991. 137 pp. Its survey of claimants (83–100) includes James Brighouse (91–92), page references as cited by Brian C. Hales and by Shields; the paperback itself not examined. The shorter paper of the same title that Kraut gave at the Sunstone Symposium in August 1991 is online; its note on Brighouse (p. 10) does not mention Morris.",
@@ -2726,6 +2746,27 @@
    "date-parts": [
     [
      1997
+    ]
+   ]
+  }
+ },
+ {
+  "id": "salmon1987patchwork",
+  "type": "book",
+  "note": "Salmon High School Advanced English Class. Patchwork: Pieces of Local History. Salmon, ID: Recorder-Herald, 1987. 96 pp. Student stories of the Salmon area; the library catalog lists “Geertson, Lars” among its subjects. Not yet seen for this guide. Lemhi County libraries (LCEI catalog).",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "literal": "Salmon High School Advanced English Class"
+   }
+  ],
+  "title": "Patchwork: Pieces of Local History",
+  "publisher": "Recorder-Herald",
+  "publisher-place": "Salmon, ID",
+  "issued": {
+   "date-parts": [
+    [
+     1987
     ]
    ]
   }
