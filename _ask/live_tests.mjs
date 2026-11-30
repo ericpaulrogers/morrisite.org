@@ -7,9 +7,9 @@ if (!URL_ || !TOKEN) { console.log("Live tests skipped: no Worker URL or TEST_TO
 const here = new URL(".", import.meta.url).pathname;
 const tests = JSON.parse(fs.readFileSync(here + "tests.json", "utf8")).filter(t => /^(passage|trap)/.test(t.expect));
 const extra = [
-  { q: "When did Joseph Morris say Christ would come?", expect: "passage:teachings.html" },
+  { q: "When did Joseph Morris say Christ would come?", expect: "passage:teachings-coming.html|teachings-morris.html" },
   { q: "How many people died at Kington Fort?", expect: "passage:" },
-  { q: "Why did the Morrisites go to Montana?", expect: "passage:" },
+  { q: "Why did the Morrisites go to Montana?", expect: "passage:questions.html#q-why-montana" },
 ];
 const esc = s => String(s ?? "").replace(/\|/g, "\\|").replace(/\n/g, " ");
 let pass = 0, fail = 0, review = 0;
@@ -28,7 +28,7 @@ for (const t of [...tests, ...extra]) {
   else if (t.expect.startsWith("trap")) verdict = j.status === "not_found" ? "pass" : "FAIL (answered a trap)";
   else {
     const want = t.expect.slice(8);
-    verdict = !["answered", "partial"].includes(j.status) ? "FAIL (no answer)" : (!want || cites.some(c => c.startsWith(want.split("#")[0]))) ? "pass" : "FAIL (cited other pages)";
+    verdict = !["answered", "partial"].includes(j.status) ? "FAIL (no answer)" : (!want || want.split("|").some(w => cites.some(c => c.startsWith(w.split("#")[0])))) ? "pass" : "FAIL (cited other pages)";
   }
   if (verdict === "pass") pass++; else if (verdict.startsWith("REVIEW")) review++; else fail++;
   rows.push(`| ${esc(t.q)} | ${verdict} | ${esc(j.status || st)} / ${esc(j.level || "")}${j.reason ? " (" + esc(j.reason) + ")" : ""}${j.detail && !j.error ? " DETAIL: " + esc(j.detail) : ""} | ${esc(text).slice(0, 400)} | ${esc([...new Set(cites)].join(", "))} |`);

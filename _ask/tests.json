@@ -137,7 +137,7 @@
  },
  {
   "q": "Where is Gwendale?",
-  "expect": "passage:questions.html#q-gwendale"
+  "expect": "passage:questions.html#q-gwendale-brief|question-gwendale.html#q-gwendale"
  },
  {
   "q": "What did the Morrisites do on August 9?",
@@ -174,5 +174,9 @@
  {
   "q": "Were there Morrisite priestesses?",
   "expect": "reviewed:women-ordained"
+ },
+ {
+  "q": "Why did the Morrisites go to Montana?",
+  "expect": "passage:questions.html#q-why-montana"
  }
 ]
