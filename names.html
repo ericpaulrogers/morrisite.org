@@ -1397,12 +1397,15 @@ function load(cb){if(idx)return cb();if(loading)return;loading=true;
 function show(h){box.innerHTML=h;box.hidden=false;q.setAttribute('aria-expanded','true');}
 function hide(){box.hidden=true;q.setAttribute('aria-expanded','false');sel=-1;}
 function snippet(e,toks){var s=e.s||'';if(!s)return '';var low=s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),p=-1;
+ /* the whole name or phrase first, then the rarest-looking (longest) word */
+ if(toks.length>1){var pm=new RegExp('(^|[^a-z0-9])'+toks.map(function(k){return k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}).join('[^a-z0-9]+')).exec(low);if(pm)p=pm.index+pm[1].length;}
+ toks=toks.slice().sort(function(a,b){return b.length-a.length;});
  for(var i=0;i<toks.length&&p<0;i++){var m=new RegExp('(^|[^a-z0-9])'+toks[i].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).exec(low);p=m?m.index+m[1].length:-1;}
  if(p<0)p=0;var a=Math.max(0,p-60),b=Math.min(s.length,p+140),t=(a>0?'…':'')+s.slice(a,b)+(b<s.length?'…':'');
  t=esc(t);toks.forEach(function(k){if(k.length<2)return;t=t.replace(new RegExp('(^|[^A-Za-z0-9])('+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'$1<b>$2</b>');});return t;}
 var vocab=null;
 function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var c=[i];for(j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c;}return p[b.length];}
-function fix(toks){if(!vocab){vocab={};idx.forEach(function(e){e.nt.split(' ').forEach(function(w){if(w.length>3)vocab[w]=(vocab[w]||0)+1;});});}
+function fix(toks){if(!vocab){vocab={};idx.forEach(function(e){(e.nt+e.ns).split(' ').forEach(function(w){if(w.length>3)vocab[w]=(vocab[w]||0)+1;});});}
  var out=[],changed=false;toks.forEach(function(k){if(k.length<4||vocab[k]||idx.some(function(e){return e.ns.indexOf(' '+k)>-1||e.nt.indexOf(' '+k)>-1;})){out.push(k);return;}
   var best=null,bd=9,lim=k.length>=7?2:1;Object.keys(vocab).forEach(function(w){if(w.indexOf(k)===0){if(bd>0){best=null;bd=0;}return;}var d=lev(k,w);if(d<bd||(d===bd&&best&&vocab[w]>vocab[best])){bd=d;best=w;}});
   if(best&&bd>0&&bd<=lim){out.push(best);changed=true;}else out.push(k);});return changed?out:null;}
