@@ -97,7 +97,7 @@
  },
  {
   "q": "Where did the Copper Village organ come from?",
-  "expect": "passage:questions.html#q-organ"
+  "expect": "reviewed:copper-village-organ"
  },
  {
   "q": "Where did the Morrisite teaching of reincarnation come from?",

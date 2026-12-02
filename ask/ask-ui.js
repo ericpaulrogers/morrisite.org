@@ -156,9 +156,17 @@ async function ask(q) {
   if (!rev && (!ppl.groups.length || extra >= 2)) parts.push(offer());
   out.innerHTML = parts.join("");
   $("#ask-gen")?.addEventListener("click", () => generate(q));
+  // Bring the result into view: on a short screen it appears below the fold, and a click on a suggested question seemed to do nothing.
+  out.scrollIntoView({ behavior: "smooth", block: "start" });
+  return !!$("#ask-gen");
 }
 
 $("#ask-form").addEventListener("submit", e => { e.preventDefault(); ask($("#ask-q").value); history.replaceState(null, "", "?q=" + encodeURIComponent($("#ask-q").value)); });
-document.querySelectorAll("[data-ask]").forEach(b => b.addEventListener("click", () => { $("#ask-q").value = b.dataset.ask; ask(b.dataset.ask); }));
+// A suggested question is a request for an answer: if the site has no reviewed answer for it, write one straight away.
+document.querySelectorAll("[data-ask]").forEach(b => b.addEventListener("click", async () => {
+  const q = b.dataset.ask; $("#ask-q").value = q;
+  history.replaceState(null, "", "?q=" + encodeURIComponent(q));
+  if (await ask(q)) generate(q);
+}));
 const pre = new URLSearchParams(location.search).get("q");
 if (pre) { $("#ask-q").value = pre; ask(pre); }
