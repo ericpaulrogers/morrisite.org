@@ -798,7 +798,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^=
 /* Site search: loads search-index.json on first use and searches names, headings and text. */
 (function(){
 var q=document.getElementById('site-q'),box=document.getElementById('site-results');if(!q||!box)return;
-var mk=document.querySelector('a.mark'),mh=mk?mk.getAttribute('href'):'',root=/index\.html$/.test(mh)?mh.replace(/index\.html$/,''):'';
+var mk=document.querySelector('a.mark'),mh=mk?mk.getAttribute('href'):'',root=(mh||'').replace(/index\.html$/,'');if(!/^(\.\.\/)+$/.test(root))root='';
 var idx=null,loading=false,sel=-1,timer=null;
 function norm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ø/g,'o').replace(/æ/g,'ae').replace(/å/g,'a').replace(/[^a-z0-9]+/g,' ');}
 function esc(t){return t.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
