@@ -1,0 +1,56 @@
+# Tells Bing (and other IndexNow search engines: Yandex, Seznam, Naver) which pages changed,
+# after each push to main. The key file at the site root proves the site is ours.
+# Added Dec 3, 2026. Nothing to set up: no secrets needed.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml"]
+  workflow_dispatch:
+concurrency: indexnow
+permissions:
+  contents: read
+env:
+  KEY: 25c346dcfe5c29de2f475701881603c3
+  SITE: https://morrisite.org
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: List changed pages
+        id: urls
+        run: |
+          before="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || ! git cat-file -e "$before" 2>/dev/null; then
+            files=$(git ls-files '*.html')
+          else
+            files=$(git diff --name-only --diff-filter=AM "$before" "${{ github.sha }}" -- '*.html')
+          fi
+          printf '%s\n' $files | grep -v -E '^(404\.html|ask/|_ask/|lib/)' | grep . \
+            | sed -E 's#(^|/)index\.html$#\1#' | sed "s#^#$SITE/#" > urls.txt || true
+          echo "count=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
+          cat urls.txt
+      - name: Wait for GitHub Pages to publish
+        if: steps.urls.outputs.count != '0'
+        run: sleep 120
+      - name: Send to IndexNow
+        if: steps.urls.outputs.count != '0'
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          urls = [u.strip() for u in open("urls.txt") if u.strip()]
+          body = json.dumps({"host": "morrisite.org", "key": os.environ["KEY"],
+                             "keyLocation": f"{os.environ['SITE']}/{os.environ['KEY']}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              r = urllib.request.urlopen(req, timeout=60); code = r.status
+          except urllib.error.HTTPError as e:
+              code = e.code
+          msg = f"IndexNow: {len(urls)} URL(s) sent, HTTP {code} (200 or 202 = accepted)"
+          print(msg); open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(msg + "\n")
+          if code not in (200, 202): raise SystemExit(1)
+          PY
