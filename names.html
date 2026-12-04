@@ -765,7 +765,7 @@ dd p{margin:.4em 0}
       <div class="series-head">
         <div class="series-no">Name index</div>
         <h1 id="h-names">Every name, and where it appears</h1>
-        <p>One list of the people this guide names: everyone on the 1861&ndash;62 roll, the others the sources name as Morrisites or as followers of a later offshoot, and the members of the Montana church in the <a href="people.html#montana-register">Montana register</a>. For each name, the links lead to every place on the site that mentions that person: the roll and its notes, a person page, FamilySearch, the court lists of 1862 and 1863, the list of others named in the sources, and the Montana register. For searching other records, <a href="#family-names">Family names to search</a> gathers every surname, with its spellings. Use the search box at the top of any page to search the full text of the site.</p>
+        <p>One list of the people this site names: everyone on the 1861&ndash;62 roll, the others the sources name as Morrisites or as followers of a later offshoot, and the members of the Montana church in the <a href="people.html#montana-register">Montana register</a>. For each name, the links lead to every place on the site that mentions that person: the roll and its notes, a person page, FamilySearch, the court lists of 1862 and 1863, the list of others named in the sources, and the Montana register. For searching other records, <a href="#family-names">Family names to search</a> gathers every surname, with its spellings. Use the search box at the top of any page to search the full text of the site.</p>
       </div>
       <div class="series-body">
 <p class="dem-note">430 names from the roll, 58 others named in the sources and 58 more from the <a href="people.html#montana-register">Montana register</a>. Names are spelled as the sources give them; search for other spellings with the box at the top of the page. Searching other records for Morrisites? See <a href="#family-names">Family names to search</a> (190 families).</p>
@@ -1365,7 +1365,7 @@ dd p{margin:.4em 0}
 <footer>
   <div class="wrap">
     <span>Morrisite.org is edited by <a href="https://ericpaulrogers.com" target="_blank" rel="noopener">Eric Paul Rogers</a>, historian of Latter Day Saint movements.</span>
-    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this guide.</span>
+    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this project.</span>
     <span>Contact: <a href="mailto:contact@morrisite.org?subject=Morrisite.org">contact@morrisite.org</a> &middot; Text, data and the editor&rsquo;s photographs: <a href="about.html#license">CC BY 4.0</a> &middot; <a href="about.html#accessibility">Accessibility</a> &middot; <a href="whats-new.html#corrections">Corrections</a></span>
   </div>
 </footer>
@@ -1389,7 +1389,7 @@ var askLib=null,askRev=null,askBusy=false;
 function loadAsk(cb){if(askRev||askLib===false)return cb();if(askBusy)return;askBusy=true;
  try{import(new URL(root+'ask/askcore.js',location.href).href).then(function(m){askLib=m;return fetch(root+'ask/reviewed.json');}).then(function(r){return r.json();}).then(function(d){askRev=d;cb();}).catch(function(){askLib=false;cb();});}catch(e){askLib=false;cb();}}
 function askRow(raw){var r=askLib&&askRev?askLib.matchReviewed(askRev,raw):null;
- return '<a role="option" class="sr-ask" href="'+root+'ask.html?q='+encodeURIComponent(raw)+'"><span class="sr-kind">Ask Morrisite.org</span><span class="sr-title">'+esc(raw)+'</span><span class="sr-snip">'+(r?'The editor has a reviewed answer: <b>'+esc(r.q)+'</b>':'An answer drawn only from this guide&rsquo;s pages, with its sources. Press Enter.')+'</span></a>';}
+ return '<a role="option" class="sr-ask" href="'+root+'ask.html?q='+encodeURIComponent(raw)+'"><span class="sr-kind">Ask Morrisite.org</span><span class="sr-title">'+esc(raw)+'</span><span class="sr-snip">'+(r?'The editor has a reviewed answer: <b>'+esc(r.q)+'</b>':'An answer drawn only from this site&rsquo;s pages, with its sources. Press Enter.')+'</span></a>';}
 function load(cb){if(idx)return cb();if(loading)return;loading=true;
  fetch(root+'search-index.json').then(function(r){return r.json();}).then(function(d){
   idx=d.map(function(e){e.nt=' '+norm(e.t)+' ';e.ns=' '+norm(e.s)+' ';return e;});cb();

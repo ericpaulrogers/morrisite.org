@@ -26,7 +26,7 @@
   "url": "https://morrisite.org/person/henry-baxter.html",
   "name": "Henry Baxter (1806–1865)",
   "description": "Probably a Scottish emigrant of 1856 who joined Morris with members of his family.",
-  "dateModified": "2026-12-03T12:00:00-07:00",
+  "dateModified": "2026-12-04T12:00:00-07:00",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "WebSite",
@@ -783,8 +783,8 @@ dd p{margin:.4em 0}
           <ol><li>Anderson, C. LeRoy. <i>Joseph Morris and the Saga of the Morrisites (Revisited).</i> Logan: Utah State University Press, 2010. Pages cited: 178.</li><li>Church History Biographical Database, pioneer companies. <a href="https://history.churchofjesuschrist.org/chd/search?categories=dataSetListPioneer&amp;subtype=pioneer-company&amp;tabFacet=organizations" target="_blank" rel="noopener">Church History Department</a></li><li>FamilySearch Family Tree, <a href="https://ancestors.familysearch.org/en/KWJJ-G92" target="_blank" rel="noopener">KWJJ-G92</a>. Consulted November 3, 2026.</li><li>FamilySearch Family Tree, family links on the public Ancestors pages of the roll members named under &ldquo;Family on the roll.&rdquo; Read November 5, 2026.</li></ol>
           
           <h2>Cite this page</h2>
-          <p class="cite-box">Rogers, Eric Paul, ed. &ldquo;Henry Baxter (1806&ndash;1865).&rdquo; <i>Morrisite.org.</i> https://morrisite.org/person/henry-baxter.html. Updated December 3, 2026.</p>
-          <p class="page-meta">Last updated December 3, 2026. Corrections and additions: <a href="mailto:contact@morrisite.org?subject=Morrisite.org%3A%20Henry%20Baxter">contact@morrisite.org</a>. <a href="../roll.html#roll">Back to the roll of membership</a></p>
+          <p class="cite-box">Rogers, Eric Paul, ed. &ldquo;Henry Baxter (1806&ndash;1865).&rdquo; <i>Morrisite.org.</i> https://morrisite.org/person/henry-baxter.html. Updated December 4, 2026.</p>
+          <p class="page-meta">Last updated December 4, 2026. Corrections and additions: <a href="mailto:contact@morrisite.org?subject=Morrisite.org%3A%20Henry%20Baxter">contact@morrisite.org</a>. <a href="../roll.html#roll">Back to the roll of membership</a></p>
           <p class="page-meta"><a href="../people.html#person-pages">All pages on people of the roll</a></p>
         </div>
       </div>
@@ -795,7 +795,7 @@ dd p{margin:.4em 0}
 <footer>
   <div class="wrap">
     <span>Morrisite.org is edited by <a href="https://ericpaulrogers.com" target="_blank" rel="noopener">Eric Paul Rogers</a>, historian of Latter Day Saint movements.</span>
-    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this guide.</span>
+    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this project.</span>
     <span>Contact: <a href="mailto:contact@morrisite.org?subject=Morrisite.org">contact@morrisite.org</a> &middot; Text, data and the editor&rsquo;s photographs: <a href="../about.html#license">CC BY 4.0</a> &middot; <a href="../about.html#accessibility">Accessibility</a> &middot; <a href="../whats-new.html#corrections">Corrections</a></span>
   </div>
 </footer>
@@ -819,7 +819,7 @@ var askLib=null,askRev=null,askBusy=false;
 function loadAsk(cb){if(askRev||askLib===false)return cb();if(askBusy)return;askBusy=true;
  try{import(new URL(root+'ask/askcore.js',location.href).href).then(function(m){askLib=m;return fetch(root+'ask/reviewed.json');}).then(function(r){return r.json();}).then(function(d){askRev=d;cb();}).catch(function(){askLib=false;cb();});}catch(e){askLib=false;cb();}}
 function askRow(raw){var r=askLib&&askRev?askLib.matchReviewed(askRev,raw):null;
- return '<a role="option" class="sr-ask" href="../'+root+'ask.html?q='+encodeURIComponent(raw)+'"><span class="sr-kind">Ask Morrisite.org</span><span class="sr-title">'+esc(raw)+'</span><span class="sr-snip">'+(r?'The editor has a reviewed answer: <b>'+esc(r.q)+'</b>':'An answer drawn only from this guide&rsquo;s pages, with its sources. Press Enter.')+'</span></a>';}
+ return '<a role="option" class="sr-ask" href="../'+root+'ask.html?q='+encodeURIComponent(raw)+'"><span class="sr-kind">Ask Morrisite.org</span><span class="sr-title">'+esc(raw)+'</span><span class="sr-snip">'+(r?'The editor has a reviewed answer: <b>'+esc(r.q)+'</b>':'An answer drawn only from this site&rsquo;s pages, with its sources. Press Enter.')+'</span></a>';}
 function load(cb){if(idx)return cb();if(loading)return;loading=true;
  fetch(root+'search-index.json').then(function(r){return r.json();}).then(function(d){
   idx=d.map(function(e){e.nt=' '+norm(e.t)+' ';e.ns=' '+norm(e.s)+' ';return e;});cb();

@@ -11,7 +11,7 @@ morrisite-roll-1861-62.csv,death_place,"From Family Tree, as pulled on November 
 morrisite-roll-1861-62.csv,company,"The pioneer company the person crossed the plains with, from the records attached in Family Tree.",
 morrisite-roll-1861-62.csv,company_year,"The pioneer company the person crossed the plains with, from the records attached in Family Tree.",
 morrisite-roll-1861-62.csv,later_affiliation,Where the person is known to have gone in religion after 1862. Blank means not yet known.,
-morrisite-roll-1861-62.csv,person_page,"The guide’s page for the person, if there is one.",
+morrisite-roll-1861-62.csv,person_page,"The site’s page for the person, if there is one.",
 morrisite-whereabouts.csv,roll_name,As on the roll.,
 morrisite-whereabouts.csv,year,The year of the record.,
 morrisite-whereabouts.csv,place,"The place, as named on the map.",
@@ -32,10 +32,10 @@ morrisite-others-named.csv,name,Surname first.,
 morrisite-others-named.csv,group,"morris (Morris’s church), kington (held or tried after the siege), montana (the Deer Lodge church), or davies (the Walla Walla community).",morris; kington; montana; davies
 morrisite-others-named.csv,earlier,earlier if known or said to have been with the Morrisites before joining Davies.,earlier; blank
 morrisite-others-named.csv,dates,As known.,
-morrisite-others-named.csv,what_the_sources_say,The guide’s summary.,
+morrisite-others-named.csv,what_the_sources_say,The project’s summary.,
 morrisite-others-named.csv,source,The citation.,
 morrisite-others-named.csv,certainty,Blank when a source names the person as a Morrisite (or a follower of the offshoot) and the identification is secure; probable when either the identification of the person or the membership itself is uncertain. The summary says which.,probable; blank
-morrisite-family-names.csv,family_name,"The family, under the spelling the guide uses most.",
+morrisite-family-names.csv,family_name,"The family, under the spelling the site uses most.",
 morrisite-family-names.csv,spellings_to_search,"Spellings found in the sources and the common English forms of Scandinavian names (-sen and -son, Danish and Swedish letters written plainly), separated by semicolons.",
 morrisite-family-names.csv,on_roll,How many names on the roll have this family name.,
 morrisite-family-names.csv,others_named,How many in the others-named file have it.,

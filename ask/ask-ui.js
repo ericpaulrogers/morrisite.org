@@ -85,7 +85,7 @@ function renderGenerated(a, q) {
   return `<article class="ask-answer ask-generated"><p class="ask-tags"><span class="ask-kind ask-ai">Unreviewed: written by AI from the site</span> ${tags}</p>
     ${paras}${quotes ? `<h3>Evidence</h3>${quotes}` : ""}<h3>Sources</h3><ol class="ask-sources">${order.map(c => `<li>${link(c.url, c.label)}</li>`).join("")}</ol>
     ${a.see_also?.length ? `<h3>See also</h3><ol class="ask-sources">${a.see_also.map(s => `<li>${link(s.url, s.label)}</li>`).join("")}</ol>` : ""}
-    <p class="ask-note">This answer was written by AI from the passages cited and checked against them before it was shown, but it can still be wrong. Check the cited pages. Guide version ${esc(a.version?.commit || "")}.</p>
+    <p class="ask-note">This answer was written by AI from the passages cited and checked against them before it was shown, but it can still be wrong. Check the cited pages. Site version ${esc(a.version?.commit || "")}.</p>
     <p class="ask-contribute"><a href="${esc("mailto:contact@morrisite.org?subject=" + encodeURIComponent("Was this right? " + q.slice(0, 70)) + "&body=" + encodeURIComponent("Question: " + q + "\n\nAnswer shown:\n" + a.paragraphs.map(p => p.text).join("\n") + "\n\nWhat is wrong or missing:\n"))}">Was this right? Tell the editor</a> &middot; <a href="${esc(a.mailto || A.mailto(q, ""))}">Share what you know</a></p></article>`;
 }
 

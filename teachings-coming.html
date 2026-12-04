@@ -805,7 +805,7 @@ fig.querySelectorAll('.sc-pt').forEach(function(a){
 <footer>
   <div class="wrap">
     <span>Morrisite.org is edited by <a href="https://ericpaulrogers.com" target="_blank" rel="noopener">Eric Paul Rogers</a>, historian of Latter Day Saint movements.</span>
-    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this guide.</span>
+    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this project.</span>
     <span>Contact: <a href="mailto:contact@morrisite.org?subject=Morrisite.org">contact@morrisite.org</a> &middot; Text, data and the editor&rsquo;s photographs: <a href="about.html#license">CC BY 4.0</a> &middot; <a href="about.html#accessibility">Accessibility</a> &middot; <a href="whats-new.html#corrections">Corrections</a></span>
   </div>
 </footer>
@@ -829,7 +829,7 @@ var askLib=null,askRev=null,askBusy=false;
 function loadAsk(cb){if(askRev||askLib===false)return cb();if(askBusy)return;askBusy=true;
  try{import(new URL(root+'ask/askcore.js',location.href).href).then(function(m){askLib=m;return fetch(root+'ask/reviewed.json');}).then(function(r){return r.json();}).then(function(d){askRev=d;cb();}).catch(function(){askLib=false;cb();});}catch(e){askLib=false;cb();}}
 function askRow(raw){var r=askLib&&askRev?askLib.matchReviewed(askRev,raw):null;
- return '<a role="option" class="sr-ask" href="'+root+'ask.html?q='+encodeURIComponent(raw)+'"><span class="sr-kind">Ask Morrisite.org</span><span class="sr-title">'+esc(raw)+'</span><span class="sr-snip">'+(r?'The editor has a reviewed answer: <b>'+esc(r.q)+'</b>':'An answer drawn only from this guide&rsquo;s pages, with its sources. Press Enter.')+'</span></a>';}
+ return '<a role="option" class="sr-ask" href="'+root+'ask.html?q='+encodeURIComponent(raw)+'"><span class="sr-kind">Ask Morrisite.org</span><span class="sr-title">'+esc(raw)+'</span><span class="sr-snip">'+(r?'The editor has a reviewed answer: <b>'+esc(r.q)+'</b>':'An answer drawn only from this site&rsquo;s pages, with its sources. Press Enter.')+'</span></a>';}
 function load(cb){if(idx)return cb();if(loading)return;loading=true;
  fetch(root+'search-index.json').then(function(r){return r.json();}).then(function(d){
   idx=d.map(function(e){e.nt=' '+norm(e.t)+' ';e.ns=' '+norm(e.s)+' ';return e;});cb();
