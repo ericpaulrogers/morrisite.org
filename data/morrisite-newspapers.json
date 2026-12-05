@@ -216,6 +216,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=2592359"
  },
  {
+  "id": "sacramentodailyunion18630108",
+  "type": "article-newspaper",
+  "title": "Letter from Salt Lake",
+  "note": "Sacramento Daily Union, January 8, 1863, p. 3. “Letter from Salt Lake.” The Union’s correspondent at Camp Douglas, December 27, 1862, on the Morrisites there and the tales they told, which he would not repeat. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Sacramento Daily Union",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     1,
+     8
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18630108.2.8"
+ },
+ {
   "id": "brooklyneagle18630206",
   "type": "article-newspaper",
   "title": "[Untitled item], Brooklyn Eagle",
@@ -347,6 +366,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=2593932"
  },
  {
+  "id": "sacramentodailyunion18630411",
+  "type": "article-newspaper",
+  "title": "Letter from Salt Lake. The Trial of the Morrisites",
+  "note": "Sacramento Daily Union, April 11, 1863, p. 1. “Letter from Salt Lake. The Trial of the Morrisites.” Signed “Liberal,” April 1: says the writs of 1862 were issued on the affidavits of wives whose husbands were held in chains; prints Kinney’s remarks to the convicted men, the verdict on the seven and Harding’s pardon. See the Chronology. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Sacramento Daily Union",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     4,
+     11
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18630411.2.2"
+ },
+ {
   "id": "chicagotribune18630424",
   "type": "article-newspaper",
   "title": "Our Utah Correspondence. History of the Morrisites. How the Mormons Treat Apostates. The Siege of Morristown",
@@ -364,6 +402,81 @@
   },
   "page": "2",
   "URL": "https://www.newspapers.com/image/349771105/"
+ },
+ {
+  "id": "stocktonindependent18630529",
+  "type": "article-newspaper",
+  "title": "Letter from Salt Lake",
+  "note": "Stockton Independent, May 29, 1863, p. 2. “Letter from Salt Lake.” A volunteer at Camp Douglas, late April: the Soda Springs post as the nucleus of a settlement of Morrisites, “an industrious, worthy and loyal class.” Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Stockton Independent",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     5,
+     29
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18630529.2.7"
+ },
+ {
+  "id": "dailyaltacalifornia18630612",
+  "type": "article-newspaper",
+  "title": "Nevada Territory Items",
+  "note": "Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” The train of thirty-six wagons from Salt Lake at Dayton on June 9, “Mormon heretics, of the sort known as Morrisites.” Also reported, from the Virginia Union, in the Marysville Daily Appeal, June 13, and the Stockton Independent, June 17, 1863, which add that they had come to Fort Churchill “under Government protection” and were bound for Carson Valley. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Daily Alta California",
+  "publisher-place": "San Francisco",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     6,
+     12
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=DAC18630612.2.7"
+ },
+ {
+  "id": "marysvilledailyappea18630613",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Marysville Daily Appeal",
+  "note": "Marysville Daily Appeal, June 13, 1863. Reprint of: Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Marysville Daily Appeal",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     6,
+     13
+    ]
+   ]
+  },
+  "URL": "https://cdnc.ucr.edu/?a=d&d=MDA18630613.2.13"
+ },
+ {
+  "id": "stocktonindependent18630617",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Stockton Independent",
+  "note": "Stockton Independent, June 17, 1863. Reprint of: Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Stockton Independent",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     6,
+     17
+    ]
+   ]
+  },
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18630617.2.13"
  },
  {
   "id": "bostonherald18630727",
@@ -420,6 +533,45 @@
   },
   "page": "2",
   "URL": "https://www.newspapers.com/image/321551386/"
+ },
+ {
+  "id": "sacramentodailyunion18641209",
+  "type": "article-newspaper",
+  "title": "News of the Morning",
+  "note": "Sacramento Daily Union, December 9, 1864, p. 4. In “News of the Morning.” Morrisite families, with thirteen wagons, arrive at Fort Churchill from Salt Lake under an escort of Nevada Volunteers. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Sacramento Daily Union",
+  "issued": {
+   "date-parts": [
+    [
+     1864,
+     12,
+     9
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18641209.2.10"
+ },
+ {
+  "id": "santacruzsentinel18660303",
+  "type": "article-newspaper",
+  "title": "Letter from Montana",
+  "note": "Santa Cruz Sentinel (weekly), March 3, 1866, p. 1. “Letter from Montana.” A traveller’s letter from Blackfoot City, January 25, 1866: the upper Malad valley settled “mostly by Morrisites” in November 1865. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Santa Cruz Sentinel",
+  "publisher-place": "weekly",
+  "issued": {
+   "date-parts": [
+    [
+     1866,
+     3,
+     3
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SCSW18660303.1.1"
  },
  {
   "id": "missourirepublican18671115",
