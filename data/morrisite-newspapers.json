@@ -981,6 +981,44 @@
   "URL": "https://www.loc.gov/resource/sn86092182/1877-09-15/ed-1/?sp=1"
  },
  {
+  "id": "saltlakeherald18771102",
+  "type": "article-newspaper",
+  "title": "Dark Suspicions",
+  "note": "Salt Lake Herald, November 2, 1877, p. 3, “Dark Suspicions”; November 3, 1877, p. 3, “Attenuated.” Salt Lake Tribune, November 2, 1877, p. 4, and November 4, 1877, p. 4, “William Rogers.” Deseret News (weekly), November 7, 1877, p. 9, and November 14, 1877, p. 1, “Local and Other Matters.” The death of William Rogers near St. George on October 21, 1877. His father said he had been taken prisoner with the Morrisites in 1862 and had feared for his life after testifying before the grand jury that indicted Burton; the Tribune called him the main witness against Burton and suspected poison. The Deseret News said he had been with the marshal’s posse, and reported the coroner’s verdict of death from natural causes. Other links: Herald, Nov. 3: https://newspapers.lib.utah.edu/details?id=11713284; Tribune, Nov. 2: https://newspapers.lib.utah.edu/details?id=13001704; Tribune, Nov. 4: https://newspapers.lib.utah.edu/details?id=13001790; News, Nov. 7: https://newspapers.lib.utah.edu/details?id=2628932; News, Nov. 14: https://newspapers.lib.utah.edu/details?id=2628981 Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Salt Lake Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     11,
+     2
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.lib.utah.edu/details?id=11705130"
+ },
+ {
+  "id": "cheyennedailyleader18771107",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Cheyenne Daily Leader",
+  "note": "Cheyenne Daily Leader, November 7, 1877, p. 1. A brief: Rogers, “principal witness against a Mormon Bishop indicted for complicity in the Morrisite massacre,” is supposed to have been poisoned. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Cheyenne Daily Leader",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     11,
+     7
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://www.loc.gov/resource/sn84022149/1877-11-07/ed-1/?sp=1"
+ },
+ {
   "id": "madisonian18771124",
   "type": "article-newspaper",
   "title": "[Untitled item], Madisonian",
