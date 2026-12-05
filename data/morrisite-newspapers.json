@@ -748,6 +748,25 @@
   "URL": "https://www.latterdaytruth.org/"
  },
  {
+  "id": "marysvilledailyappea18690904",
+  "type": "article-newspaper",
+  "title": "Lively Times in Mormondom—Rebellion in the Camp of the Saints",
+  "note": "Marysville Daily Appeal, September 4, 1869, p. 1. “Lively Times in Mormondom—Rebellion in the Camp of the Saints,” from the Territorial Enterprise. On Alexander and David Smith’s preaching in Salt Lake City and Brigham Young’s anger at it: if Young still had the power, the paper says, the young men would meet the fate of the Morrisites, when a Utah official led the Legion by day against people who had already surrendered. See How and why did Morrisites join the RLDS Church? Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Marysville Daily Appeal",
+  "issued": {
+   "date-parts": [
+    [
+     1869,
+     9,
+     4
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=MDA18690904.2.3"
+ },
+ {
   "id": "saintsherald1869",
   "type": "article-newspaper",
   "title": "[Untitled item], Saints’ Herald",
@@ -883,6 +902,26 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=24322080"
  },
  {
+  "id": "dailyaltacalifornia18720414",
+  "type": "article-newspaper",
+  "title": "Letter from Salt Lake",
+  "note": "Daily Alta California (San Francisco), April 14, 1872, p. 1. “Letter from Salt Lake.” A Gentile correspondent blames Frank Fuller, the acting governor of 1862, for calling out the Legion against the Morrisites, and says that the leader of the attack, indicted over a year before, had left the Territory as a fugitive from justice. Listed on https://morrisite.org/newspapers.html#np-1870",
+  "keyword": "Who was in command? 1870–1876",
+  "container-title": "Daily Alta California",
+  "publisher-place": "San Francisco",
+  "issued": {
+   "date-parts": [
+    [
+     1872,
+     4,
+     14
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=DAC18720414.2.24"
+ },
+ {
   "id": "saltlakeherald18760204",
   "type": "article-newspaper",
   "title": "Legislative Assembly",
@@ -900,6 +939,26 @@
   },
   "page": "3",
   "URL": "https://newspapers.lib.utah.edu/details?id=11721395"
+ },
+ {
+  "id": "inyoindependent18770407",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Inyo Independent",
+  "note": "Inyo Independent (Independence, Calif.), April 7, 1877, p. 1. After John D. Lee’s execution at Mountain Meadows on March 23, the paper reports a rumor that Burton, whom it calls the murderer of the Morrisites, may be next to answer for the killings on the Weber, three months before his arrest. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Inyo Independent",
+  "publisher-place": "Independence, Calif.",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     4,
+     7
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=II18770407.2.2"
  },
  {
   "id": "carsonvalleynews18760623",
