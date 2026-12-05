@@ -732,6 +732,44 @@
   "URL": "https://www.newspapers.com/image/78172316/"
  },
  {
+  "id": "cherokeeadvocate18770822",
+  "type": "article-newspaper",
+  "title": "Killing the Morrisites",
+  "note": "Cherokee Advocate (Tahlequah, Cherokee Nation), August 22, 1877. “Killing the Morrisites.” A photocopy is in the Church History Library, M294.1 K48 1877. The issue is on the Gateway to Oklahoma History. Reprint of: New York Herald, August 9, 1877, p. 2. “Murder Territory. Awful Revelations Made to the Utah Grand Jury.” Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Cherokee Advocate",
+  "publisher-place": "Tahlequah, Cherokee Nation",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     8,
+     22
+    ]
+   ]
+  }
+ },
+ {
+  "id": "newdominion18770915",
+  "type": "article-newspaper",
+  "title": "Mormon Crime—How Young Squelched Secession",
+  "note": "The New Dominion (Morgantown, W. Va.), September 15, 1877, p. 1. “Mormon Crime—How Young Squelched Secession.” Reprint of: New York Herald, August 9, 1877, p. 2. “Murder Territory. Awful Revelations Made to the Utah Grand Jury.” Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "The New Dominion",
+  "publisher-place": "Morgantown, W. Va.",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     9,
+     15
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://www.loc.gov/resource/sn86092182/1877-09-15/ed-1/?sp=1"
+ },
+ {
   "id": "madisonian18771124",
   "type": "article-newspaper",
   "title": "[Untitled item], Madisonian",
