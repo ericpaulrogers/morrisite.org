@@ -961,6 +961,25 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=II18770407.2.2"
  },
  {
+  "id": "chicagotribune18770715",
+  "type": "article-newspaper",
+  "title": "The Morrisites. A Branch of Mormondom Which Believes in 144,000 Gods",
+  "note": "Chicago Tribune, July 15, 1877, p. 9. “The Morrisites. A Branch of Mormondom Which Believes in 144,000 Gods.” From the St. Louis Globe-Democrat. An interview with Alexander Dow in St. Louis: his life from Stirling to Utah, his losses in the Morrisite cause, and the painted canvas of 144,000 worlds that he kept in a tin box, apparently a copy of Seth’s Diagram. The Globe-Democrat original has not been found. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Chicago Tribune",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     7,
+     15
+    ]
+   ]
+  },
+  "page": "9",
+  "URL": "https://www.loc.gov/resource/sn84031492/1877-07-15/ed-1/?sp=9"
+ },
+ {
   "id": "carsonvalleynews18760623",
   "type": "article-newspaper",
   "title": "[Untitled item], Carson Valley News",
@@ -1531,6 +1550,26 @@
   },
   "page": "5",
   "URL": "https://newspapers.lib.utah.edu/details?id=2744240"
+ },
+ {
+  "id": "idahonews18890126",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Idaho News",
+  "note": "Idaho News (Blackfoot), January 26, 1889, p. 1. A brief: Niels Anderson and other Morrisites of Soda Springs have petitioned the territorial legislature to ask Congress for an enabling act so that they can sue the Mormons for damages suffered years before. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Idaho News",
+  "publisher-place": "Blackfoot",
+  "issued": {
+   "date-parts": [
+    [
+     1889,
+     1,
+     26
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://www.loc.gov/resource/sn88056018/1889-01-26/ed-1/?sp=1"
  },
  {
   "id": "saltlakeherald18890127",
