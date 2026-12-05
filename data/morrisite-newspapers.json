@@ -1019,6 +1019,25 @@
   "URL": "https://www.loc.gov/resource/sn84022149/1877-11-07/ed-1/?sp=1"
  },
  {
+  "id": "helenaweeklyherald18781128",
+  "type": "article-newspaper",
+  "title": "Death of an Octogenarian",
+  "note": "Helena Weekly Herald, November 28, 1878, p. 7. “Death of an Octogenarian,” from the Madisonian (Virginia City, MT), November 23, 1878. “Grandmother” Halse, about eighty-seven, an English convert who had come to Utah in 1854 and moved to Montana in 1864 with her son Samuel Halse, one of the men taken at Kington Fort. She was present, the paper says, when Burton, “now under indictment in Utah,” killed Morris, and was an eyewitness whose evidence even a Mormon jury could not have set aside. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Helena Weekly Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1878,
+     11,
+     28
+    ]
+   ]
+  },
+  "page": "7",
+  "URL": "https://www.loc.gov/resource/sn84036143/1878-11-28/ed-1/?sp=7"
+ },
+ {
   "id": "madisonian18771124",
   "type": "article-newspaper",
   "title": "[Untitled item], Madisonian",
@@ -1263,6 +1282,25 @@
   },
   "page": "2",
   "URL": "https://washingtondigitalnewspapers.org/?a=d&d=WALLAWALLASTATE18810101.1.2"
+ },
+ {
+  "id": "helenaweeklyherald18810512",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Helena Weekly Herald",
+  "note": "Helena Weekly Herald, May 12, 1881, p. 2. A traveler’s letter from the Union Pacific. Passing Uinta station, near the site of Kington Fort, the writer retells the siege: three days of fighting, the Morrisites’ ammunition exhausted, and Burton shooting Morris and two women after the surrender. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Helena Weekly Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1881,
+     5,
+     12
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.loc.gov/resource/sn84036143/1881-05-12/ed-1/?sp=2"
  },
  {
   "id": "ogdenherald18830417",
