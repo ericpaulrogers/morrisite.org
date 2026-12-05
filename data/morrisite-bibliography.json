@@ -182,7 +182,7 @@
  {
   "id": "carlton1887letter",
   "type": "book",
-  "note": "Carlton, I. W. Letter No. 2: A Series of Communications. [San Francisco]: J. A. Dove, [1887]. 5, [1] pp. Dated “Weber, August 15th, 1887.” Church History Library, M294.1 C285L 1887.",
+  "note": "Carlton, I. W. Letter No. 2: A Series of Communications. [San Francisco]: J. A. Dove, [1887]. 5, [1] pp. Dated “Weber, August 15th, 1887.” Church History Library, M294.1 C285L 1887. That summer, the Salt Lake Herald reported, a man “residing at Riverdale, known as I. W. Carter,” had tried to gain notoriety “by preaching Morrisiteism in the County Court-room”; by December he was in the county’s care (Salt Lake Herald, December 18, 1887, p. 6). Very possibly the same man.",
   "keyword": "Primary texts",
   "author": [
    {
@@ -194,7 +194,9 @@
   "issued": {
    "date-parts": [
     [
-     1887
+     1887,
+     12,
+     18
     ]
    ]
   }

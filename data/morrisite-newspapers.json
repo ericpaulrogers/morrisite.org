@@ -594,6 +594,65 @@
   "URL": "https://www.newspapers.com/image/666812829/"
  },
  {
+  "id": "eveningtelegraph18671125",
+  "type": "article-newspaper",
+  "title": "The Morrisites. Spiritualistic Mormonism",
+  "note": "Evening Telegraph (Philadelphia), November 25, 1867, p. 7. “The Morrisites. Spiritualistic Mormonism.” Credited to the Cairo Democrat. Reprint of: Missouri Republican (St. Louis), November 15, 1867, p. 3. “A Strange Sect. Mormonism Improved Upon.” Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Evening Telegraph",
+  "publisher-place": "Philadelphia",
+  "issued": {
+   "date-parts": [
+    [
+     1867,
+     11,
+     25
+    ]
+   ]
+  },
+  "page": "7",
+  "URL": "https://www.loc.gov/resource/sn83025925/1867-11-25/ed-1/?sp=7"
+ },
+ {
+  "id": "eveningstar18671127",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Evening Star",
+  "note": "Evening Star (Washington, D.C.), November 27, 1867, p. 4. Credited to the Cairo Democrat. Reprint of: Missouri Republican (St. Louis), November 15, 1867, p. 3. “A Strange Sect. Mormonism Improved Upon.” Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Evening Star",
+  "publisher-place": "Washington, D.C.",
+  "issued": {
+   "date-parts": [
+    [
+     1867,
+     11,
+     27
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://www.loc.gov/resource/sn83045462/1867-11-27/ed-1/?sp=4"
+ },
+ {
+  "id": "newyorkherald18671201",
+  "type": "article-newspaper",
+  "title": "The New Sect. Spiritualistic Mormonism",
+  "note": "New York Herald, December 1, 1867, p. 8. “The New Sect. Spiritualistic Mormonism.” Credited to the Cairo (Ill.) Democrat. Reprint of: Missouri Republican (St. Louis), November 15, 1867, p. 3. “A Strange Sect. Mormonism Improved Upon.” Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "New York Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1867,
+     12,
+     1
+    ]
+   ]
+  },
+  "page": "8",
+  "URL": "https://www.loc.gov/resource/sn83030313/1867-12-01/ed-1/?sp=8"
+ },
+ {
   "id": "saintsherald18660601",
   "type": "article-newspaper",
   "title": "[Untitled item], Saints’ Herald",
