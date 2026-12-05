@@ -423,6 +423,25 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18630529.2.7"
  },
  {
+  "id": "sacramentodailyunion18630608",
+  "type": "article-newspaper",
+  "title": "Matters at Fort Ruby",
+  "note": "Sacramento Daily Union, June 8, 1863, p. 8. “Matters at Fort Ruby,” from a Bulletin correspondent. Fort Ruby, late May: a soldier of the Third Infantry marries a Morrisite girl, Morrisite women from the train come to the dance, and about a hundred families of seceders from Mormonism pass through with rations and wagons from Connor, bound for Carson. See the Chronology. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Sacramento Daily Union",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     6,
+     8
+    ]
+   ]
+  },
+  "page": "8",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18630608.2.26"
+ },
+ {
   "id": "dailyaltacalifornia18630612",
   "type": "article-newspaper",
   "title": "Nevada Territory Items",
@@ -477,6 +496,44 @@
    ]
   },
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18630617.2.13"
+ },
+ {
+  "id": "sacramentodailyunion18631014",
+  "type": "article-newspaper",
+  "title": "A New Colony",
+  "note": "Sacramento Daily Union, October 14, 1863, p. 2. “A New Colony,” in “News of the Morning.” Connor’s colony at Soda Springs, meant especially for the Morrisites as opponents of polygamy, said to be growing quickly. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Sacramento Daily Union",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     10,
+     14
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18631014.2.5"
+ },
+ {
+  "id": "stocktonindependent18631130",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Stockton Independent",
+  "note": "Stockton Independent, November 30, 1863, p. 2, quoting the Union Vedette (Camp Douglas). In a survey of Utah’s mineral prospects, the Vedette reports placer gold mines at Butte Creek, to the north, paying the Morrisites well. The place is not identified. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Stockton Independent",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     11,
+     30
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18631130.2.6"
  },
  {
   "id": "bostonherald18630727",
@@ -552,6 +609,25 @@
   },
   "page": "4",
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18641209.2.10"
+ },
+ {
+  "id": "marysvilledailyappea18650214",
+  "type": "article-newspaper",
+  "title": "Letter from Sacramento",
+  "note": "Marysville Daily Appeal, February 14, 1865, p. 3. “Letter from Sacramento.” California volunteers at Camp Union, complaining of short rations, recall that at Camp Douglas they had food enough to spare for some Morrisite families. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Marysville Daily Appeal",
+  "issued": {
+   "date-parts": [
+    [
+     1865,
+     2,
+     14
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://cdnc.ucr.edu/?a=d&d=MDA18650214.2.11"
  },
  {
   "id": "santacruzsentinel18660303",
