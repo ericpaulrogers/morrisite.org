@@ -1303,6 +1303,44 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=9926862"
  },
  {
+  "id": "saltlakeherald18870325",
+  "type": "article-newspaper",
+  "title": "Fratricide",
+  "note": "Salt Lake Herald, March 25, 1887, p. 3, “Fratricide”; Deseret Evening News, March 25, 1887, p. 3. At South Weber, Rees L. Jones, a Welshman and Union army pensioner, shoots and kills his brother John after a drunken quarrel over land. The Herald adds that “one of his brothers is said to be the man who was the primary cause of the Morrisite war”; the News names him: an older brother, William, still living at South Weber, “credited with being one of the chief instigators of the Morrisite Rebellion.” See William J. Jones on the roll. Other links: News: https://newspapers.lib.utah.edu/details?id=23184273 Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Salt Lake Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1887,
+     3,
+     25
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.lib.utah.edu/details?id=10815332"
+ },
+ {
+  "id": "ogdenherald18871217",
+  "type": "article-newspaper",
+  "title": "A Morrisite Preacher",
+  "note": "Ogden Herald, December 17, 1887, reprinted in the Deseret News (weekly), December 21, 1887, p. 5. “A Morrisite Preacher.” I. W. Carter, “a Morrisite preacher of Riverdale,” is taken from his home to the county jail, insane, preaching sermons into the night. Compare the Salt Lake Herald, December 18, 1887, p. 6, and I. W. Carlton in the Bibliography. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Ogden Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1887,
+     12,
+     17
+    ]
+   ]
+  },
+  "page": "5",
+  "URL": "https://newspapers.lib.utah.edu/details?id=2744240"
+ },
+ {
   "id": "saltlakeherald18890127",
   "type": "article-newspaper",
   "title": "In Undimmed Glory",
