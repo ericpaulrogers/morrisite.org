@@ -2478,6 +2478,47 @@
   "genre": "Master’s thesis"
  },
  {
+  "id": "stevens1960kingdom",
+  "type": "thesis",
+  "note": "Stevens, David. “The Kingdom of Heaven on Earth, Especially around Walla Walla.” Senior thesis, Whitman College, 1960. Drawn mostly from Gilbert and Blankenship, but its author read the Walla Walla newspapers and the case file in the county courthouse. Not yet read for this guide; described from Zbaraschuk (1989).",
+  "keyword": "Theses",
+  "author": [
+   {
+    "family": "Stevens",
+    "given": "David"
+   }
+  ],
+  "title": "The Kingdom of Heaven on Earth, Especially around Walla Walla",
+  "publisher": "Whitman College",
+  "issued": {
+   "date-parts": [
+    [
+     1960
+    ]
+   ]
+  }
+ },
+ {
+  "id": "van1989morrisites",
+  "type": "thesis",
+  "note": "Van Dyk, Melvin. “Morrisites and Daviesites: Forays into Communal Living.” M.A. thesis, Washington State University (year not yet confirmed). Zbaraschuk (1989) calls it the fullest scholarly account of Davies and the 1880–81 trial, notes that Van Dyk found parts of the case file in the courthouse vault that Stevens had missed, and acknowledges the loan of Van Dyk’s research notes. Not yet read for this guide.",
+  "keyword": "Theses",
+  "author": [
+   {
+    "family": "Van Dyk",
+    "given": "Melvin"
+   }
+  ],
+  "title": "Morrisites and Daviesites: Forays into Communal Living",
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  }
+ },
+ {
   "id": "zbaraschuk1989fall",
   "type": "manuscript",
   "note": "Zbaraschuk, Tony. “The Fall of the Standard: William W. Davies and the ‘Walla Walla Jesus.’” BA paper, Walla Walla College, May 23, 1989. 39 pp. The author thanks his thesis advisor, Dr. Terrell Gottschall of Walla Walla College; the Church History Library holds a copy (M294.8 Z39f 1989). Draws on the county’s microfilm of the 1880 case (no. 2373), Walla Walla newspapers of 1878–82 and Irma Miller’s typescript history of Davies (1982); its appendixes include Miller’s list of the people associated with the camp. Its annotated bibliography also describes two more suits against the Davieses, cases 3093 (1882) and 3260 (1883). PDF (Walla Walla 2020)",
