@@ -605,6 +605,29 @@
   }
  },
  {
+  "id": "orton1890records",
+  "type": "book",
+  "note": "Orton, Richard H., comp. Records of California Men in the War of the Rebellion, 1861 to 1867. Sacramento: State Office, 1890. Company rosters of the California volunteers who served in Utah, among them Mark H. Forscutt in the Third Infantry (pp. 537, 567) and the Second Cavalry enlistments of Edward Moss, Hans O’Kasson and William Farley (pp. 206–7, 291, 297). Internet Archive",
+  "keyword": "Primary texts",
+  "editor": [
+   {
+    "family": "Orton",
+    "given": "Richard H."
+   }
+  ],
+  "title": "Records of California Men in the War of the Rebellion, 1861 to 1867",
+  "publisher": "State Office",
+  "publisher-place": "Sacramento",
+  "URL": "https://archive.org/details/recordsofcalifor00cali",
+  "issued": {
+   "date-parts": [
+    [
+     1890
+    ]
+   ]
+  }
+ },
+ {
   "id": "olive1884olive",
   "type": "book",
   "note": "The Olive Branch. San Francisco: James Dove & Co., 1884–. The Doves’ paper, which announced its own end in November 1884 (see Newspapers). Church History Library, M294.1 O48 1884-1885, cataloged as two volumes (Flake 5986).",
