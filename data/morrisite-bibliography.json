@@ -877,7 +877,7 @@
  {
   "id": "anderson1981for",
   "type": "book",
-  "note": "Anderson, C. LeRoy. For Christ Will Come Tomorrow: The Saga of the Morrisites. Logan: Utah State University Press, 1981.",
+  "note": "Anderson, C. LeRoy. For Christ Will Come Tomorrow: The Saga of the Morrisites. Logan: Utah State University Press, 1981. 263 pp. Borrow from the Internet Archive (free account; lending library)",
   "keyword": "Books",
   "author": [
    {
@@ -888,6 +888,7 @@
   "title": "For Christ Will Come Tomorrow: The Saga of the Morrisites",
   "publisher": "Utah State University Press",
   "publisher-place": "Logan",
+  "URL": "https://archive.org/details/forchristwillcom0000ande",
   "issued": {
    "date-parts": [
     [
