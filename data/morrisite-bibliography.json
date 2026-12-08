@@ -1103,6 +1103,29 @@
   }
  },
  {
+  "id": "carter1958our",
+  "type": "book",
+  "note": "Carter, Kate B., comp. Our Pioneer Heritage. 20 vols. Salt Lake City: Daughters of Utah Pioneers, 1958–77. Lessons compiled from the Society’s pioneer histories. Vol. 7 (1964), pp. 477–556, “The First Icelandic Settlement in America,” includes Gudmund Gudmundsen (pp. 487–89, reprinted in his DUP file); vol. 20 (1977), p. 379, gives the text of DUP marker no. 273, “Settlement of South Weber.” See also Pioneer histories under Repositories.",
+  "keyword": "Books",
+  "editor": [
+   {
+    "family": "Carter",
+    "given": "Kate B."
+   }
+  ],
+  "title": "Our Pioneer Heritage",
+  "publisher": "Daughters of Utah Pioneers",
+  "publisher-place": "Salt Lake City",
+  "URL": "person/gudmund-gudmundsen.html",
+  "issued": {
+   "date-parts": [
+    [
+     1958
+    ]
+   ]
+  }
+ },
+ {
   "id": "chase1990ezekiel",
   "type": "book",
   "note": "Chase, Neal. Ezekiel's Temple in Montana. Self-published, 1990.",
