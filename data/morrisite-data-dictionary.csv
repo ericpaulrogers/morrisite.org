@@ -20,9 +20,9 @@ morrisite-whereabouts.csv,longitude,The map point for the place (approximate for
 morrisite-whereabouts.csv,certainty,"Identity confidence: whether the person in the record is the person on the roll. sure: the record names the person and fits what is known; probable: the identification is likely but not proven (a common name, or a match by family and place); possible: one plausible candidate among others, kept for further research.",sure; probable; possible
 morrisite-whereabouts.csv,kind,"The type of record: census, list (a membership or other list), testimony, patent (a federal land patent), death (a death, burial or probate record), marriage, letter, or note (a statement in a published or manuscript source).",census; list; testimony; patent; death; marriage; letter; note
 morrisite-whereabouts.csv,source,"Where the record is, with page or image where known.",
-morrisite-relationships.csv,person,Read as a sentence: A is the parent of / spouse of / sibling of / inlaw of (in-law of) B. Both people are on the roll.,
-morrisite-relationships.csv,relationship,Read as a sentence: A is the parent of / spouse of / sibling of / inlaw of (in-law of) B. Both people are on the roll.,parent of; spouse of; sibling of; inlaw of
-morrisite-relationships.csv,other_person,Read as a sentence: A is the parent of / spouse of / sibling of / inlaw of (in-law of) B. Both people are on the roll.,
+morrisite-relationships.csv,person,Read as a sentence: A is the parent of / stepparent of / spouse of / sibling of / inlaw of (in-law of) B. Both people are on the roll.,
+morrisite-relationships.csv,relationship,Read as a sentence: A is the parent of / stepparent of / spouse of / sibling of / inlaw of (in-law of) B. Both people are on the roll.,parent of; stepparent of; spouse of; sibling of; inlaw of
+morrisite-relationships.csv,other_person,Read as a sentence: A is the parent of / stepparent of / spouse of / sibling of / inlaw of (in-law of) B. Both people are on the roll.,
 morrisite-relationships.csv,familysearch_id,The Family Tree IDs of the two people.,
 morrisite-relationships.csv,other_familysearch_id,The Family Tree IDs of the two people.,
 morrisite-relationships.csv,source,"Where the relationship comes from. Most are from FamilySearch Family Tree, a shared, editable tree: treat them as leads and check the sources attached there.",
