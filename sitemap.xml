@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://morrisite.org/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://morrisite.org/history.html</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://morrisite.org/documents.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://morrisite.org/images.html</loc>
@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://morrisite.org/person/john-banks.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://morrisite.org/person/elizabeth-forscutt.html</loc>
@@ -417,6 +417,14 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://morrisite.org/person/gudmund-gudmundsen.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://morrisite.org/person/joseph-moss.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://morrisite.org/place/kington-fort.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -438,7 +446,7 @@
   </url>
   <url>
     <loc>https://morrisite.org/place/england-wales-denmark.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://morrisite.org/place/deer-lodge-valley.html</loc>
