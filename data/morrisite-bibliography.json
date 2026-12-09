@@ -1170,6 +1170,29 @@
   }
  },
  {
+  "id": "carter1952treasures",
+  "type": "book",
+  "note": "Carter, Kate B., comp. Treasures of Pioneer History. 6 vols. Salt Lake City: Daughters of Utah Pioneers, 1952–57. Vol. 2 (1953), p. 430, the text of DUP marker no. 112, “Pioneer Cannon”; vol. 6 (1957), pp. 54–55, Junius C. Banks, “John Banks,” a grandson’s sketch of John Banks.",
+  "keyword": "Books",
+  "editor": [
+   {
+    "family": "Carter",
+    "given": "Kate B."
+   }
+  ],
+  "title": "Treasures of Pioneer History",
+  "publisher": "Daughters of Utah Pioneers",
+  "publisher-place": "Salt Lake City",
+  "URL": "person/john-banks.html",
+  "issued": {
+   "date-parts": [
+    [
+     1952
+    ]
+   ]
+  }
+ },
+ {
   "id": "chase1990ezekiel",
   "type": "book",
   "note": "Chase, Neal. Ezekiel's Temple in Montana. Self-published, 1990.",
@@ -3465,6 +3488,27 @@
    "date-parts": [
     [
      1983
+    ]
+   ]
+  }
+ },
+ {
+  "id": "banks2009john",
+  "type": "webpage",
+  "note": "Banks, Gordon. “John Banks” and “Banks/Dean Genealogy.” Family history website, 2009–10. A descendant’s pages on John Banks, with the Jenson and Junius C. Banks sketches, a reprint of Howard’s 1976 article and genealogical records of the Banks and Kendal families, with census transcriptions. Website",
+  "keyword": "Video, audio, and web resources",
+  "author": [
+   {
+    "family": "Banks",
+    "given": "Gordon"
+   }
+  ],
+  "title": "John Banks",
+  "URL": "person/john-banks.html",
+  "issued": {
+   "date-parts": [
+    [
+     2009
     ]
    ]
   }

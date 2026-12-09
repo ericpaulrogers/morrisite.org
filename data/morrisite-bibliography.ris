@@ -592,6 +592,18 @@ ID  - carter1958our
 ER  - 
 
 TY  - BOOK
+ED  - Carter, Kate B.
+TI  - Treasures of Pioneer History
+PB  - Daughters of Utah Pioneers
+CY  - Salt Lake City
+PY  - 1952
+UR  - person/john-banks.html
+KW  - Books
+N1  - Carter, Kate B., comp. Treasures of Pioneer History. 6 vols. Salt Lake City: Daughters of Utah Pioneers, 1952–57. Vol. 2 (1953), p. 430, the text of DUP marker no. 112, “Pioneer Cannon”; vol. 6 (1957), pp. 54–55, Junius C. Banks, “John Banks,” a grandson’s sketch of John Banks.
+ID  - carter1952treasures
+ER  - 
+
+TY  - BOOK
 AU  - Chase, Neal
 TI  - Ezekiel's Temple in Montana
 PB  - Self-published
@@ -1748,6 +1760,16 @@ UR  - https://www.dialoguejournal.com/articles/career-of-a-counter-prophet-for-c
 KW  - Reviews
 N1  - Peterson, F. Ross. “Career of a Counter-Prophet.” Review of For Christ Will Come Tomorrow, by C. LeRoy Anderson. Dialogue: A Journal of Mormon Thought 16, no. 4 (Winter 1983): 155ff. Online
 ID  - peterson1983career
+ER  - 
+
+TY  - ELEC
+AU  - Banks, Gordon
+TI  - John Banks
+PY  - 2009
+UR  - person/john-banks.html
+KW  - Video, audio, and web resources
+N1  - Banks, Gordon. “John Banks” and “Banks/Dean Genealogy.” Family history website, 2009–10. A descendant’s pages on John Banks, with the Jenson and Junius C. Banks sketches, a reprint of Howard’s 1976 article and genealogical records of the Banks and Kendal families, with census transcriptions. Website
+ID  - banks2009john
 ER  - 
 
 TY  - ELEC
