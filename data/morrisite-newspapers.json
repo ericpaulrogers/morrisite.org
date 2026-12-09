@@ -235,6 +235,26 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18620703.2.2"
  },
  {
+  "id": "alexandriagazette18630428",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Alexandria Gazette",
+  "note": "Alexandria Gazette (Alexandria, Va.), April 28, 1863, p. 2; Weekly National Intelligencer (Washington, D.C.), April 30, 1863, p. 2. A news item from Salt Lake City of April 6 on the conviction of “a number of leading Morrisites,” “followers of old Josh Morris, an eccentric Welshman”; it calls the murder charge “trumped-up” and reports Governor Harding’s pardon. The earliest printed “Welshman” found so far (see Common errors). Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Alexandria Gazette",
+  "publisher-place": "Alexandria, Va.",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     4,
+     28
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.loc.gov/resource/sn85025007/1863-04-28/ed-1/?sp=2"
+ },
+ {
   "id": "sacramentodailyunion18630108",
   "type": "article-newspaper",
   "title": "Letter from Salt Lake",
@@ -649,6 +669,46 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=MDA18650214.2.11"
  },
  {
+  "id": "montanapost18660210",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Montana Post",
+  "note": "Montana Post (Virginia City), February 10, 1866, p. 4. Chapter 24 of the paper’s serial history of the vigilantes. In August 1864 the vigilantes pursuing Jem Kelly reach Meek and Gibson’s ferry on the Snake River, where “A family of Morrisites living in a cabin” cooks a pig for them; Kelly had boarded there. The earliest version of the story Leeson told in 1885 (see Chronology, August 1864). Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Montana Post",
+  "publisher-place": "Virginia City",
+  "issued": {
+   "date-parts": [
+    [
+     1866,
+     2,
+     10
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://mths.mt.gov/Research/collections/newspapers/mtnews"
+ },
+ {
+  "id": "dailystatesentinel18650224",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Daily State Sentinel",
+  "note": "Daily State Sentinel (Indianapolis), February 24, 1865, p. 2. An eastern paper’s summary of Utah dissent places Morris’s followers in “a town called Morristown, near Ogden,” where Morris “refused to pay tithes to the church.” The Weber settlement was Kington Fort; Morristown was a name used later for the Morrisite settlements at Soda Springs and in Montana. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Daily State Sentinel",
+  "publisher-place": "Indianapolis",
+  "issued": {
+   "date-parts": [
+    [
+     1865,
+     2,
+     24
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.loc.gov/resource/sn82015683/1865-02-24/ed-1/?sp=2"
+ },
+ {
   "id": "santacruzsentinel18660303",
   "type": "article-newspaper",
   "title": "Letter from Montana",
@@ -667,6 +727,45 @@
   },
   "page": "1",
   "URL": "https://cdnc.ucr.edu/?a=d&d=SCSW18660303.1.1"
+ },
+ {
+  "id": "montanapost18661110",
+  "type": "article-newspaper",
+  "title": "Montana",
+  "note": "Montana Post (Virginia City), November 10, 1866, p. 6. “Montana.” Reprinted in the Dallas Herald, January 12, 1867, p. 1. A travel sketch from Salt Lake City north mentions “Morrisville,” built by the followers of “a prophet who out-brighamed Brigham,” who taught them to take their neighbors’ cattle and grain, “a poor excuse for horse-stealing.” The survivors, it says, were escorted from the territory by U.S. soldiers and “settled in Montana, where they still reside.” No settlement was called Morrisville. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "Montana Post",
+  "publisher-place": "Virginia City",
+  "issued": {
+   "date-parts": [
+    [
+     1866,
+     11,
+     10
+    ]
+   ]
+  },
+  "page": "6",
+  "URL": "https://mths.mt.gov/Research/collections/newspapers/mtnews"
+ },
+ {
+  "id": "newyorktribune18670709",
+  "type": "article-newspaper",
+  "title": "[Untitled item], New-York Tribune",
+  "note": "New-York Tribune, July 9, 1867, p. 2. A correspondent’s letter from Utah: the Morrisites “are another class of dissenters,” who “denounce polygamy” and have “a strong settlement in Utah, at Soda Springs”; Soda Springs is in Idaho. Reprinted in the Worcester Daily Spy, July 10, 1867, and other papers. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "keyword": "Soda Springs and after, 1864–1869",
+  "container-title": "New-York Tribune",
+  "issued": {
+   "date-parts": [
+    [
+     1867,
+     7,
+     9
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.loc.gov/resource/sn83030214/1867-07-09/ed-1/?sp=2"
  },
  {
   "id": "missourirepublican18671115",
@@ -958,6 +1057,25 @@
   },
   "page": "4",
   "URL": "https://newspapers.lib.utah.edu/details?id=12895777"
+ },
+ {
+  "id": "newyorktribune18711122",
+  "type": "article-newspaper",
+  "title": "[Untitled item], New-York Tribune",
+  "note": "New-York Tribune, November 22, 1871, p. 2. Interview with George Q. Cannon. Asked about the Morrisites, Cannon calls the case “simply a process of law”: a band that had begun “depredations upon the stock of citizens,” two men seized when they came to the camp for their stock, a posse furnished after the sheriff’s attempts to serve the writs failed, and two of the posse killed. See How have outsiders described the Morrisites? Listed on https://morrisite.org/newspapers.html#np-1870",
+  "keyword": "Who was in command? 1870–1876",
+  "container-title": "New-York Tribune",
+  "issued": {
+   "date-parts": [
+    [
+     1871,
+     11,
+     22
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.loc.gov/resource/sn83030214/1871-11-22/ed-1/?sp=2"
  },
  {
   "id": "saltlakeherald18740412",
@@ -1327,8 +1445,8 @@
  {
   "id": "madisonian18771124",
   "type": "article-newspaper",
-  "title": "[Untitled item], Madisonian",
-  "note": "Madisonian (Virginia City, MT), November 24, 1877. An account of the Morrisites cited in the notes to H. H. Bancroft’s History of Utah (1889). Not yet found for this project. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "title": "Burton’s Butchery. A Brutal Mormon Murder Yet Unavenged. Some Incidents of the Morrisite Massacre as Related by an Eye Witness",
+  "note": "Madisonian (Virginia City, MT), November 24, 1877, p. 2. “Burton’s Butchery. A Brutal Mormon Murder Yet Unavenged. Some Incidents of the Morrisite Massacre as Related by an Eye Witness.” The account cited in the notes to H. H. Bancroft’s History of Utah (1889), told to the paper by “a citizen of Madison county who was present.” It is a memory fifteen years on, from a witness the paper does not name, and many of its details differ from the records (see Common errors): Banks as president with Cook and Parsons as counselors, the church called “The True Church of Jesus Christ of Latter-Day Saints,” a move to the Weber in the spring of 1862, orders from Brigham Young that millers not grind for them, “about 800 men, with four pieces of artillery,” and one Morrisite, one Mormon “and a Gentile” killed in the fighting. It gives Morris’s last words as “I have done no wrong; I have taught these people true principles” before Burton fired, and has Banks shot from behind at the surrender and later by a guard in the tent. An announcement two weeks earlier promised it (November 10, 1877, p. 2). Listed on https://morrisite.org/newspapers.html#np-1877",
   "keyword": "Burton’s arrest and trial, 1877–1879",
   "container-title": "Madisonian",
   "publisher-place": "Virginia City, MT",
@@ -1340,7 +1458,9 @@
      24
     ]
    ]
-  }
+  },
+  "page": "2",
+  "URL": "https://mths.mt.gov/Research/collections/newspapers/mtnews"
  },
  {
   "id": "sun18781114",
@@ -1381,6 +1501,25 @@
   },
   "page": "2",
   "URL": "https://washingtondigitalnewspapers.org/?a=d&d=PSA18781212.1.2"
+ },
+ {
+  "id": "dailylosangelesheral18790218",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Daily Los Angeles Herald",
+  "note": "Daily Los Angeles Herald, February 18, 1879, p. 2. A dispatch on the opening of Burton’s trial: Burton, “Deputy Sheriff of Salt Lake county,” went with a posse “numbering some 200 men, armed with cannon and rifles,” to arrest “some 100 men, women and children”; “the anti-Mormons” contend that Brigham Young ordered the Morrisites’ extermination. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Daily Los Angeles Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1879,
+     2,
+     18
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://www.loc.gov/resource/sn85042459/1879-02-18/ed-1/?sp=2"
  },
  {
   "id": "saltlakeherald18790221",
@@ -1440,7 +1579,7 @@
   "id": "newnorthwest18780607",
   "type": "article-newspaper",
   "title": "[Untitled item], New North-West",
-  "note": "New North-West, June 7, 1878, p. 3. The post office at Gwendale, Deer Lodge County, renamed Morristown; “as many of the people are Morrisites, we do not doubt that they will eventually take kindly to Morristown.” Listed on https://morrisite.org/newspapers.html#np-1877",
+  "note": "New North-West, June 7, 1878, p. 3. The post office at Gwendale, Deer Lodge County, renamed Morristown because the name was too like Glendale. The residents had refused the change two years before, the paper says, and the office “was named for Miss Gwen Evans, the first woman in Montana who pre-empted a quarter section of land in the Territory”; but “as many of the people are Morrisites, we do not doubt that they will eventually take kindly to Morristown.” Reprinted in the Bozeman Courier, June 13, 1878, p. 2. See Was Gwendale named for Gwenllian Evans? Listed on https://morrisite.org/newspapers.html#np-1877",
   "keyword": "Burton’s arrest and trial, 1877–1879",
   "container-title": "New North-West",
   "issued": {
@@ -1720,6 +1859,26 @@
   },
   "page": "2",
   "URL": "https://newspapers.lib.utah.edu/details?id=9926862"
+ },
+ {
+  "id": "madisonian18860305",
+  "type": "article-newspaper",
+  "title": "Murdered by Mormons. The Strange Career and Tragic Death of Joseph Morris",
+  "note": "Madisonian (Virginia City, MT), March 5, 1886, p. 4. “Murdered by Mormons. The Strange Career and Tragic Death of Joseph Morris.” From a Salt Lake City correspondent of the San Francisco Post. A retelling sympathetic to the Morrisites, with details found in no other account read so far: the warrant burned in the fort in front of the posse’s leaders, “Only nineteen men in the camp carried arms,” rockets sent for from Salt Lake to fire the camp but spoiled by Saturday’s rain, and Morris’s last words given as “Never! no, never!” It has “about five hundred men” under Burton, the first cannonball killing two women, Burton firing five shots at Morris and then shooting the young woman who called him a “bloodthirsty hellhound” while holding a dead mother’s baby, a prisoner’s wife crying out, “O, God! Is this another Mountain meadow massacre?” and the prisoners pardoned after a short imprisonment. The same story ran two months earlier in the Frontier (O’Neill City, Neb.), January 14, 1886, p. 6, and the Custer Chronicle (Custer City, Dakota Terr.), January 16, 1886. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Madisonian",
+  "publisher-place": "Virginia City, MT",
+  "issued": {
+   "date-parts": [
+    [
+     1886,
+     3,
+     5
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://mths.mt.gov/Research/collections/newspapers/mtnews"
  },
  {
   "id": "saltlakeherald18870325",
