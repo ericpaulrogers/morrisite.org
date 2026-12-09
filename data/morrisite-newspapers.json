@@ -1804,6 +1804,26 @@
   "URL": "https://www.loc.gov/resource/sn84036143/1881-05-12/ed-1/?sp=2"
  },
  {
+  "id": "dailycairobulletin18821001",
+  "type": "article-newspaper",
+  "title": "An Interesting Letter",
+  "note": "Daily Cairo Bulletin (Cairo, Ill.), October 1, 1882, p. 4. “An Interesting Letter,” dated San Francisco, September 19, 1882. A Cairo traveler’s account of the Union Pacific route. At Uintah station, “the scene of the Morrisite massacre,” he retells it: 1,000 men with five pieces of artillery under “Robert Barton,” three days’ fighting and “about 25 killed,” Burton shooting Morris “and two mormons who begged him to save their leader,” about 90 men and over 300 old men, women and children in the camp, and the prisoners made to work in ball and chain until Governor Harding pardoned them. Compare the Helena Weekly Herald traveler of May 1881. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Daily Cairo Bulletin",
+  "publisher-place": "Cairo, Ill.",
+  "issued": {
+   "date-parts": [
+    [
+     1882,
+     10,
+     1
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://www.loc.gov/resource/sn87082573/1882-10-01/ed-1/?sp=4"
+ },
+ {
   "id": "ogdenherald18830417",
   "type": "article-newspaper",
   "title": "Elder William Kendell. Another Valiant Veteran of Truth Laid to Rest from His Earthly Labors",
@@ -2490,6 +2510,25 @@
    ]
   },
   "URL": "https://www.latterdaytruth.org/"
+ },
+ {
+  "id": "saltlakeherald19031229",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Salt Lake Herald",
+  "note": "Salt Lake Herald, December 29, 1903, p. 1. Parley P. Prophet of South Weber, whose family lived on the old fort ground, dies of a brain hemorrhage moments after preaching the funeral sermon of a Mrs. Watts, aged eighty-eight. The paper calls South Weber, then the post office of Blaine, “the scene of the early Morrisite troubles” and says the place “was formerly called Morristown.” See Joseph Warner. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Salt Lake Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1903,
+     12,
+     29
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://www.loc.gov/collections/chronicling-america/?q=morrisites&dates=1903-12-29/1903-12-29"
  },
  {
   "id": "saltlakeherald19040311",
