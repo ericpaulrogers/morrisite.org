@@ -19,6 +19,64 @@
   "URL": "https://www.newspapers.com/image/349162442/"
  },
  {
+  "id": "aberdaretimes18610817",
+  "type": "article-newspaper",
+  "title": "A Split in the Mormon Camp",
+  "note": "Aberdare Times, August 17, 1861, p. 2. “A Split in the Mormon Camp.” A Cincinnati paper’s correspondent, writing from Fort Crittenden (the old Camp Floyd) on June 18, 1861: a new prophet, Joseph Morris, has arisen in Weber County near Ogden; he says God’s judgments will fall on Brigham Young and the church authorities “within the year 1861”; nearly everyone around him believes him, no one visits him without joining, and he lives about eighty miles from the fort. The Welsh translation in Baner ac Amserau Cymru (below), which names the paper as the Cincinnati Commercial, is fuller: the whole branch where Morris lives has joined him, “even the bishop (Richard Cook)” and his counselors, and he keeps two men to receive visitors and teach them the new doctrine. The earliest report yet found that names Cook. The Commercial itself has not yet been seen. Listed on https://morrisite.org/newspapers.html#np-1861",
+  "keyword": "Morris’s new church, 1861",
+  "container-title": "Aberdare Times",
+  "issued": {
+   "date-parts": [
+    [
+     1861,
+     8,
+     17
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://newspapers.library.wales/view/3020714/3020716/12/"
+ },
+ {
+  "id": "illustrateduskobserv18610817",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Illustrated Usk Observer and Raglan Herald",
+  "note": "Illustrated Usk Observer and Raglan Herald, August 17, 1861, p. 3. Reprint of: Aberdare Times, August 17, 1861, p. 2. “A Split in the Mormon Camp.” Listed on https://morrisite.org/newspapers.html#np-1861",
+  "keyword": "Morris’s new church, 1861",
+  "container-title": "Illustrated Usk Observer and Raglan Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1861,
+     8,
+     17
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.library.wales/view/3079800/3079803/35/"
+ },
+ {
+  "id": "baneracamseraucymru18610828",
+  "type": "article-newspaper",
+  "title": "Prophwyd newydd yn mhlith y Mormoniaid",
+  "note": "Baner ac Amserau Cymru (Denbigh), August 28, 1861, p. 10. “Prophwyd newydd yn mhlith y Mormoniaid” [A new prophet among the Mormons]. In Welsh; quoted here in translation. Reprint of: Aberdare Times, August 17, 1861, p. 2. “A Split in the Mormon Camp.” Listed on https://morrisite.org/newspapers.html#np-1861",
+  "keyword": "Morris’s new church, 1861",
+  "container-title": "Baner ac Amserau Cymru",
+  "publisher-place": "Denbigh",
+  "issued": {
+   "date-parts": [
+    [
+     1861,
+     8,
+     28
+    ]
+   ]
+  },
+  "page": "10",
+  "URL": "https://newspapers.library.wales/view/4258867/4258877/38/"
+ },
+ {
   "id": "wiltshireindependent18610912",
   "type": "article-newspaper",
   "title": "General Gleanings",
@@ -37,6 +95,46 @@
   },
   "page": "4",
   "URL": "https://www.newspapers.com/image/1382962258/"
+ },
+ {
+  "id": "northwaleschronicle18610914",
+  "type": "article-newspaper",
+  "title": "[Untitled item], North Wales Chronicle",
+  "note": "North Wales Chronicle (Bangor), September 14, 1861, p. 6. Reprint of: Wiltshire Independent (Devizes, England), September 12, 1861, p. 4. In “General Gleanings.” Listed on https://morrisite.org/newspapers.html#np-1861",
+  "keyword": "Morris’s new church, 1861",
+  "container-title": "North Wales Chronicle",
+  "publisher-place": "Bangor",
+  "issued": {
+   "date-parts": [
+    [
+     1861,
+     9,
+     14
+    ]
+   ]
+  },
+  "page": "6",
+  "URL": "https://newspapers.library.wales/view/4510805/4510811/56/"
+ },
+ {
+  "id": "welshman18610920",
+  "type": "article-newspaper",
+  "title": "Miscellaneous Intelligence",
+  "note": "The Welshman (Carmarthen), September 20, 1861, p. 3, in “Miscellaneous Intelligence.” Reprint of: Wiltshire Independent (Devizes, England), September 12, 1861, p. 4. In “General Gleanings.” Listed on https://morrisite.org/newspapers.html#np-1861",
+  "keyword": "Morris’s new church, 1861",
+  "container-title": "The Welshman",
+  "publisher-place": "Carmarthen",
+  "issued": {
+   "date-parts": [
+    [
+     1861,
+     9,
+     20
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.library.wales/view/4351343/4351346/14/"
  },
  {
   "id": "sacramentobee18620616",
@@ -233,6 +331,26 @@
   },
   "page": "1",
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18620703.2.2"
+ },
+ {
+  "id": "welshman18620718",
+  "type": "article-newspaper",
+  "title": "Llyn yr Halen",
+  "note": "The Welshman (Carmarthen), July 18, 1862, p. 4; Y Gwladgarwr (Aberdare), July 26, 1862, p. 1, under “Llyn yr Halen” [Salt Lake]. Two Welsh summaries of the London news. Both have Morris claiming to be “the prophet Moses reappeared on earth” (see Common errors in print). The Welshman gives “about 1000 Mormons” under Morris, a battle with “some troops,” and 147 prisoners. Y Gwladgarwr, in Welsh, says Morris lived by plundering his neighbors and that 174 of his followers were sent to prison. The force was a posse raised from the territorial militia, not troops; see the Morrisite War. Other links: Welsh Newspapers Online (Gwladgarwr): https://newspapers.library.wales/view/3083641/3083642/1/ Listed on https://morrisite.org/newspapers.html#np-1862",
+  "keyword": "The siege, 1862",
+  "container-title": "The Welshman",
+  "publisher-place": "Carmarthen",
+  "issued": {
+   "date-parts": [
+    [
+     1862,
+     7,
+     18
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://newspapers.library.wales/view/4351730/4351734/6/"
  },
  {
   "id": "alexandriagazette18630428",
@@ -537,6 +655,25 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18630617.2.13"
  },
  {
+  "id": "serencymru18630904",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Seren Cymru",
+  "note": "Seren Cymru, September 4, 1863, p. 2. A one-line news item in Welsh: many families have left the Mormons, and “they are called Morrisiaid” (Morrisites), the Welsh form of the name. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Seren Cymru",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     9,
+     4
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://newspapers.library.wales/view/3195564/3195566/5/"
+ },
+ {
   "id": "sacramentodailyunion18631014",
   "type": "article-newspaper",
   "title": "A New Colony",
@@ -752,7 +889,7 @@
   "id": "newyorktribune18670709",
   "type": "article-newspaper",
   "title": "[Untitled item], New-York Tribune",
-  "note": "New-York Tribune, July 9, 1867, p. 2. A correspondent’s letter from Utah: the Morrisites “are another class of dissenters,” who “denounce polygamy” and have “a strong settlement in Utah, at Soda Springs”; Soda Springs is in Idaho. Reprinted in the Worcester Daily Spy, July 10, 1867, and other papers. Listed on https://morrisite.org/newspapers.html#np-1864",
+  "note": "New-York Tribune, July 9, 1867, p. 2. A correspondent’s letter from Utah: the Morrisites “are another class of dissenters,” who “denounce polygamy” and have “a strong settlement in Utah, at Soda Springs”; Soda Springs is in Idaho. Reprinted in the Worcester Daily Spy, July 10, 1867, and other papers, and in Wales in the Pembrokeshire Herald, July 26, the Brecon Reporter, July 27, and the County Observer (Usk), August 3, 1867. Listed on https://morrisite.org/newspapers.html#np-1864",
   "keyword": "Soda Springs and after, 1864–1869",
   "container-title": "New-York Tribune",
   "issued": {
@@ -2457,6 +2594,32 @@
   },
   "page": "3",
   "URL": "https://newspapers.lib.utah.edu/details?id=12909164"
+ },
+ {
+  "id": "ydrych18920421",
+  "type": "article-newspaper",
+  "title": "Proffwyd Cymreig Walla Walla",
+  "note": "Y Drych (Utica, N.Y.), April 21, 1892, p. 1. Jonathan Edwards, “Proffwyd Cymreig Walla Walla” [The Welsh prophet of Walla Walla], dated Walla Walla, April 9. In Welsh. A minister at Walla Walla answers a reader’s question about William W. Davies, raised by a passage in James Bryce’s American Commonwealth. He retells Davies’s own account in Gilbert’s county history (1882): born at Eglwysfach, Denbighshire; a follower of Joseph Morris, “murdered by the Mormons in 1862”; a year at Soda Springs, then Virginia City and the Deer Lodge Valley until 1867; the two sons, the lawsuit and the move to California. He ends with hearsay that the family there had another boy “whom they call the Messiah.” Quoted in translation. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "author": [
+   {
+    "family": "Edwards",
+    "given": "Jonathan"
+   }
+  ],
+  "container-title": "Y Drych",
+  "publisher-place": "Utica, N.Y.",
+  "issued": {
+   "date-parts": [
+    [
+     1892,
+     4,
+     21
+    ]
+   ]
+  },
+  "page": "1",
+  "URL": "https://newspapers.library.wales/view/3540891/3540892/4/"
  },
  {
   "id": "sanfranciscochronicl18920619",
