@@ -1661,6 +1661,28 @@
   }
  },
  {
+  "id": "young1996strangite",
+  "type": "book",
+  "note": "Young, Frank J. Strangite Mormons: A Finding Aid. Vancouver, Wash.: Frank J. Young, 1996. A card file of James J. Strang’s followers at Voree, Beaver Island and elsewhere, each entry dated and sourced to the Strangite papers and records; it records the women ordained teachers and recorders on Beaver Island in 1853 and 1855. A copy was shared by Vickie Speek.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Young",
+    "given": "Frank J."
+   }
+  ],
+  "title": "Strangite Mormons: A Finding Aid",
+  "publisher": "Frank J. Young",
+  "publisher-place": "Wash.",
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  }
+ },
+ {
   "id": "anderson1976scattered",
   "type": "article-journal",
   "note": "Anderson, C. LeRoy. “The Scattered Morrisites.” Montana: The Magazine of Western History 26, no. 4 (Autumn 1976): 52–69.",
