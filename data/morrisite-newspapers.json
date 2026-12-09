@@ -941,6 +941,44 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=DAC18720414.2.24"
  },
  {
+  "id": "saltlakeherald18740412",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Salt Lake Herald",
+  "note": "Salt Lake Herald, April 12, 1874, p. 2; reprinted in the Ogden Junction, April 13, 1874. An editorial answering memorialists to Congress: “We are again told of the Morrisite affair. What have the Mormons to do with this?” The Morrisites, it says, were killed by a posse summoned by Acting Governor Frank Fuller to serve a writ of habeas corpus from Chief Justice Kinney, after resisting the officers for three days. Other links: Junction: https://newspapers.lib.utah.edu/details?id=23761948 Listed on https://morrisite.org/newspapers.html#np-1870",
+  "keyword": "Who was in command? 1870–1876",
+  "container-title": "Salt Lake Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1874,
+     4,
+     12
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://newspapers.lib.utah.edu/details?id=11590979"
+ },
+ {
+  "id": "ogdenjunction18750703",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Ogden Junction",
+  "note": "Ogden Junction, July 3, 1875, p. 2. A sketch of Soda Springs. “Lower town,” about half a mile west of Soda, has eight or ten houses and one store, “a dreary, dilapidated looking place,” and is “the remains of the Morrisite colony” that General Connor moved there; only one of them, the writer says, is still a real adherent of Morris. Listed on https://morrisite.org/newspapers.html#np-1870",
+  "keyword": "Who was in command? 1870–1876",
+  "container-title": "Ogden Junction",
+  "issued": {
+   "date-parts": [
+    [
+     1875,
+     7,
+     3
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://newspapers.lib.utah.edu/details?id=23763728"
+ },
+ {
   "id": "saltlakeherald18760204",
   "type": "article-newspaper",
   "title": "Legislative Assembly",
@@ -1152,6 +1190,25 @@
   },
   "page": "1",
   "URL": "https://www.loc.gov/resource/sn86092182/1877-09-15/ed-1/?sp=1"
+ },
+ {
+  "id": "saltlakeherald18771023",
+  "type": "article-newspaper",
+  "title": "Monstrous Charge against a Federal Official",
+  "note": "Salt Lake Herald, October 23, 1877, p. 2. “Monstrous Charge against a Federal Official.” Dr. Jeter Clinton, indicted for the murder of John Banks, sues Marshal William Nelson for $25,000 for false imprisonment, for his night in the penitentiary after his arrest. See John Banks. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Salt Lake Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     10,
+     23
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://newspapers.lib.utah.edu/details?id=11696719"
  },
  {
   "id": "saltlakeherald18771102",
@@ -1378,6 +1435,44 @@
   },
   "page": "1",
   "URL": "https://newspapers.lib.utah.edu/details?id=23169844"
+ },
+ {
+  "id": "saltlaketribune18790322",
+  "type": "article-newspaper",
+  "title": "Morrisite Massacre",
+  "note": "Salt Lake Tribune, March 22, 1879, p. 4. “Morrisite Massacre.” Letter of Abraham Taylor. One of the men convicted in 1863 writes after Burton’s acquittal: the meeting held by John Taylor and Wilford Woodruff, suits against members, a gang that harassed the camp, fines for refusing to drill, and the cost to him of the forfeiture of his property. See Abraham Taylor. Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Salt Lake Tribune",
+  "issued": {
+   "date-parts": [
+    [
+     1879,
+     3,
+     22
+    ]
+   ]
+  },
+  "page": "4",
+  "URL": "https://newspapers.lib.utah.edu/details?id=13014442"
+ },
+ {
+  "id": "saltlakeherald18790422",
+  "type": "article-newspaper",
+  "title": "Dismissed",
+  "note": "Salt Lake Herald, April 22, 1879, p. 3, “Dismissed”; Ogden Junction, April 23, 1879, p. 4. The murder case against Dr. Jeter Clinton, the posse’s surgeon, charged with killing John Banks while probing his wound, is dropped by the U.S. attorney; “the last of the Morrisite cases.” Other links: Junction: https://newspapers.lib.utah.edu/details?id=23766085 Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Salt Lake Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1879,
+     4,
+     22
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://newspapers.lib.utah.edu/details?id=11623274"
  },
  {
   "id": "sanfranciscochronicl18790227",
@@ -1626,6 +1721,25 @@
   },
   "page": "7",
   "URL": "https://newspapers.lib.utah.edu/details?id=10789274"
+ },
+ {
+  "id": "saltlaketribune18900112",
+  "type": "article-newspaper",
+  "title": "Morrisite Massacre. The Bloody Story of Persecution and Outrage",
+  "note": "Salt Lake Tribune, January 12, 1890, p. 6. “Morrisite Massacre. The Bloody Story of Persecution and Outrage.” Letter of Charles Ellis. The writer, who says he had the story from a man who was with Morris and saw him shot, retells it with many errors (see Common errors in print): Morris to Utah in 1851, a following of 700, “about a thousand men” under “R. T. Burton, sheriff,” the first shot killing “two women and a child,” Banks “shot in the back by an ‘angel’ named Brown,” and eight Morrisites killed. The letter goes on to William W. Davies’s colony at Walla Walla. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Salt Lake Tribune",
+  "issued": {
+   "date-parts": [
+    [
+     1890,
+     1,
+     12
+    ]
+   ]
+  },
+  "page": "6",
+  "URL": "https://newspapers.lib.utah.edu/details?id=12415801"
  },
  {
   "id": "daviscountyclipper18931102",
