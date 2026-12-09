@@ -84,6 +84,29 @@
   }
  },
  {
+  "id": "beadle1873undeveloped",
+  "type": "book",
+  "note": "Beadle, J. H. The Undeveloped West; or, Five Years in the Territories. Philadelphia: National Publishing Company, 1873. Page 677, on Soda Springs: “With Connor came eighty families of Morrisites,” who built “a considerable town”; many remained, and “the rest removed in a body to Washington Territory.” Connor reported fifty-three families in 1863; of those who later left, William W. Davies’s group went to Walla Walla, Washington Territory, in 1867, and others to Montana and Nevada. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Beadle",
+    "given": "J. H."
+   }
+  ],
+  "title": "The Undeveloped West; or, Five Years in the Territories",
+  "publisher": "National Publishing Company",
+  "publisher-place": "Philadelphia",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044097942353",
+  "issued": {
+   "date-parts": [
+    [
+     1873
+    ]
+   ]
+  }
+ },
+ {
   "id": "beadle1877western",
   "type": "book",
   "note": "Beadle, J. H. Western Wilds, and the Men Who Redeem Them. Cincinnati: Jones Brothers, 1877. Chapter 21, “The Fair Apostate—Continued,” pp. 340–43, retells the Morrisite story within the partly fictional tale of an English convert, “Willie Manson”: Morris as “a simple Welshman,” some five hundred people at the camp on the Weber, six hundred men and five guns under Burton, “Ninety-three able-bodied men” in the camp, and Burton riding in among the disarmed prisoners and emptying his revolver, killing Morris and two women and mortally wounding Banks. Its figures are not reliable. Chapter 23, pp. 371–73, describes Beadle’s own visit to Soda Springs in August 1872 (see Chronology). Internet Archive (an 1880 printing)",
@@ -102,6 +125,27 @@
    "date-parts": [
     [
      1877
+    ]
+   ]
+  }
+ },
+ {
+  "id": "bennett1882truth",
+  "type": "book",
+  "note": "Bennett, D. M. A Truth Seeker around the World. Vol. 4. 1882. Page 618 repeats Crofutt’s figures for the posse (see Crofutt below). HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Bennett",
+    "given": "D. M."
+   }
+  ],
+  "title": "A Truth Seeker around the World",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044014209530",
+  "issued": {
+   "date-parts": [
+    [
+     1882
     ]
    ]
   }
@@ -155,6 +199,27 @@
    "date-parts": [
     [
      1887
+    ]
+   ]
+  }
+ },
+ {
+  "id": "campbell1864idaho",
+  "type": "book",
+  "note": "Campbell, J. L. Idaho: Six Months in the New Gold Diggings. The Emigrant’s Guide Overland. New York, 1864. Pages 11–13, on Soda Springs (“from 300 to 500 inhabitants”): the Morrisites “number a little over one thousand,” “are mostly foreigners, and are led by a Scotchman named Dow”; they “believe in Joe Smith, but reject polygamy,” and came “under escort of United States troops.” Captain Black’s post laid out their town. See Alexander Dow. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Campbell",
+    "given": "J. L."
+   }
+  ],
+  "title": "Idaho: Six Months in the New Gold Diggings. The Emigrant’s Guide Overland",
+  "URL": "person/alexander-dow.html",
+  "issued": {
+   "date-parts": [
+    [
+     1864
     ]
    ]
   }
@@ -266,6 +331,27 @@
    "date-parts": [
     [
      1897
+    ]
+   ]
+  }
+ },
+ {
+  "id": "crofutt1872crofutts",
+  "type": "book",
+  "note": "Crofutt, George A. Crofutt’s Trans-Continental Tourist’s Guide. 3rd rev. ed. 1872. Page 96, at Uintah station: “500 men of Brigham Young’s Mormon Legion, and 500 men who volunteered for the occasion, with 5 pieces of artillery,” three days’ skirmishing, “a score or more” killed, and Burton shooting Morris “like a dog” and two women who begged for his life; credited to Hickman’s confession. Repeated in the guide’s later editions (for example 1875, p. 81) and copied by travelers (see Common errors). HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Crofutt",
+    "given": "George A."
+   }
+  ],
+  "title": "Crofutt’s Trans-Continental Tourist’s Guide",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=hvd.hn3lzw",
+  "issued": {
+   "date-parts": [
+    [
+     1872
     ]
    ]
   }
@@ -478,6 +564,27 @@
   }
  },
  {
+  "id": "fisk1864expedition",
+  "type": "book",
+  "note": "Fisk, James L. Expedition of Captain Fisk to the Rocky Mountains. Letter from the Secretary of War transmitting Captain Fisk’s report. Washington, 1864. Page 31: returning from the Montana mines late in 1863 by Connor’s military road, he “passed ‘Soda Springs,’ a small town of ‘Morrisites,’ seceders from Mormonism,” where Captain Black was camped with two companies of cavalry. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Fisk",
+    "given": "James L."
+   }
+  ],
+  "title": "Expedition of Captain Fisk to the Rocky Mountains",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=hvd.hwhj7i",
+  "issued": {
+   "date-parts": [
+    [
+     1864
+    ]
+   ]
+  }
+ },
+ {
   "id": "fuller1862order",
   "type": "manuscript",
   "note": "Fuller, Frank, Acting Governor of Utah Territory. Order to Gen. Daniel H. Wells, calling out the militia as a posse to arrest Joseph Morris, dated June 11, 1862, in this copy. Copy in a letter from Nauvoo Legion headquarters, January 14, 1871. A copy certified from the executive record in 1873 is dated June 12 (see Maxwell vs. Cannon). Utah Territorial Militia Records, series 2210, document 1,215. Utah State Archives, Salt Lake City. FamilySearch image (free account).",
@@ -568,6 +675,29 @@
   }
  },
  {
+  "id": "mcclure1869three",
+  "type": "book",
+  "note": "McClure, A. K. Three Thousand Miles through the Rocky Mountains. Philadelphia: J. B. Lippincott, 1869. Page 162 reprints his letter from Salt Lake City to the New-York Tribune (July 9, 1867): the Morrisites “are another class of dissenters” who “denounce polygamy.” See Newspapers. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "McClure",
+    "given": "A. K."
+   }
+  ],
+  "title": "Three Thousand Miles through the Rocky Mountains",
+  "publisher": "J. B. Lippincott",
+  "publisher-place": "Philadelphia",
+  "URL": "newspapers.html#np-1864",
+  "issued": {
+   "date-parts": [
+    [
+     1869
+    ]
+   ]
+  }
+ },
+ {
   "id": "keys1875keys",
   "type": "book",
   "note": "Keys of the Priesthood. [San Francisco]: John Nielson, [1875]. 14 pp. The Church History Library catalogs it as probably a tract of the Doves’ circle; whether it prints Morris’s revelation of that title is not known. M294.7 K44 1875.",
@@ -628,6 +758,31 @@
   }
  },
  {
+  "id": "richardson1866our",
+  "type": "book",
+  "note": "Richardson, Albert D. Our New States and Territories. New York: Beadle and Company, 1866. Page 68: Morris’s followers defeated in “a pitched battle,” the survivors “escorted from the Territory by United States soldiers” to Montana; the same passage as the Montana Post’s sketch of November 10, 1866 (see Newspapers). HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Richardson",
+    "given": "Albert D."
+   }
+  ],
+  "title": "Our New States and Territories",
+  "publisher": "Beadle and Company",
+  "publisher-place": "New York",
+  "URL": "newspapers.html#np-1864",
+  "issued": {
+   "date-parts": [
+    [
+     1866,
+     11,
+     10
+    ]
+   ]
+  }
+ },
+ {
   "id": "olive1884olive",
   "type": "book",
   "note": "The Olive Branch. San Francisco: James Dove & Co., 1884–. The Doves’ paper, which announced its own end in November 1884 (see Newspapers). Church History Library, M294.1 O48 1884-1885, cataloged as two volumes (Flake 5986).",
@@ -638,6 +793,21 @@
    "date-parts": [
     [
      1884
+    ]
+   ]
+  }
+ },
+ {
+  "id": "revue1877revue",
+  "type": "book",
+  "note": "Revue britannique. Paris, 1877, tomes 5–6, p. 232, in its American correspondence. In French. Makes Joseph Morris “for many years the alter ego of Brigham Young” until he decided to be a prophet himself, in 1862. He was not: Brigham Young and the apostles turned him away. HathiTrust",
+  "keyword": "Primary texts",
+  "title": "Revue britannique",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=coo.31924057404836",
+  "issued": {
+   "date-parts": [
+    [
+     1877
     ]
    ]
   }
@@ -847,6 +1017,31 @@
    "date-parts": [
     [
      1887
+    ]
+   ]
+  }
+ },
+ {
+  "id": "verbrugghe1879promenades",
+  "type": "book",
+  "note": "Verbrugghe, Louis, and Georges Verbrugghe. Promenades et chasses dans l’Amérique du Nord. Paris, 1879. In French. Page 124 retells the siege near “Unitah”: Burton bombards the camp, the Morrisites surrender, he shoots their chief with his revolver (“What do you think of your Prophet now?”) and kills two women who call him a murderer. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Verbrugghe",
+    "given": "Louis"
+   },
+   {
+    "family": "Verbrugghe",
+    "given": "Georges"
+   }
+  ],
+  "title": "Promenades et chasses dans l’Amérique du Nord",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=hvd.hx4q9x",
+  "issued": {
+   "date-parts": [
+    [
+     1879
     ]
    ]
   }
