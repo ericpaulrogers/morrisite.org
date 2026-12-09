@@ -1193,6 +1193,28 @@
   }
  },
  {
+  "id": "church1989church",
+  "type": "book",
+  "note": "Church Educational System. Church History in the Fulness of Times Student manual, Religion 341–343. Salt Lake City: The Church of Jesus Christ of Latter-day Saints, 1989; rev. ed. 2003. Chapter 30, “The Civil War Period,” pp. 380–91, includes a section, “The Morrisite Affair,” which its notes credit to E. B. Long, The Saints and the Union (1981), and B. H. Roberts; it is the only account found in current Church course materials. The manual remains in the Gospel Library, though since 2015 the institutes’ required courses have used other texts. The companion teacher manual (2001), lesson 30, lists Anderson (1981) and Howard (1976) for further reading. The Church’s later history, Saints, vol. 2 (2020), does not mention the Morrisites. See Common errors. Gospel Library",
+  "keyword": "Books",
+  "author": [
+   {
+    "literal": "Church Educational System"
+   }
+  ],
+  "title": "Church History in the Fulness of Times",
+  "publisher": "The Church of Jesus Christ of Latter-day Saints",
+  "publisher-place": "Salt Lake City",
+  "URL": "#common-errors",
+  "issued": {
+   "date-parts": [
+    [
+     1989
+    ]
+   ]
+  }
+ },
+ {
   "id": "chase1990ezekiel",
   "type": "book",
   "note": "Chase, Neal. Ezekiel's Temple in Montana. Self-published, 1990.",
