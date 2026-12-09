@@ -733,21 +733,23 @@
   }
  },
  {
-  "id": "us1874george",
+  "id": "us1873george",
   "type": "book",
-  "note": "U.S. Congress. House. George R. Maxwell vs. George Q. Cannon: Papers in the Case of Maxwell vs. Cannon, for a Seat as Delegate from Utah Territory in the Forty-third Congress. Washington, 1874. Evidence taken in the contest includes accounts of the Morrisite War; Van Dyk (1977) cites it as House Miscellaneous Document 49, 43rd Cong., 1st sess., pp. 58, 82 and 96. Not yet read for this guide. HathiTrust",
+  "note": "U.S. Congress. House. George R. Maxwell vs. George Q. Cannon: Papers in the Case of Maxwell vs. Cannon, for a Seat as Delegate from Utah Territory in the Forty-third Congress. Evidence of Contestant. Washington: Government Printing Office, 1873. 154 pp. House Miscellaneous Document 49, 43rd Cong., 1st sess. Depositions taken at Salt Lake City in December 1872 and January–February 1873 on the contested election of 1872, several of them on the Morrisite War: the Morrisite apostle Abraham Taylor (pp. 17–23), called for Maxwell; and, called for Cannon, former Acting Governor Frank Fuller (pp. 58–60, 94–95), the deputy marshal Theodore McKean (pp. 71–72), and two men of the posse, Andrew Burt and Albert Dewey (pp. 80–82). It prints a certified copy of Fuller’s requisition for the posse from the territory’s executive record (pp. 96–97). Read for this guide in December 2026. HathiTrust",
   "keyword": "Primary texts",
   "author": [
    {
     "literal": "U.S. Congress. House"
    }
   ],
-  "title": "George R. Maxwell vs. George Q. Cannon: Papers in the Case of Maxwell vs. Cannon, for a Seat as Delegate from Utah Territory in the Forty-third Congress",
-  "URL": "https://catalog.hathitrust.org/Record/009038654",
+  "title": "George R. Maxwell vs. George Q. Cannon: Papers in the Case of Maxwell vs. Cannon, for a Seat as Delegate from Utah Territory in the Forty-third Congress. Evidence of Contestant",
+  "publisher": "Government Printing Office",
+  "publisher-place": "Washington",
+  "URL": "person/abraham-taylor.html",
   "issued": {
    "date-parts": [
     [
-     1874
+     1873
     ]
    ]
   }
