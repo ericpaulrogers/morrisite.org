@@ -1438,6 +1438,24 @@
   "URL": "https://washingtondigitalnewspapers.org/?a=d&d=WALLAWALLASTATE18810101.1.2"
  },
  {
+  "id": "wallawallaunion18790301",
+  "type": "article-newspaper",
+  "title": "The Morrisites Murder Case",
+  "note": "Walla Walla Union, March 1, 1879, p. 2, “The Morrisites Murder Case”; March 13, 1880, p. 3, “Diphtheria”; June 4, 1881, p. 3, “An Angel on the Muscle”; September 3, 1881, p. 2, “Married.” Cited by Melvin Richard Van Dyk (1977; see the Bibliography): the diphtheria in Davies’s camp in February 1880 and the deaths of his two sons; the arrest and fine of the man the farmers called the camp’s “Destroying Angel” for beating a Mill Creek farmer; and Davies’s marriage to Cornelia Perkins on September 1, 1881. The Union is not in Washington Digital Newspapers. Not yet read for this guide. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Walla Walla Union",
+  "issued": {
+   "date-parts": [
+    [
+     1879,
+     3,
+     1
+    ]
+   ]
+  },
+  "page": "2"
+ },
+ {
   "id": "helenaweeklyherald18810512",
   "type": "article-newspaper",
   "title": "[Untitled item], Helena Weekly Herald",

@@ -733,6 +733,26 @@
   }
  },
  {
+  "id": "us1874george",
+  "type": "book",
+  "note": "U.S. Congress. House. George R. Maxwell vs. George Q. Cannon: Papers in the Case of Maxwell vs. Cannon, for a Seat as Delegate from Utah Territory in the Forty-third Congress. Washington, 1874. Evidence taken in the contest includes accounts of the Morrisite War; Van Dyk (1977) cites it as House Miscellaneous Document 49, 43rd Cong., 1st sess., pp. 58, 82 and 96. Not yet read for this guide. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "literal": "U.S. Congress. House"
+   }
+  ],
+  "title": "George R. Maxwell vs. George Q. Cannon: Papers in the Case of Maxwell vs. Cannon, for a Seat as Delegate from Utah Territory in the Forty-third Congress",
+  "URL": "https://catalog.hathitrust.org/Record/009038654",
+  "issued": {
+   "date-parts": [
+    [
+     1874
+    ]
+   ]
+  }
+ },
+ {
   "id": "whitney1893history",
   "type": "book",
   "note": "Whitney, Orson F. History of Utah. Vol. 2. Salt Lake City: George Q. Cannon & Sons, 1893. Pages 48–57 cover the Morrisite War and pp. 99–101 the trials, the pardons of “the whole seventy-six” and the grand jury; the account follows Richard W. Young (1890) and adds a later recollection by Wilford Woodruff (p. 50 n.; see the Chronology under February 11, 1861). Internet Archive",
@@ -938,6 +958,28 @@
    "date-parts": [
     [
      2010
+    ]
+   ]
+  }
+ },
+ {
+  "id": "anderson1942deseret",
+  "type": "book",
+  "note": "Anderson, Nels. Deseret Saints: The Mormon Frontier in Utah. Chicago: University of Chicago Press, 1942. Page 224 touches on the Morrisites. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Anderson",
+    "given": "Nels"
+   }
+  ],
+  "title": "Deseret Saints: The Mormon Frontier in Utah",
+  "publisher": "University of Chicago Press",
+  "publisher-place": "Chicago",
+  "issued": {
+   "date-parts": [
+    [
+     1942
     ]
    ]
   }
@@ -1191,6 +1233,28 @@
   }
  },
  {
+  "id": "jenson1941encyclopedic",
+  "type": "book",
+  "note": "Jenson, Andrew. Encyclopedic History of the Church of Jesus Christ of Latter-day Saints. Salt Lake City: Deseret News Publishing Company, 1941. Pages 540–41 on the Morrisites. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Jenson",
+    "given": "Andrew"
+   }
+  ],
+  "title": "Encyclopedic History of the Church of Jesus Christ of Latter-day Saints",
+  "publisher": "Deseret News Publishing Company",
+  "publisher-place": "Salt Lake City",
+  "issued": {
+   "date-parts": [
+    [
+     1941
+    ]
+   ]
+  }
+ },
+ {
   "id": "just2026coyote",
   "type": "book",
   "note": "Just, Rick, with Judith Austin. Coyote Moon: How a Pioneer Woman Survived a Religious Cult, Personal Heartbreak, and Denied Justice. Cedar Creek Press, 2026. A novel about Emma Thompson (Emma Thompson Just of the roll), drawn by a relative from her journals and from what she told her daughter Agnes, with gaps filled by the author’s conjecture; Kirkus Reviews, 2026. Fiction: not cited as a source on this site.",
@@ -1206,6 +1270,29 @@
    "date-parts": [
     [
      2026
+    ]
+   ]
+  }
+ },
+ {
+  "id": "klemgard1974peter",
+  "type": "book",
+  "note": "Klemgard, P. E. Peter, James and John: An Historical Novel. Pacific Northwest Pioneers Series. Pullman, Wash.: Rural Press, 1974. A novel; listed in Van Dyk’s bibliography (1977) but not cited in his text. Whether it draws on the family of Peter C. Klemgard is not yet known.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Klemgard",
+    "given": "P. E."
+   }
+  ],
+  "title": "Peter, James and John: An Historical Novel",
+  "publisher": "Rural Press",
+  "publisher-place": "Wash.",
+  "URL": "person/peter-c-klemgard.html",
+  "issued": {
+   "date-parts": [
+    [
+     1974
     ]
    ]
   }
@@ -1282,6 +1369,28 @@
   }
  },
  {
+  "id": "mulder1957homeward",
+  "type": "book",
+  "note": "Mulder, William. Homeward to Zion: The Mormon Migration from Scandinavia. Minneapolis: University of Minnesota Press, 1957. Page 184 on the Scandinavian Morrisites. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Mulder",
+    "given": "William"
+   }
+  ],
+  "title": "Homeward to Zion: The Mormon Migration from Scandinavia",
+  "publisher": "University of Minnesota Press",
+  "publisher-place": "Minneapolis",
+  "issued": {
+   "date-parts": [
+    [
+     1957
+    ]
+   ]
+  }
+ },
+ {
   "id": "reid1973letters",
   "type": "book",
   "note": "Reid, Agnes Just. Letters of Long Ago. Tanner Trust Fund ed. Introduction by Brigham D. Madsen, xi–xviii. Salt Lake City: University of Utah Library, 1973. First published Caldwell, ID: Caxton Printers, 1923. The recollections of Emma Thompson Just, a Morrisite and original settler of Soda Springs, written by her daughter in the form of letters to Emma’s father; Emma read the manuscript. The letter dated March 8, 1879, “The Witness Stand” (1923 ed., pp. 59–64), recalls the siege and her testimony at Burton’s trial. 1923 edition online",
@@ -1322,6 +1431,50 @@
    "date-parts": [
     [
      2006
+    ]
+   ]
+  }
+ },
+ {
+  "id": "rich1972ensign",
+  "type": "book",
+  "note": "Rich, Russell R. Ensign to the Nations: A History of the Church from 1846 to the Present. Provo: Brigham Young University Publications, 1972. Pages 299–300 on Morris and the Morrisite War. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Rich",
+    "given": "Russell R."
+   }
+  ],
+  "title": "Ensign to the Nations: A History of the Church from 1846 to the Present",
+  "publisher": "Brigham Young University Publications",
+  "publisher-place": "Provo",
+  "issued": {
+   "date-parts": [
+    [
+     1972
+    ]
+   ]
+  }
+ },
+ {
+  "id": "roberts1930comprehensive",
+  "type": "book",
+  "note": "Roberts, B. H. A Comprehensive History of the Church of Jesus Christ of Latter-day Saints, Century I. Vol. 5. Salt Lake City: Deseret News Press, 1930. Van Dyk cites pp. 41–48 on the Morrisites, the posse and Morris’s death. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Roberts",
+    "given": "B. H."
+   }
+  ],
+  "title": "A Comprehensive History of the Church of Jesus Christ of Latter-day Saints, Century I",
+  "publisher": "Deseret News Press",
+  "publisher-place": "Salt Lake City",
+  "issued": {
+   "date-parts": [
+    [
+     1930
     ]
    ]
   }
@@ -1459,6 +1612,48 @@
    "date-parts": [
     [
      1989
+    ]
+   ]
+  }
+ },
+ {
+  "id": "werner1925brigham",
+  "type": "book",
+  "note": "Werner, M. R. Brigham Young. New York: Harcourt, Brace and Company, 1925. Pages 435–36 on the Morrisites and their successor prophets. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Werner",
+    "given": "M. R."
+   }
+  ],
+  "title": "Brigham Young",
+  "issued": {
+   "date-parts": [
+    [
+     1925
+    ]
+   ]
+  }
+ },
+ {
+  "id": "west1957kingdom",
+  "type": "book",
+  "note": "West, Ray B., Jr. Kingdom of the Saints: The Story of Brigham Young and the Mormons. New York: Viking Press, 1957. Page 289 on the camp at Kington Fort. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "West",
+    "given": "Ray B., Jr"
+   }
+  ],
+  "title": "Kingdom of the Saints: The Story of Brigham Young and the Mormons",
+  "publisher": "Viking Press",
+  "publisher-place": "New York",
+  "issued": {
+   "date-parts": [
+    [
+     1957
     ]
    ]
   }
@@ -1652,6 +1847,27 @@
   }
  },
  {
+  "id": "ball1933life",
+  "type": "article-journal",
+  "note": "Ball, Isaac B. “Life Story of the Mission and Spiritual Experience of Patriarch Gaston L. Braley of the San Francisco Stake of Zion.” Interview, Berkeley, Calif., 1933. Unpublished. Braley was one of the missionaries who met the former Davies followers at Walla Walla in 1897 (see the Chronology). Listed in Van Dyk’s bibliography (1977); where it is held is not known.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Ball",
+    "given": "Isaac B."
+   }
+  ],
+  "title": "Life Story of the Mission and Spiritual Experience of Patriarch Gaston L. Braley of the San Francisco Stake of Zion",
+  "URL": "history.html#c-1897-walla-walla",
+  "issued": {
+   "date-parts": [
+    [
+     1933
+    ]
+   ]
+  }
+ },
+ {
   "id": "braby2015abode",
   "type": "article-journal",
   "note": "Braby, Junia Silsby. “An Abode in the Wilderness: Charles B. Thompson’s Communal Society in Western Iowa.” John Whitmer Historical Association Journal 35, no. 1 (Spring/Summer 2015): 84–103. On the Baneemyites at Preparation, Iowa, and the RLDS missionaries’ objections to Thompson’s “regeneration” and “transmigration of the soul” (p. 100); cited on the reincarnation question.",
@@ -1679,7 +1895,7 @@
  {
   "id": "blankenship1929mill",
   "type": "manuscript",
-  "note": "Blankenship, Russell. “The Mill Creek Messiah.” 1929. On William W. Davies. The Church History Library holds a copy (M294.8 B642m 1929); where it was first published is not yet known.",
+  "note": "Blankenship, Russell. “The Mill Creek Messiah.” Up-To-The-Times Magazine 24 (November 1929): 1–5, 42–48. On William W. Davies. The place of publication is from Van Dyk’s bibliography (1977). The Church History Library holds a copy (M294.8 B642m 1929).",
   "keyword": "Articles and papers",
   "author": [
    {
@@ -1688,6 +1904,9 @@
    }
   ],
   "title": "The Mill Creek Messiah",
+  "container-title": "Up-To-The-Times Magazine",
+  "volume": "24",
+  "page": "1–5",
   "issued": {
    "date-parts": [
     [
@@ -2074,6 +2293,29 @@
    "date-parts": [
     [
      1976
+    ]
+   ]
+  }
+ },
+ {
+  "id": "spendlove1970bloody",
+  "type": "article-journal",
+  "note": "Spendlove, Earl. “Bloody Sunday at Kingston Fort.” The West 13 (October 1970): 10–13. A popular retelling. Cited by Van Dyk (1977); not yet read for this guide.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Spendlove",
+    "given": "Earl"
+   }
+  ],
+  "title": "Bloody Sunday at Kingston Fort",
+  "container-title": "The West",
+  "volume": "13",
+  "page": "10–13",
+  "issued": {
+   "date-parts": [
+    [
+     1970
     ]
    ]
   }
@@ -2550,7 +2792,7 @@
  {
   "id": "van1977morrisites",
   "type": "thesis",
-  "note": "Van Dyk, Melvin Richard. “Morrisites and Daviesites: Forays into Communal Living.” M.A. thesis, Washington State University, 1977. vi, 76 leaves; bibliography, leaves 71–75. Copies at WSU’s Holland and Terrell Libraries and its Manuscripts, Archives and Special Collections, call number WSU H3 1977 V3 (WorldCat 41678066). Zbaraschuk (1989) calls it the fullest scholarly account of Davies and the 1880–81 trial, notes that Van Dyk found parts of the case file in the courthouse vault that Stevens had missed, and acknowledges the loan of Van Dyk’s research notes. Not yet read for this guide.",
+  "note": "Van Dyk, Melvin Richard. “Morrisites and Daviesites: Forays into Communal Living.” M.A. thesis, Washington State University, 1977. vi, 76 leaves; bibliography, leaves 71–75. Copies at WSU’s Holland and Terrell Libraries and its Manuscripts, Archives and Special Collections, call number WSU H3 1977 V3 (WorldCat 41678066). Zbaraschuk (1989) calls it the fullest scholarly account of Davies and the 1880–81 trial, notes that Van Dyk found parts of the case file in the courthouse vault that Stevens had missed, and acknowledges the loan of Van Dyk’s research notes. Read for this guide in December 2026 from a scan made by WSU’s Manuscripts, Archives and Special Collections for research use. Chapters 1 and 2 summarize printed accounts of American utopianism and of Morris and add no new source. Chapter 3 (pp. 45–63), on Davies’s community and the 1880–81 suit, rests on the case file, including transcript pages beyond those on the county’s microfilm, and on the Walla Walla Union, Stevens, Blankenship and Gilbert. Its figures for the judgment ($3,750, May 22, 1881) and for a single sale on July 1 differ from the court papers this guide follows (see the case file under Repositories).",
   "keyword": "Theses",
   "author": [
    {
