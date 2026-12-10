@@ -1,5 +1,24 @@
 [
  {
+  "id": "latterdaysaintsmille18610228",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Latter-day Saints’ Millennial Star",
+  "note": "Latter-day Saints’ Millennial Star (Liverpool) 23 (1861): 271. Extract of a letter from R. L. Campbell to George Q. Cannon, G. S. L. City, February 28, 1861. One sentence among Salt Lake news: “Richard Cook and fifteen others, of South Weber, were cut off from the Church by Elders Woodruff and Taylor, on their recent tour north, for following the Prophet Morris.” The earliest printed mention of Morris yet found. See the Chronology. Checked against the page image. Listed on https://morrisite.org/newspapers.html#np-1861",
+  "keyword": "Morris’s new church, 1861",
+  "container-title": "Latter-day Saints’ Millennial Star",
+  "publisher-place": "Liverpool",
+  "issued": {
+   "date-parts": [
+    [
+     1861,
+     2,
+     28
+    ]
+   ]
+  },
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433082159975&seq=285"
+ },
+ {
   "id": "chicagotribune18610717",
   "type": "article-newspaper",
   "title": "[Untitled item], Chicago Tribune",
