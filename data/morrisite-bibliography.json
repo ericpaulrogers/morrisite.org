@@ -675,6 +675,27 @@
   }
  },
  {
+  "id": "jarman1884u",
+  "type": "book",
+  "note": "Jarman, W. U.S.A., Uncle Sam’s Abscess; or, Hell upon Earth for U.S., Uncle Sam. 1884. Pages 148–49 and 157 reprint, in quotation marks and without credit, Beadle’s account of the Morrisites from Life in Utah (1870), with its “not more than ninety able-bodied men” and “over three hundred women and children.” HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Jarman",
+    "given": "W."
+   }
+  ],
+  "title": "U.S.A., Uncle Sam’s Abscess; or, Hell upon Earth for U.S., Uncle Sam",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015039415115",
+  "issued": {
+   "date-parts": [
+    [
+     1884
+    ]
+   ]
+  }
+ },
+ {
   "id": "mcclure1869three",
   "type": "book",
   "note": "McClure, A. K. Three Thousand Miles through the Rocky Mountains. Philadelphia: J. B. Lippincott, 1869. Page 162 reprints his letter from Salt Lake City to the New-York Tribune (July 9, 1867): the Morrisites “are another class of dissenters” who “denounce polygamy.” See Newspapers. HathiTrust",
@@ -707,6 +728,27 @@
    "date-parts": [
     [
      1875
+    ]
+   ]
+  }
+ },
+ {
+  "id": "luke1884journey",
+  "type": "book",
+  "note": "Luke, L. D. A Journey from the Atlantic to the Pacific Coast by Way of Salt Lake City. 1884. Page 26: Morris’s 390 followers attacked “in their defenceless state”; Morris “and twenty or thirty more” shot down; the rest taken to Salt Lake City “as slaves.” See Common errors. HathiTrust",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Luke",
+    "given": "L. D."
+   }
+  ],
+  "title": "A Journey from the Atlantic to the Pacific Coast by Way of Salt Lake City",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=wu.89073115750",
+  "issued": {
+   "date-parts": [
+    [
+     1884
     ]
    ]
   }
@@ -808,6 +850,21 @@
    "date-parts": [
     [
      1877
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sandette1878sandette",
+  "type": "book",
+  "note": "“Sandette” [pseud.]. My Queen: A Romance of the Great Salt Lake. 1878. A novel. Page 290 says the sect of Morrisites sprang “from the blood of Joseph Morris and his associates (shot by the Mormons because they assumed to have revelations)” and was driven out of the territory. HathiTrust",
+  "keyword": "Primary texts",
+  "title": "Sandette",
+  "URL": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433076073703",
+  "issued": {
+   "date-parts": [
+    [
+     1878
     ]
    ]
   }
