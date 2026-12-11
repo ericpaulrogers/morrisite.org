@@ -313,7 +313,7 @@
 "Nuttor, William",1880,"Buffalo County, Nebraska",40.7,-99.08,sure,census,"1880 U.S. census (Ancestry index), Shelton, Buffalo Co., NE, as William Nutter"
 "Nuttor, William",1906,Nebraska (place not given),41.5,-99.8,sure,death,Died 1906 in Nebraska (Family Tree)
 "Olsen, Lars",1880,"Deer Lodge County, Montana",46.3,-112.8,sure,census,"1880 U.S. census, Cottonwood Creek, Deer Lodge, MT"
-"Olsen, Ole",1888,Montana (place not given),46.9,-110.4,probable,death,Died 1888 in Montana (Family Tree)
+"Olsen, Ole",1888,"Deer Lodge County, Montana",46.3,-112.8,sure,death,Died 1888 at Deer Lodge; buried Hillcrest Cemetery (Saints’ Herald; Find a Grave 65300956)
 "Park, Ann",1870,"Carson Valley, Douglas County, Nevada",38.98,-119.83,sure,census,"1870 U.S. census, Douglas Co., NV (dwelling 128)"
 "Park, Ann",1880,"Carson Valley, Douglas County, Nevada",38.98,-119.83,sure,census,"1880 U.S. census, Carson Valley, Douglas, NV"
 "Park, Ann",1889,Nevada (place not given),39.3,-116.6,probable,death,Died 1889 in Nevada (Family Tree)
@@ -432,3 +432,9 @@
 "Hill, Eleazar",1922,California (place not given),37.2,-119.5,probable,death,"Died at Tollhouse, Fresno County, January 6, 1922 (Find a Grave memorial 256529482; Fresno Bee, January 7, 1922, p. 5; Church History Biographical Database)"
 "Hill, William H.",1907,Oregon (place not given),43.9,-120.6,probable,death,"Died at Salem, Oregon, October 1907; buried Lee Mission Cemetery (Oregon certificate of death, Marion County, 1907, no. 4931; Find a Grave memorial 27402514)"
 "Klingbeck, Frederick V.",1900,"Payette Valley (Emmett), Idaho",43.87,-116.5,sure,census,"1900 census, Boise Co., Idaho, Lower Squaw precinct (ED 32, sheets 7B-8A, dw 201): Warren Klingback, b. Denmark June 1850, with nephew Charles Klingback"
+"Olsen, Ole",1870,"Deer Lodge County, Montana",46.3,-112.8,sure,census,"1870 U.S. census, Deer Lodge, MT, p. 13: Ole Oleson, 60, with Josephine 8"
+"Olsen, Ole",1880,"Deer Lodge County, Montana",46.3,-112.8,sure,census,"1880 U.S. census, Deer Lodge Valley, MT: in the household of his son Lars"
+"Olsen, Lars",1870,"Deer Lodge County, Montana",46.3,-112.8,sure,census,"1870 U.S. census, Deer Lodge, MT, p. 13, line 40: Lars Oleson, 32"
+"Olsen, Lars",1872,"Deer Lodge County, Montana",46.3,-112.8,sure,testimony,"Witness to Ole Olsen’s naturalization, Deer Lodge County district court, July 30, 1872"
+"Olsen, Lars",1889,"Deer Lodge County, Montana",46.3,-112.8,sure,marriage,"Marriage license, Deer Lodge County, Apr. 24, 1889: son of Ole Olesen and Anna Jensen"
+"Olsen, Lars",1908,"Deer Lodge County, Montana",46.3,-112.8,probable,death,"Died at Deer Lodge, Jan. 31, 1908 (Montana county births and deaths, in Family Tree)"
