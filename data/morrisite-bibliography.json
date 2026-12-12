@@ -4084,6 +4084,24 @@
   "URL": "https://www.lostmormonism.com/james-brighouse/"
  },
  {
+  "id": "lost2016joseph",
+  "type": "webpage",
+  "note": "“Joseph Morris and the Morrisite War.” Lost Mormonism, September 30, 2016. A short popular summary drawn from Wikipedia and the Utah History Encyclopedia; its statements about reincarnation are uncited (for what the sources show, see Where did the Morrisite teaching of reincarnation come from?). Website",
+  "keyword": "Video, audio, and web resources",
+  "title": "Joseph Morris and the Morrisite War",
+  "container-title": "Lost Mormonism",
+  "URL": "questions.html#q-reincarnation",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     9,
+     30
+    ]
+   ]
+  }
+ },
+ {
   "id": "johnson2007morrisites",
   "type": "song",
   "note": "Johnson, Brandon. “The Morrisites.” Beehive Archive, Utah Humanities, 2007. Radio segment.",
