@@ -83,8 +83,9 @@ Hodgkiss,Hodgkiss,1,0,0
 Hollenbeck,Hollenbeck,0,1,0
 Holt,Holt,4,0,0
 Howels,Howels,0,1,0
+Hughes,Hughes,0,1,0
 Jacobson,Jacobson; Jacobsen,2,0,0
-James,James,2,1,1
+James,James,2,2,1
 Jansen,Jansen; Janson,0,0,2
 Jensen,Jensen; Jenson,14,1,3
 Johnson,Johnson; Johnsen; Johansen,0,1,12
@@ -92,6 +93,7 @@ Jones,Jones,8,1,0
 Joramsen,Joramsen,1,0,0
 Jorgensen,Jorgensen; Jorgenson; Jørgensen,0,0,2
 Just,Just,0,0,1
+Keehorn,Keehorn,0,1,0
 Kelley,Kelley,0,1,0
 Kendell,Kendell,2,0,0
 Klemgard,Klemgard,3,0,0
@@ -106,11 +108,13 @@ Larsen,Larsen; Larson,5,0,1
 LeBaron,LeBaron,2,0,0
 Ledgeway,Ledgeway,2,0,0
 Lee,Lee,3,0,0
+Leigh,Leigh,0,1,0
 Livingstone,Livingstone; Livingston,2,0,0
-Lloyd,Lloyd,2,0,0
+Lloyd,Lloyd,2,1,0
 Loasle,Loasle,2,0,0
 Lorensen,Lorensen,1,0,0
 Lorentzen,Lorentzen,2,0,0
+Lowe,Lowe,0,1,0
 Lundgreen,Lundgreen,1,0,0
 Madson,Madson; Madsen,1,0,0
 Magee,Magee,4,0,0
@@ -125,7 +129,7 @@ Meilheden,Meilheden,2,0,0
 Merrick,Merrick,1,0,0
 Michaelson,Michaelson; Michelsen,3,0,0
 Mikkleson,Mikkleson; Mikkelsen; Mickelson,1,0,0
-Miller,Miller,5,1,0
+Miller,Miller,5,2,0
 Moffat,Moffat,0,1,0
 Moller,Moller; Møller,1,0,0
 Morris,Morris,2,2,0
@@ -149,6 +153,7 @@ Perkins,Perkins,0,2,0
 Petersen,Petersen; Peterson; Pedersen; Pederson,11,1,8
 Petrie,Petrie,2,0,0
 Poulsen,Poulsen; Poulson; Paulsen; Paulson,2,0,0
+Powell,Powell,0,1,0
 Price,Price,1,0,0
 Rasmussen,Rasmussen; Rasmusson; Rasmusen,6,1,1
 Reed,Reed,1,0,0
@@ -186,7 +191,7 @@ Werner,Werner,1,0,0
 White,White,3,0,0
 Wilcox,Wilcox,1,0,0
 Willadson,Willadson; Villadsen,5,0,0
-Williams,Williams,1,1,0
+Williams,Williams,1,2,0
 Williamsen,Williamsen; Williamson,0,1,0
 Winn,Winn,1,0,0
 Wood,Wood,0,1,0
