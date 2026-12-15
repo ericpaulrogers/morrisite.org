@@ -1877,6 +1877,56 @@
   }
  },
  {
+  "id": "shields2021divergent",
+  "type": "book",
+  "note": "Shields, Steven L. Divergent Paths of the Restoration: An Encyclopedia of the Smith–Rigdon Movement. 5th ed. Salt Lake City: Signature Books, 2021. “Order of Enoch” (§5.4) and James Brighouse’s later Salt Lake City group (§5.4.1); the entry does not mention Morris. Google Books. Earlier editions include the 3rd ed., rev. and enl. (Bountiful, UT: Restoration Research, 1982), where the Order of Enoch is at p. 106, as cited by Wikipedia; not examined.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Shields",
+    "given": "Steven L."
+   }
+  ],
+  "title": "Divergent Paths of the Restoration: An Encyclopedia of the Smith–Rigdon Movement",
+  "publisher": "Signature Books",
+  "publisher-place": "Salt Lake City",
+  "URL": "https://books.google.com/books?id=ZV2lEQAAQBAJ",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  }
+ },
+ {
+  "id": "smith2018lot",
+  "type": "book",
+  "note": "Smith, Carmen R., and Talana S. Hooper. Lot Smith: Mormon Pioneer and American Frontiersman. Salt Lake City: Greg Kofford Books, 2018. Biography by family members, drawing on the Davis County court minutes for his years as sheriff. See Was Lot Smith at the siege?",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Carmen R."
+   },
+   {
+    "family": "Hooper",
+    "given": "Talana S."
+   }
+  ],
+  "title": "Lot Smith: Mormon Pioneer and American Frontiersman",
+  "publisher": "Greg Kofford Books",
+  "publisher-place": "Salt Lake City",
+  "URL": "questions.html#q-lot-smith",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  }
+ },
+ {
   "id": "staffanson1997from",
   "type": "book",
   "note": "Staffanson, RoLayne Rich. “From Sturdy Stock: The Staffansons of Sweden.” Family history, 1997; revised July 2008. On FamilySearch Memories (Peter Staffanson, KWJK-LWP). The first chapter of a family history: Peter and Cecilia Staffanson’s baptism at Copenhagen in 1852, their crossing in 1854–55, Brigham City, Council Bluffs, Montana and the family cemetery on Lost Creek. It does not mention the Morrisites. See Peter Staffanson.",
@@ -1921,56 +1971,6 @@
   }
  },
  {
-  "id": "smith2018lot",
-  "type": "book",
-  "note": "Smith, Carmen R., and Talana S. Hooper. Lot Smith: Mormon Pioneer and American Frontiersman. Salt Lake City: Greg Kofford Books, 2018. Biography by family members, drawing on the Davis County court minutes for his years as sheriff. See Was Lot Smith at the siege?",
-  "keyword": "Books",
-  "author": [
-   {
-    "family": "Smith",
-    "given": "Carmen R."
-   },
-   {
-    "family": "Hooper",
-    "given": "Talana S."
-   }
-  ],
-  "title": "Lot Smith: Mormon Pioneer and American Frontiersman",
-  "publisher": "Greg Kofford Books",
-  "publisher-place": "Salt Lake City",
-  "URL": "questions.html#q-lot-smith",
-  "issued": {
-   "date-parts": [
-    [
-     2018
-    ]
-   ]
-  }
- },
- {
-  "id": "shields2021divergent",
-  "type": "book",
-  "note": "Shields, Steven L. Divergent Paths of the Restoration: An Encyclopedia of the Smith–Rigdon Movement. 5th ed. Salt Lake City: Signature Books, 2021. “Order of Enoch” (§5.4) and James Brighouse’s later Salt Lake City group (§5.4.1); the entry does not mention Morris. Google Books. Earlier editions include the 3rd ed., rev. and enl. (Bountiful, UT: Restoration Research, 1982), where the Order of Enoch is at p. 106, as cited by Wikipedia; not examined.",
-  "keyword": "Books",
-  "author": [
-   {
-    "family": "Shields",
-    "given": "Steven L."
-   }
-  ],
-  "title": "Divergent Paths of the Restoration: An Encyclopedia of the Smith–Rigdon Movement",
-  "publisher": "Signature Books",
-  "publisher-place": "Salt Lake City",
-  "URL": "https://books.google.com/books?id=ZV2lEQAAQBAJ",
-  "issued": {
-   "date-parts": [
-    [
-     2021
-    ]
-   ]
-  }
- },
- {
   "id": "varley1989brigham",
   "type": "book",
   "note": "Varley, James. Brigham and the Brigadier: General Patrick Connor and His California Volunteers in Utah and Along the Overland Trail. Tucson: Westernlore Press, 1989.",
@@ -1988,6 +1988,30 @@
    "date-parts": [
     [
      1989
+    ]
+   ]
+  }
+ },
+ {
+  "id": "watson2026gladdenites",
+  "type": "book",
+  "note": "Watson, Kirk, ed. The Gladdenites: Revelations, Books, and Letters. Writings of Francis Gladden Bishop, Alfred A. Smith, Joel Shearer, William Swett, and Ezra Strong. Independently published, December 13, 2026. Kindle, 572 pp. Amazon Transcriptions, with an introduction, of Bishop’s letters to Rigdon, Joseph Smith and Brigham Young (among them six of 1864), his tracts of 1839–54, and writings of his followers, from Church History Library manuscripts and nineteenth-century pamphlets. Nothing in it concerns the Morrisites directly; it is the handiest way to read the Gladdenite texts that the site compares with Morris’s rites, regalia and teachings (see Where did the rituals come from?).",
+  "keyword": "Books",
+  "editor": [
+   {
+    "family": "Watson",
+    "given": "Kirk"
+   }
+  ],
+  "title": "The Gladdenites: Revelations, Books, and Letters",
+  "publisher": "Independently published",
+  "URL": "https://www.amazon.com/dp/B0HVYDTMT6",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     13
     ]
    ]
   }
@@ -2037,30 +2061,6 @@
   }
  },
  {
-  "id": "watson2026gladdenites",
-  "type": "book",
-  "note": "Watson, Kirk, ed. The Gladdenites: Revelations, Books, and Letters. Writings of Francis Gladden Bishop, Alfred A. Smith, Joel Shearer, William Swett, and Ezra Strong. Independently published, December 13, 2026. Kindle, 572 pp. Amazon Transcriptions, with an introduction, of Bishop’s letters to Rigdon, Joseph Smith and Brigham Young (among them six of 1864), his tracts of 1839–54, and writings of his followers, from Church History Library manuscripts and nineteenth-century pamphlets. Nothing in it concerns the Morrisites directly; it is the handiest way to read the Gladdenite texts that the site compares with Morris’s rites, regalia and teachings (see Where did the rituals come from?).",
-  "keyword": "Books",
-  "editor": [
-   {
-    "family": "Watson",
-    "given": "Kirk"
-   }
-  ],
-  "title": "The Gladdenites: Revelations, Books, and Letters",
-  "publisher": "Independently published",
-  "URL": "https://www.amazon.com/dp/B0HVYDTMT6",
-  "issued": {
-   "date-parts": [
-    [
-     2026,
-     12,
-     13
-    ]
-   ]
-  }
- },
- {
   "id": "young1996strangite",
   "type": "book",
   "note": "Young, Frank J. Strangite Mormons: A Finding Aid. Vancouver, Wash.: Frank J. Young, 1996. A card file of James J. Strang’s followers at Voree, Beaver Island and elsewhere, each entry dated and sourced to the Strangite papers and records; it records the women ordained teachers and recorders on Beaver Island in 1853 and 1855. A copy was shared by Vickie Speek.",
@@ -2078,30 +2078,6 @@
    "date-parts": [
     [
      1996
-    ]
-   ]
-  }
- },
- {
-  "id": "anderson1976scattered",
-  "type": "article-journal",
-  "note": "Anderson, C. LeRoy. “The Scattered Morrisites.” Montana: The Magazine of Western History 26, no. 4 (Autumn 1976): 52–69.",
-  "keyword": "Articles and papers",
-  "author": [
-   {
-    "family": "Anderson",
-    "given": "C. LeRoy"
-   }
-  ],
-  "title": "The Scattered Morrisites",
-  "container-title": "Montana: The Magazine of Western History",
-  "volume": "26",
-  "issue": "4",
-  "page": "52–69",
-  "issued": {
-   "date-parts": [
-    [
-     1976
     ]
    ]
   }
@@ -2137,6 +2113,30 @@
    "date-parts": [
     [
      2012
+    ]
+   ]
+  }
+ },
+ {
+  "id": "anderson1976scattered",
+  "type": "article-journal",
+  "note": "Anderson, C. LeRoy. “The Scattered Morrisites.” Montana: The Magazine of Western History 26, no. 4 (Autumn 1976): 52–69.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Anderson",
+    "given": "C. LeRoy"
+   }
+  ],
+  "title": "The Scattered Morrisites",
+  "container-title": "Montana: The Magazine of Western History",
+  "volume": "26",
+  "issue": "4",
+  "page": "52–69",
+  "issued": {
+   "date-parts": [
+    [
+     1976
     ]
    ]
   }
