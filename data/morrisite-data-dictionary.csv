@@ -29,7 +29,7 @@ morrisite-relationships.csv,source,"Where the relationship comes from. Most are 
 morrisite-relationships.csv,certainty,"confident when both people are firmly identified and the relationship is supported by records beyond the tree (a census, an emigration register, an obituary); probable when either person is a probable match or the relationship rests on the tree alone.",confident; probable
 morrisite-relationships.csv,note,Any qualification.,
 morrisite-others-named.csv,name,Surname first.,
-morrisite-others-named.csv,group,"morris (Morris’s church), kington (held or tried after the siege), montana (the Deer Lodge church), or davies (the Walla Walla community).",morris; kington; montana; davies
+morrisite-others-named.csv,group,"morris (Morris’s church), kington (held or tried after the siege), montana (the Deer Lodge church), or davies (the Walla Walla community).",morris; kington; omaha; montana; davies
 morrisite-others-named.csv,earlier,earlier if known or said to have been with the Morrisites before joining Davies.,earlier; blank
 morrisite-others-named.csv,dates,As known.,
 morrisite-others-named.csv,what_the_sources_say,The project’s summary.,
