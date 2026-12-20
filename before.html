@@ -768,17 +768,18 @@ dd p{margin:.4em 0}
       </div>
       <div class="series-body">
 <style>
-.bfmap{height:720px;border:1px solid #c9c2b4;border-radius:4px;margin:.8em 0;background:#e9e4d8}
-@media (max-width:700px){.bfmap{height:460px}}
+.bfmap{height:720px;border:1px solid var(--rule);border-radius:4px;margin:.8em 0;background:#e9e4d8}
+@media (max-width:700px){.bfmap{height:460px}.bf-step{font-size:14px}}
 .bf-controls{display:flex;flex-wrap:wrap;gap:.5em 1.2em;align-items:center;font:14px/1.4 system-ui,sans-serif;margin:.6em 0}
 .bf-controls label{white-space:nowrap}
-.bf-step{display:flex;gap:.6em;align-items:flex-start;background:#f6f2e9;border:1px solid #ddd3c0;border-radius:4px;padding:.6em .8em;margin:.6em 0;font-size:15px}
-.bf-step button{font:14px system-ui,sans-serif;padding:.25em .7em;cursor:pointer}
+.bf-step{display:flex;gap:.6em;align-items:flex-start;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:.6em .8em;margin:.6em 0;font-size:15px}
+.bf-step button{font:16px system-ui,sans-serif;padding:.3em .8em;cursor:pointer;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:4px;flex:none}
+.bf-step .src{color:var(--muted)}
 .bf-step .bf-cap{flex:1}
 .bf-place summary{cursor:pointer;margin:.3em 0}
 .bf-place ul{margin:.3em 0 .8em 1.2em}
 .bfmap .leaflet-popup-content{font:14px/1.45 Georgia,serif;margin:10px 12px;max-height:260px;overflow:auto}
-.bf-legend{font:13px/1.4 system-ui,sans-serif;color:#444}
+.bf-legend{font:13px/1.4 system-ui,sans-serif;color:var(--muted)}
 .bf-key{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:4px}
 </style><link rel="stylesheet" href="lib/leaflet.css"><input type="checkbox" id="bf-morris" checked hidden><input type="checkbox" id="bf-joins" hidden><input type="checkbox" id="bf-prob" hidden><select id="bf-country" hidden></select><span id="bf-count" hidden></span><div class="bf-step"><button id="bf-prev" type="button" aria-label="Previous stop">&larr;</button><div class="bf-cap" id="bf-mcap" aria-live="polite"></div><button id="bf-next" type="button" aria-label="Next stop">&rarr;</button></div><div id="bfmap" class="bfmap" role="region" aria-label="Map of Joseph Morris&rsquo;s moves in Utah, 1853&ndash;1862"></div><p class="dem-note"><b>How to read it.</b> The numbers follow Morris&rsquo;s stops in order; use the arrows, or click a number, to step through them. Where he was at the same place more than once, the numbers share a marker. The straight lines join the stops in order; they are not routes. Each stop rests on the source given with it, as in the <a href="history.html#chronology">Chronology</a>.</p><h3 aria-level="2">Joseph Morris in Utah, 1853&ndash;1862</h3><ol class="bf-morris"><li><b>Fall 1853</b>, Salt Lake City: Reaches Salt Lake City with his wife Mary and their daughter, born on the trail, and spends the winter with his brother George. <span class="src">(George Morris, MS 1614, p. 80)</span></li><li><b>April 1854</b>, Sanpete County (court at Manti): Petitions the Sanpete County probate court for a divorce from Mary, who marries again at Ephraim in July. <span class="src">(Sanpete County Probate Court, Minutes, vol. A, p. 6)</span></li><li><b>July 5, 1854</b>, Salt Lake City: Ordained a high priest at Great Salt Lake City. <span class="src">(High Priests Quorum record of members, CHL CR 1000 2, p. 21)</span></li><li><b>January&ndash;April 1857</b>, Provo: At Provo in the Reformation: cut off &ldquo;for lying&rdquo; on January 4 and forgiven on January 18. <span class="src">(Provo Utah Central Stake general minutes, LR 9629 11)</span></li><li><b>To November 1859</b>, American Fork: Living at American Fork when George S. Dove comes for him. <span class="src">(The Spirit Prevails (1886), &ldquo;History of Events,&rdquo; p. 3; Dove, A Voice from the West (1879))</span></li><li><b>November 1859</b>, Salt Lake City: George S. Dove moves him to a vacant house and lot in Salt Lake City&rsquo;s First Ward. <span class="src">(The Spirit Prevails (1886), &ldquo;History of Events,&rdquo; p. 3)</span></li><li><b>Spring 1860</b>, Slaterville and Marriott: Moves to Slaterville, in Weber County (the 1879 account says the fall of 1859). <span class="src">(The Spirit Prevails (1886), p. 3; Dove (1879))</span></li><li><b>November 19, 1860</b>, South Weber and Kington Fort: Sets out on foot from Slaterville for Salt Lake City, meets John Cook on the road, and goes with him to South Weber. <span class="src">(C. V. Waite, The Mormon Prophet and His Harem (1866))</span></li><li><b>April 6, 1861</b>, South Weber and Kington Fort: Organizes his church at South Weber and calls his followers to gather at Kington Fort. <span class="src">(Anderson (2010), p. 66)</span></li><li><b>June 15, 1862</b>, South Weber and Kington Fort: Killed at Kington Fort when the posse enters after the three-day siege. <span class="src">(See the Morrisite War)</span></li></ol><script src="lib/leaflet.js"></script><script>(function(){
   if(!window.L) return;
@@ -859,7 +860,6 @@ dd p{margin:.4em 0}
 <footer>
   <div class="wrap">
     <span>Morrisite.org is edited by <a href="https://ericpaulrogers.com" target="_blank" rel="noopener">Eric Paul Rogers</a>, historian of Latter Day Saint movements.</span>
-    <span>The editor provided insights and helped acquire photographs for C. LeRoy Anderson&rsquo;s final edition of <i>Joseph Morris and the Saga of the Morrisites (Revisited)</i> (2010). Anderson&rsquo;s research files at Utah State University anchor this project.</span>
     <span>Contact: <a href="mailto:contact@morrisite.org?subject=Morrisite.org">contact@morrisite.org</a> &middot; Text, data and the editor&rsquo;s photographs: <a href="about.html#license">CC BY 4.0</a> &middot; <a href="about.html#accessibility">Accessibility</a> &middot; <a href="whats-new.html#corrections">Corrections</a></span>
   </div>
 </footer>
