@@ -764,7 +764,7 @@ dd p{margin:.4em 0}
       <div class="series-head">
         <div class="series-no">Images</div>
         <h1 id="h-images">Images</h1>
-        <p>Photographs of Morrisite sites, numbered for citation. Select an image to open the full-size file.</p>
+        <p>Photographs of Morrisite sites and people, numbered for citation. Filter by a name, place or number, or jump to a group. Select an image to see it larger with its full caption; use the arrow keys to move through them.</p>
       </div>
       <div class="series-body">
         <div class="gallery">
@@ -1067,6 +1067,92 @@ dd p{margin:.4em 0}
         <p class="photo-note">Photographs by Eric Paul Rogers unless a source is noted. The editor&rsquo;s photographs may be reused under <a href="about.html#license">CC BY 4.0</a>, with credit to &ldquo;Eric Paul Rogers, Morrisite.org.&rdquo; The 1989 photographs are courtesy of Barbara B. Walden. Dates for 2008&ndash;2009 are taken from the original camera files, which are retained; the 2012 and 2018 dates are provisional pending the original files. The Racetrack church stands on private land. Exterior views were taken from outside the property, except those from the July 2012 reunion visit, which the owners permitted. Please do not enter.</p>
       </div>
     </div>
+<style>
+.img-tools { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 4px 0 18px; padding: 12px 14px; background: var(--panel); border: 1px solid var(--rule); position: sticky; top: 0; z-index: 5; }
+.img-tools input, .img-tools select { font: inherit; font-size: 15px; padding: 7px 10px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 4px; }
+.img-tools input { flex: 1 1 260px; min-width: 0; }
+.img-tools select { flex: 0 1 300px; max-width: 100%; }
+.img-tools .img-count { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.gallery figcaption .cap-clamp { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.gallery .cap-more { justify-self: start; background: none; border: 0; padding: 0; font: inherit; font-size: 13px; color: var(--accent); cursor: pointer; text-decoration: underline; }
+.img-hidden { display: none !important; }
+.img-none { margin: 20px 0; color: var(--muted); }
+dialog.lightbox { border: 0; padding: 0; width: min(1100px, 96vw); max-height: 94vh; background: var(--paper); color: var(--ink); box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+dialog.lightbox::backdrop { background: rgba(10,8,5,.82); }
+.lightbox .lb-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; max-height: 94vh; }
+.lightbox .lb-img { background: #1a1814; display: flex; align-items: center; justify-content: center; min-height: 300px; }
+.lightbox .lb-img img { max-width: 100%; max-height: 94vh; display: block; object-fit: contain; }
+.lightbox .lb-side { padding: 16px 18px; overflow-y: auto; max-height: 94vh; font-size: 15px; line-height: 1.5; display: grid; align-content: start; gap: 8px; }
+.lightbox .lb-cap { display: grid; gap: 6px; }
+.lightbox .lb-side .itemno { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+.lightbox .lb-side .meta { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.lightbox .lb-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.lightbox button, .lightbox .lb-open { font: inherit; font-size: 14px; padding: 6px 12px; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); cursor: pointer; border-radius: 4px; text-decoration: none; }
+.lightbox .lb-close { position: absolute; top: 8px; right: 8px; z-index: 2; }
+@media (max-width: 760px) { .lightbox .lb-wrap { grid-template-columns: 1fr; } .lightbox .lb-img img { max-height: 60vh; } .lightbox .lb-side { max-height: none; } dialog.lightbox { overflow-y: auto; } }
+</style>
+<script>
+(function(){
+var sec=document.getElementById('images'); if(!sec) return;
+var body=sec.querySelector('.series-body'); var head=sec.querySelector('.series-head');
+if(!body||!head) return;
+function slug(s){return 'g-'+s.toLowerCase().replace(/&[a-z]+;/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60);}
+/* groups */
+var groups=[], cur={title:'Markers and museum displays', head:null, els:[]}; groups.push(cur);
+Array.prototype.forEach.call(body.children,function(el){
+  if(el.matches('h3.gallery-head')){cur={title:el.textContent.trim(),head:el,els:[el]};groups.push(cur);if(!el.id)el.id=slug(cur.title);}
+  else if(el.classList.contains('photo-note')){}
+  else cur.els.push(el);
+});
+groups.forEach(function(g){g.figs=[];g.els.forEach(function(e){e.querySelectorAll&&e.querySelectorAll('figure').forEach(function(f){g.figs.push(f)})});});
+var textOnly=groups.filter(function(g){return !g.figs.length});
+groups=groups.filter(function(g){return g.figs.length});
+var first=groups[0]; if(first&&!first.head){var a=document.createElement('span');a.id='g-start';first.els[0].before(a);first.anchor='g-start';}
+var allFigs=[].concat.apply([],groups.map(function(g){return g.figs}));
+/* toolbar */
+var bar=document.createElement('div');bar.className='img-tools';
+bar.innerHTML='<input type="search" placeholder="Filter: a name, place or number (e.g. Racetrack, MO-IMG-061)" aria-label="Filter images"><select aria-label="Jump to a group"><option value="">Jump to a group…</option></select><span class="img-count" aria-live="polite"></span>';
+body.prepend(bar);
+var inp=bar.querySelector('input'), sel=bar.querySelector('select'), cnt=bar.querySelector('.img-count');
+groups.forEach(function(g){var o=document.createElement('option');o.value=g.head?g.head.id:g.anchor;o.textContent=g.title+' ('+g.figs.length+')';sel.appendChild(o);});
+sel.addEventListener('change',function(){if(!sel.value)return;var t=document.getElementById(sel.value);if(t){var y=t.getBoundingClientRect().top+scrollY-bar.offsetHeight-12;scrollTo({top:y,behavior:'smooth'});}sel.value='';});
+var none=document.createElement('p');none.className='img-none img-hidden';none.textContent='No images match.';bar.after(none);
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+groups.forEach(function(g){g.figs.forEach(function(f){f._t=norm(g.title+' '+f.textContent+' '+(f.querySelector('img')||{}).alt);});});
+function apply(){
+  var q=norm(inp.value.trim()), words=q.split(/\s+/).filter(Boolean), shown=0;
+  groups.forEach(function(g){var n=0;g.figs.forEach(function(f){var ok=words.every(function(w){return f._t.indexOf(w)>-1});f.classList.toggle('img-hidden',!ok);if(ok)n++;});
+    g.els.forEach(function(e){e.classList.toggle('img-hidden',n===0);});shown+=n;
+    var o=sel.querySelector('option[value="'+(g.head?g.head.id:g.anchor)+'"]');if(o)o.hidden=n===0;});
+  cnt.textContent=words.length?shown+' of '+allFigs.length+' images':allFigs.length+' images';
+  textOnly.forEach(function(g){g.els.forEach(function(e){e.classList.toggle('img-hidden',words.length>0);});});
+  none.classList.toggle('img-hidden',shown>0);
+}
+inp.addEventListener('input',apply);apply();
+/* caption clamp */
+allFigs.forEach(function(f){var cap=f.querySelector('figcaption');if(!cap)return;var sp=cap.querySelector('.itemno + span');if(!sp)return;sp.classList.add('cap-clamp');
+  requestAnimationFrame(function(){if(sp.scrollHeight>sp.clientHeight+2){var b=document.createElement('button');b.type='button';b.className='cap-more';b.textContent='More';b.setAttribute('aria-expanded','false');sp.after(b);
+    b.addEventListener('click',function(){var open=sp.classList.toggle('cap-clamp');b.textContent=open?'More':'Less';b.setAttribute('aria-expanded',String(!open));});}else sp.classList.remove('cap-clamp');});});
+/* lightbox */
+if(!window.HTMLDialogElement) return;
+var dlg=document.createElement('dialog');dlg.className='lightbox';dlg.setAttribute('aria-label','Image viewer');
+dlg.innerHTML='<button type="button" class="lb-close" aria-label="Close">✕</button><div class="lb-wrap"><div class="lb-img"><img alt=""></div><div class="lb-side"><div class="lb-cap"></div><div class="lb-nav"><button type="button" class="lb-prev">← Previous</button><button type="button" class="lb-next">Next →</button><a class="lb-open" target="_blank" rel="noopener">Full-size file</a></div></div></div>';
+document.body.appendChild(dlg);
+var lbImg=dlg.querySelector('.lb-img img'), lbCap=dlg.querySelector('.lb-cap'), lbOpen=dlg.querySelector('.lb-open'), curF=null;
+function visible(){return allFigs.filter(function(f){return !f.classList.contains('img-hidden')});}
+function show(f){curF=f;var a=f.querySelector('a'),im=f.querySelector('img'),cap=f.querySelector('figcaption');
+  lbImg.src=a.getAttribute('href');lbImg.alt=im.alt;lbOpen.href=a.getAttribute('href');
+  lbCap.innerHTML=cap?cap.innerHTML:'';lbCap.querySelectorAll('.cap-more').forEach(function(b){b.remove()});lbCap.querySelectorAll('.cap-clamp').forEach(function(s){s.classList.remove('cap-clamp')});
+  try{history.replaceState(null,'','#'+f.id);}catch(e){}}
+function step(d){var v=visible(),i=v.indexOf(curF);if(i<0)return;show(v[(i+d+v.length)%v.length]);}
+dlg.querySelector('.lb-prev').onclick=function(){step(-1)};dlg.querySelector('.lb-next').onclick=function(){step(1)};
+dlg.querySelector('.lb-close').onclick=function(){dlg.close()};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();else if(e.target.closest('.lb-cap a')){var h=e.target.closest('a').getAttribute('href')||'';if(h.charAt(0)==='#'){curF=null;dlg.close();}}});
+dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){step(-1);e.preventDefault();}else if(e.key==='ArrowRight'){step(1);e.preventDefault();}});
+dlg.addEventListener('close',function(){if(curF){var f=curF;curF=null;f.scrollIntoView({block:'center'});var a=f.querySelector('a');if(a)a.focus({preventScroll:true});}});
+allFigs.forEach(function(f){var a=f.querySelector('a');if(!a||!a.querySelector('img'))return;a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();show(f);dlg.showModal();});});
+})();
+</script>
   </section>
 
   <div class="wrap"><p class="cite-box page-cite">Cite this page: Rogers, Eric Paul, ed. &ldquo;Images.&rdquo; <i>Morrisite.org.</i> https://morrisite.org/images.html. Add the date you consulted it.</p></div>
