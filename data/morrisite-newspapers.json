@@ -2682,6 +2682,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=12467161"
  },
  {
+  "id": "zionsensign18910718",
+  "type": "article-newspaper",
+  "title": "Are the Mormons Sincere",
+  "note": "Zion’s Ensign (Independence, Mo.) 1, no. 29 (July 18, 1891), first page. “Are the Mormons Sincere.” The Reorganized Church’s weekly reprints long passages of letter 6 of “The Elder,” which it dates July 6, from “some one over the signature, ‘The Elder.’” Most of them commend Joseph Smith III as the rightful head of a united church. One is on the Morrisites: “the little band who first accepted the Morrisite movement were ex-communicated” because they would not testify that they knew by the Holy Spirit that Brigham Young was a prophet, seer and revelator. See John Parson. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Zion’s Ensign",
+  "publisher-place": "Independence, Mo.",
+  "issued": {
+   "date-parts": [
+    [
+     1891,
+     7,
+     18
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100373.pdf#page=113"
+ },
+ {
   "id": "saltlaketribune18910712",
   "type": "article-newspaper",
   "title": "The Morrisite Movement. Motives That Led the Brighamites to Crush It in Blood",
@@ -2873,6 +2892,26 @@
    ]
   },
   "URL": "https://www.latterdaytruth.org/"
+ },
+ {
+  "id": "zionsensign19000913",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Zion’s Ensign",
+  "note": "Zion’s Ensign (Independence, Mo.) 11, September 13, 1900, p. 2. Letter of Geo. S. Lincoln, San Francisco, August 31, 1900. News of the Reorganized Church’s San Francisco branch: at the service of “last Sunday morning” (August 26), “Geo. S. Dove, of Morrisite fame, was also there.” See George S. Dove. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Zion’s Ensign",
+  "publisher-place": "Independence, Mo.",
+  "issued": {
+   "date-parts": [
+    [
+     1900,
+     9,
+     13
+    ]
+   ]
+  },
+  "page": "2",
+  "URL": "https://latterdaytruth.org/pdf/101174.pdf#page=290"
  },
  {
   "id": "saintsherald19080527",
