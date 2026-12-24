@@ -3404,6 +3404,27 @@
   }
  },
  {
+  "id": "beus1984whence",
+  "type": "book",
+  "note": "Beus, H. Lynn, with Charlotte Gunnell. Whence and Whither: Origins and Descendants of Michael and Marianne Beus. Printed in the U.S.A., 1984. A family history with Alta Byrne Fisher’s sketches of her great-grandparents Anne Beus (pp. 61–64) and Moses Byrne (pp. 65–69). In the FamilySearch Digital Library (catalog no. 495248).",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Beus",
+    "given": "H. Lynn, with Charlotte Gunnell"
+   }
+  ],
+  "title": "Whence and Whither: Origins and Descendants of Michael and Marianne Beus",
+  "URL": "person/anne-beus.html",
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  }
+ },
+ {
   "id": "carney1998historic",
   "type": "book",
   "note": "Carney, Ellen. Historic Soda Springs: Oasis on the Oregon Trail. Wayan, ID: Traildust Publishing, 1998.",
@@ -3483,6 +3504,26 @@
    "date-parts": [
     [
      1975
+    ]
+   ]
+  }
+ },
+ {
+  "id": "fisher2018histories",
+  "type": "book",
+  "note": "Fisher, Alta Byrne. Histories of the Parents, Grandparents and Great-grandparents. Arranged by Cheryl Fisher, 2018. Typescripts and family papers, among them Fisher’s “Moses Byrne,” Myrtle Byrne Whittaker’s history of Moses and Catherine Byrne, his letters of 1892 and a transcript of his obituary. In the FamilySearch Digital Library (catalog no. 4119216; access limited).",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Fisher",
+    "given": "Alta Byrne"
+   }
+  ],
+  "title": "Histories of the Parents, Grandparents and Great-grandparents",
+  "issued": {
+   "date-parts": [
+    [
+     2018
     ]
    ]
   }
@@ -3682,6 +3723,23 @@
   "publisher": "A. W. Bowen & Co.",
   "publisher-place": "Chicago",
   "URL": "person/john-e-reese.html",
+  "issued": {
+   "date-parts": [
+    [
+     1902
+    ]
+   ]
+  }
+ },
+ {
+  "id": "progressive1902progressiveb",
+  "type": "book",
+  "note": "Progressive Men of the State of Wyoming. Chicago: A. W. Bowen & Co., 1903. Has biographies of Moses Byrne (pp. 456–57), printed while he was living, which leaves out Morris, and of his brother-in-law Charles Guild (pp. 360–61). Internet Archive",
+  "keyword": "Local and county histories",
+  "title": "Progressive Men of the State of Wyoming",
+  "publisher": "A. W. Bowen & Co.",
+  "publisher-place": "Chicago",
+  "URL": "person/moses-byrne.html",
   "issued": {
    "date-parts": [
     [
