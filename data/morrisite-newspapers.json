@@ -2218,12 +2218,12 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=7178697"
  },
  {
-  "id": "cheyenneleader18831023",
+  "id": "cheyennedailyleader18831023",
   "type": "article-newspaper",
-  "title": "[Untitled item], Cheyenne Leader",
-  "note": "Cheyenne Leader, October 23, 1883, reprinted in the Saints’ Advocate 6 (March 1884): 422. An editorial on John Eames of Cheyenne, “among this number” bound over after the siege of 1862. It calls the Morrisites “brave dissenters” who “sowed the seeds of a dissension.” Read in the reprint. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "title": "Polygamous Mormonism. A Possible Solution for the Problem",
+  "note": "Cheyenne Daily Leader, October 23, 1883, p. 4. “Polygamous Mormonism. A Possible Solution for the Problem.” Reprinted in the Saints’ Advocate 6 (March 1884): 422. An editorial on John Eames of Cheyenne, “among this number” bound over after the siege of 1862. It calls the Morrisites “brave dissenters” who “sowed the seeds of a dissension.” Other links: LatterDayTruth.org: https://latterdaytruth.org/pdf/100134.pdf#page=86 Listed on https://morrisite.org/newspapers.html#np-1891",
   "keyword": "1880–1900 and the 1891 letters",
-  "container-title": "Cheyenne Leader",
+  "container-title": "Cheyenne Daily Leader",
   "issued": {
    "date-parts": [
     [
@@ -2233,7 +2233,8 @@
     ]
    ]
   },
-  "URL": "https://latterdaytruth.org/pdf/100134.pdf#page=86"
+  "page": "4",
+  "URL": "https://www.loc.gov/resource/sn84022149/1883-10-23/ed-1/?sp=4"
  },
  {
   "id": "saltlakeherald18850210",
