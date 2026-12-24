@@ -1510,6 +1510,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=11721395"
  },
  {
+  "id": "messenger18741229",
+  "type": "article-newspaper",
+  "title": "[Untitled item], The Messenger",
+  "note": "The Messenger (Reorganized Church, Salt Lake City) 1 (June 1875): 30. Letter of C. D. Norton, London, December 29, 1874. On finding Robert T. Burton president of the London Conference, as John Banks had been in 1848. The editor calls Burton the murderer of Morris, Banks and a woman who reproached him, two years before his arrest. Listed on https://morrisite.org/newspapers.html#np-1870",
+  "keyword": "Who was in command? 1870–1876",
+  "container-title": "The Messenger",
+  "publisher-place": "Reorganized Church, Salt Lake City",
+  "issued": {
+   "date-parts": [
+    [
+     1874,
+     12,
+     29
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100117.pdf#page=30"
+ },
+ {
   "id": "inyoindependent18770407",
   "type": "article-newspaper",
   "title": "[Untitled item], Inyo Independent",
@@ -2197,6 +2216,24 @@
   },
   "page": "3",
   "URL": "https://newspapers.lib.utah.edu/details?id=7178697"
+ },
+ {
+  "id": "cheyenneleader18831023",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Cheyenne Leader",
+  "note": "Cheyenne Leader, October 23, 1883, reprinted in the Saints’ Advocate 6 (March 1884): 422. An editorial on John Eames of Cheyenne, “among this number” bound over after the siege of 1862. It calls the Morrisites “brave dissenters” who “sowed the seeds of a dissension.” Read in the reprint. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "keyword": "1880–1900 and the 1891 letters",
+  "container-title": "Cheyenne Leader",
+  "issued": {
+   "date-parts": [
+    [
+     1883,
+     10,
+     23
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100134.pdf#page=86"
  },
  {
   "id": "saltlakeherald18850210",
