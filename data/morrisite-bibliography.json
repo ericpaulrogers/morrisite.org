@@ -3511,7 +3511,7 @@
  {
   "id": "fisher2018histories",
   "type": "book",
-  "note": "Fisher, Alta Byrne. Histories of the Parents, Grandparents and Great-grandparents. Arranged by Cheryl Fisher, 2018. Typescripts and family papers, among them Fisher’s “Moses Byrne,” Myrtle Byrne Whittaker’s history of Moses and Catherine Byrne, his letters of 1892 and a transcript of his obituary. In the FamilySearch Digital Library (catalog no. 4119216; access limited).",
+  "note": "Fisher, Alta Byrne. Histories of the Parents, Grandparents and Great-grandparents. Arranged by Cheryl Fisher, 2018. Fisher (1916–2006) was a great-granddaughter of Moses Byrne and Anne Beus through their son William. Typescripts and family papers, among them Fisher’s “Moses Byrne,” Myrtle Byrne Whittaker’s history of Moses and Catherine Byrne, his letters of 1892 and a transcript of his obituary. In the FamilySearch Digital Library (catalog no. 4119216; access limited).",
   "keyword": "Local and county histories",
   "author": [
    {
@@ -3576,6 +3576,27 @@
      1973,
      2,
      27
+    ]
+   ]
+  }
+ },
+ {
+  "id": "larson1996histories",
+  "type": "book",
+  "note": "Larson, Grant R., comp. The Histories of Moses Byrne. [North Ogden, Utah], 1996. xxvi, 191 pp. By a great-great-grandson of Moses Byrne. Gives the Morrisites as the cause of his excommunication (pp. 15–16) and copies Andrew Jenson’s list of those who joined Morris at Slaterville (pp. 139–40). In the FamilySearch Digital Library (catalog no. 773854) and the Uinta County Library, Evanston, Wyoming.",
+  "keyword": "Local and county histories",
+  "editor": [
+   {
+    "family": "Larson",
+    "given": "Grant R."
+   }
+  ],
+  "title": "The Histories of Moses Byrne",
+  "URL": "person/moses-byrne.html",
+  "issued": {
+   "date-parts": [
+    [
+     1996
     ]
    ]
   }
