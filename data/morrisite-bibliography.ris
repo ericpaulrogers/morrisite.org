@@ -527,6 +527,15 @@ ID  - anon1860
 ER  - 
 
 TY  - BOOK
+AU  - Sutherland, Thomas, clerk
+TI  - Report, Minutes and Journal of the Robert L. Campbell Company, July 14 – October 28, 1854
+UR  - person/richard-cook.html
+KW  - Primary texts
+N1  - Sutherland, Thomas, clerk. “Report, Minutes and Journal of the Robert L. Campbell Company, July 14 – October 28, 1854.” CR 1234 5, Church History Library. The company that brought Richard Cook, William Kendell, Moses Byrne and others later on the roll; the journal names Cook, Kendell, Byrne and Thomas Bebbington.
+ID  - sutherlandndreport
+ER  - 
+
+TY  - BOOK
 AU  - Tullidge, Edward W.
 TI  - History of Salt Lake City
 PB  - Star Printing Company
@@ -1064,6 +1073,23 @@ ID  - young1996strangite
 ER  - 
 
 TY  - CHAP
+AU  - Assmann, Jan
+ED  - Erll, Astrid
+ED  - Nünning, Ansgar
+TI  - Communicative and Cultural Memory
+T2  - Cultural Memory Studies
+PB  - de Gruyter
+CY  - Berlin
+PY  - 2008
+SP  - 109
+EP  - 18
+UR  - questions.html#q-memory
+KW  - Articles and papers
+N1  - Assmann, Jan. “Communicative and Cultural Memory.” In Cultural Memory Studies, edited by Astrid Erll and Ansgar Nünning, 109–18. Berlin: de Gruyter, 2008. This and the works by Pentzold, Pohn-Lauggas, Portelli, Stone and Walker below are drawn on for the question of how families have remembered their Morrisite past.
+ID  - assmann2008communicative
+ER  - 
+
+TY  - CHAP
 AU  - Alford, Kenneth L.
 AU  - Stuart, Joseph R.
 ED  - Alford, Kenneth L.
@@ -1206,6 +1232,22 @@ EP  - 27
 KW  - Articles and papers
 N1  - Blythe, Christopher James. “‘Would to God, Brethren, I Could Tell You Who I Am!’ Nineteenth-Century Mormonisms and the Apotheosis of Joseph Smith.” Nova Religio 18, no. 2 (2014): 5–27. On how Latter Day Saint movements reimagined Joseph Smith after 1844, including W. W. Phelps’s funeral sermon and the Seventh Angel (pp. 18–19).
 ID  - blythe2014would
+ER  - 
+
+TY  - CHAP
+AU  - Bennion, Lowell C.
+ED  - Alexander, Thomas G.
+TI  - Mormon Country a Century Ago: A Geographer’s View
+T2  - The Mormon People: Their Character and Traditions
+PB  - Brigham Young University Press
+CY  - Provo, UT
+PY  - 1980
+SP  - 1
+EP  - 26
+UR  - https://brightspotcdn.byu.edu/85/2f/89e05c4a4a17864aa5d2fb4da00a/the-mormon-people-monograph.pdf
+KW  - Articles and papers
+N1  - Bennion, Lowell C. “Mormon Country a Century Ago: A Geographer’s View.” In The Mormon People: Their Character and Traditions, edited by Thomas G. Alexander, 1–26. Charles Redd Monographs in Western History 10. Provo, UT: Brigham Young University Press, 1980. Explains the letters pencilled in the margins of Utah’s 1880 census, among them AM for apostate Mormons (p. 4). Its one mention of the Morrisites misdates their settlement at Soda Springs: Connor took them there in 1863, not 1870 (p. 17). PDF
+ID  - bennion1980mormon
 ER  - 
 
 TY  - CPAPER
@@ -1389,6 +1431,19 @@ ID  - howard1976men
 ER  - 
 
 TY  - JOUR
+AU  - Simmonds, A. J.
+TI  - The ‘No’ Vote
+T2  - Weber Studies
+VL  - 13
+IS  - 1
+PY  - 1996
+UR  - https://www.weber.edu/weberjournal/Journal_Archives/Archive_B/Vol_13_1/AJSimmondsEss.html
+KW  - Articles and papers
+N1  - Simmonds, A. J. “The ‘No’ Vote.” Weber Studies 13, no. 1 (Winter 1996). An address of May 8, 1995. On the marks for religion in Utah’s 1880 census, by which only those who were not Latter-day Saints were marked, and on how far they can be trusted. Online
+ID  - simmonds1996no
+ER  - 
+
+TY  - JOUR
 AU  - Spendlove, Earl
 TI  - Bloody Sunday at Kingston Fort
 T2  - The West
@@ -1407,6 +1462,49 @@ PB  - Church History Library (M294.8 M646)
 KW  - Articles and papers
 N1  - “The Millennial Era, as Taught by William W. Davies.” Typescript, 6 leaves, undated; author unknown. A summary of Davies’s teachings, held by the Church History Library (M294.8 M646) in its “History of the Pacific Coast” collection.
 ID  - millennialndmillennial
+ER  - 
+
+TY  - JOUR
+AU  - Pentzold, Christian
+AU  - Lohmeier, Christine
+AU  - Birkner, Thomas
+TI  - Communicative Remembering: Revisiting a Basic Mnemonic Concept
+T2  - Memory, Mind & Media
+VL  - 2
+PY  - 2023
+UR  - https://www.cambridge.org/core/journals/memory-mind-and-media/article/communicative-remembering-revisiting-a-basic-mnemonic-concept/0DB1E50C22D65B62C667B6B542E228B8
+KW  - Articles and papers
+N1  - Pentzold, Christian, Christine Lohmeier, and Thomas Birkner. “Communicative Remembering: Revisiting a Basic Mnemonic Concept.” Memory, Mind & Media 2 (2023): e9. Online
+ID  - pentzold2023communicative
+ER  - 
+
+TY  - JOUR
+AU  - Pohn-Lauggas, Maria
+TI  - Memory in the Shadow of a Family History of Resistance
+T2  - Memory Studies
+VL  - 14
+IS  - 2
+PY  - 2021
+SP  - 180
+EP  - 96
+UR  - https://doi.org/10.1177/1750698019849698
+KW  - Articles and papers
+N1  - Pohn-Lauggas, Maria. “Memory in the Shadow of a Family History of Resistance.” Memory Studies 14, no. 2 (2021): 180–96. Online
+ID  - pohnlauggas2021memory
+ER  - 
+
+TY  - CHAP
+AU  - Portelli, Alessandro
+TI  - What Makes Oral History Different
+T2  - The Death of Luigi Trastulli and Other Stories
+PB  - State University of New York Press
+CY  - Albany
+PY  - 1991
+SP  - 45
+EP  - 58
+KW  - Articles and papers
+N1  - Portelli, Alessandro. “What Makes Oral History Different.” In The Death of Luigi Trastulli and Other Stories, 45–58. Albany: State University of New York Press, 1991.
+ID  - portelli1991what
 ER  - 
 
 TY  - CPAPER
@@ -1483,6 +1581,21 @@ N1  - Shepard, Bill. “‘To Set in Order the House of God’: The Search for t
 ID  - shepard2006set
 ER  - 
 
+TY  - JOUR
+AU  - Stone, Charles B.
+AU  - others
+TI  - Toward a Science of Silence: The Consequences of Leaving a Memory Unsaid
+T2  - Perspectives on Psychological Science
+VL  - 7
+IS  - 1
+PY  - 2012
+SP  - 39
+EP  - 53
+KW  - Articles and papers
+N1  - Stone, Charles B., and others. “Toward a Science of Silence: The Consequences of Leaving a Memory Unsaid.” Perspectives on Psychological Science 7, no. 1 (2012): 39–53.
+ID  - stone2012toward
+ER  - 
+
 TY  - CPAPER
 AU  - Thomas, Tyler
 TI  - The Political, Religious, and Legal Justifications of the Morrisite War
@@ -1492,6 +1605,19 @@ UR  - https://digitalcommons.usu.edu/researchweek/ResearchWeek2015/All2015/237/
 KW  - Articles and papers
 N1  - Thomas, Tyler. “The Political, Religious, and Legal Justifications of the Morrisite War.” Paper presented at Utah State University Research Week, April 9, 2015. Online
 ID  - thomas2015political
+ER  - 
+
+TY  - JOUR
+AU  - Walker, Ronald W.
+TI  - Mormon Memories and the Tragedy at Mountain Meadows
+T2  - BYU Studies
+VL  - 47
+IS  - 3
+PY  - 2008
+UR  - https://byustudies.byu.edu/article/mormon-memories-and-the-tragedy-at-mountain-meadows
+KW  - Articles and papers
+N1  - Walker, Ronald W. “Mormon Memories and the Tragedy at Mountain Meadows.” BYU Studies 47, no. 3 (2008). Online
+ID  - walker2008mormon
 ER  - 
 
 TY  - CPAPER
@@ -1788,6 +1914,32 @@ ID  - hunter1944beneath
 ER  - 
 
 TY  - BOOK
+TI  - History of Johann Caspar Loosle and Anna Elizabeth Hunsberger
+UR  - https://ancestors.familysearch.org/en/KWNF-BGT
+KW  - Local and county histories
+N1  - “History of Johann Caspar Loosle and Anna Elizabeth Hunsberger.” Typescript, 5 pp., undated. In the Memories of FamilySearch Family Tree KWNF-BGT. Remembers the siege as the “Morrissite war” and does not say that the Looslis had joined Morris.
+ID  - historyndhistory
+ER  - 
+
+TY  - BOOK
+TI  - John Bright
+PY  - 1985
+UR  - roll.html#r-bright-john
+KW  - Local and county histories
+N1  - “John Bright.” Typescript, 4 pp., 1985, by a great-granddaughter. FamilySearch, Memories. Says that John Bright followed Bishop Cook and Morris and was excommunicated; its date for Morris’s coming and its account of Bright’s wife are wrong.
+ID  - john1985john
+ER  - 
+
+TY  - BOOK
+TI  - John Kasper Loosle and Anna Elisabeth Hundsperger Loosle
+PY  - 2001
+UR  - https://ancestors.familysearch.org/en/KWNF-BGR
+KW  - Local and county histories
+N1  - “John Kasper Loosle and Anna Elisabeth Hundsperger Loosle.” Typescript, 10 pp., 2001 or later. In the Memories of FamilySearch Family Tree KWNF-BGR.
+ID  - john2001john
+ER  - 
+
+TY  - BOOK
 PY  - 1973
 UR  - https://digital.weber.edu/details?id=111632
 KW  - Local and county histories
@@ -1822,6 +1974,15 @@ UR  - https://catalog.hathitrust.org/Record/006791994
 KW  - Local and county histories
 N1  - Leeson, Michael A., ed. History of Montana, 1739–1885. Chicago: Warner, Beers & Co., 1885. County histories and some 1,500 biographical sketches. The Deer Lodge County history describes the Morrisite church building and its members (pp. 582–587); the biographies include Christian Nielsen (p. 1148), William Price Thomas (p. 1092), William James (p. 1075), Erik Eliasson (p. 1064), L. C. and Niels Hansen (p. 1069), Morgan Evans (pp. 1067–68) and John E. Reese’s sons (p. 1154); p. 301 mentions a Morrisite settlement at Fort Hall Bottom in 1864. HathiTrust
 ID  - leeson1885history
+ER  - 
+
+TY  - BOOK
+TI  - Life History of James Ritchie
+PY  - 1951
+UR  - roll.html#r-richie-james
+KW  - Local and county histories
+N1  - “Life History of James Ritchie.” Typescript, 5 pp., dictated by his son Lawrence Ritchie, 1951. FamilySearch, Memories. On James Ritchie of South Weber and Marriott; says nothing of Morris.
+ID  - life1951life
 ER  - 
 
 TY  - BOOK
@@ -1969,6 +2130,15 @@ DA  - 1963/06/14/
 KW  - Local and county histories
 N1  - [Speaker not identified.] Notes for a talk on the Morrisite War, June 14, 1963, apparently given to the Sons of Utah Pioneers. Manuscript, South Weber City. Draws on the speaker’s letters from Peter W. Anderson of Soda Springs and on Thomas Peek’s “Early Settlement”; names William Kendell, John Firth and Moses Byrne among the six first baptized.
 ID  - anon1963
+ER  - 
+
+TY  - BOOK
+AU  - Wasson, Elizabeth B.
+TI  - John Kasper Loosle, 1831–1901
+UR  - https://ancestors.familysearch.org/en/KWNF-BGT
+KW  - Local and county histories
+N1  - Wasson, Elizabeth B. “John Kasper Loosle, 1831–1901.” Typescript, 2 pp., undated. In the Memories of FamilySearch Family Tree KWNF-BGT.
+ID  - wassonndjohn
 ER  - 
 
 TY  - MANSCPT

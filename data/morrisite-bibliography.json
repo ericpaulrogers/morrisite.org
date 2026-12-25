@@ -1046,6 +1046,20 @@
   }
  },
  {
+  "id": "sutherlandndreport",
+  "type": "book",
+  "note": "Sutherland, Thomas, clerk. “Report, Minutes and Journal of the Robert L. Campbell Company, July 14 – October 28, 1854.” CR 1234 5, Church History Library. The company that brought Richard Cook, William Kendell, Moses Byrne and others later on the roll; the journal names Cook, Kendell, Byrne and Thomas Bebbington.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Sutherland",
+    "given": "Thomas, clerk"
+   }
+  ],
+  "title": "Report, Minutes and Journal of the Robert L. Campbell Company, July 14 – October 28, 1854",
+  "URL": "person/richard-cook.html"
+ },
+ {
   "id": "tullidge1886history",
   "type": "book",
   "note": "Tullidge, Edward W. History of Salt Lake City. Salt Lake City: Star Printing Company, 1886. Chapter 35, “Trial of the Morrisites,” pp. 318–24, prints Governor Harding’s two pardons of March 31, 1863, with every name, and the grand jury’s presentment of Harding. Internet Archive",
@@ -2110,6 +2124,41 @@
   }
  },
  {
+  "id": "assmann2008communicative",
+  "type": "chapter",
+  "note": "Assmann, Jan. “Communicative and Cultural Memory.” In Cultural Memory Studies, edited by Astrid Erll and Ansgar Nünning, 109–18. Berlin: de Gruyter, 2008. This and the works by Pentzold, Pohn-Lauggas, Portelli, Stone and Walker below are drawn on for the question of how families have remembered their Morrisite past.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Assmann",
+    "given": "Jan"
+   }
+  ],
+  "editor": [
+   {
+    "family": "Erll",
+    "given": "Astrid"
+   },
+   {
+    "family": "Nünning",
+    "given": "Ansgar"
+   }
+  ],
+  "title": "Communicative and Cultural Memory",
+  "container-title": "Cultural Memory Studies",
+  "page": "109–18",
+  "publisher": "de Gruyter",
+  "publisher-place": "Berlin",
+  "URL": "questions.html#q-memory",
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  }
+ },
+ {
   "id": "alford2012lot",
   "type": "chapter",
   "note": "Alford, Kenneth L., and Joseph R. Stuart. “The Lot Smith Cavalry Company: Utah Goes to War.” In Civil War Saints, edited by Kenneth L. Alford, 127–41. Provo, UT: Religious Studies Center, Brigham Young University; Salt Lake City: Deseret Book, 2012. Lot Smith’s company guarded the mail and telegraph near Independence Rock from May 1 to August 16, 1862, through the siege. Online",
@@ -2386,6 +2435,37 @@
    "date-parts": [
     [
      2014
+    ]
+   ]
+  }
+ },
+ {
+  "id": "bennion1980mormon",
+  "type": "chapter",
+  "note": "Bennion, Lowell C. “Mormon Country a Century Ago: A Geographer’s View.” In The Mormon People: Their Character and Traditions, edited by Thomas G. Alexander, 1–26. Charles Redd Monographs in Western History 10. Provo, UT: Brigham Young University Press, 1980. Explains the letters pencilled in the margins of Utah’s 1880 census, among them AM for apostate Mormons (p. 4). Its one mention of the Morrisites misdates their settlement at Soda Springs: Connor took them there in 1863, not 1870 (p. 17). PDF",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Bennion",
+    "given": "Lowell C."
+   }
+  ],
+  "editor": [
+   {
+    "family": "Alexander",
+    "given": "Thomas G."
+   }
+  ],
+  "title": "Mormon Country a Century Ago: A Geographer’s View",
+  "container-title": "The Mormon People: Their Character and Traditions",
+  "page": "1–26",
+  "publisher": "Brigham Young University Press",
+  "publisher-place": "Provo, UT",
+  "URL": "https://brightspotcdn.byu.edu/85/2f/89e05c4a4a17864aa5d2fb4da00a/the-mormon-people-monograph.pdf",
+  "issued": {
+   "date-parts": [
+    [
+     1980
     ]
    ]
   }
@@ -2749,6 +2829,30 @@
   }
  },
  {
+  "id": "simmonds1996no",
+  "type": "article-journal",
+  "note": "Simmonds, A. J. “The ‘No’ Vote.” Weber Studies 13, no. 1 (Winter 1996). An address of May 8, 1995. On the marks for religion in Utah’s 1880 census, by which only those who were not Latter-day Saints were marked, and on how far they can be trusted. Online",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Simmonds",
+    "given": "A. J."
+   }
+  ],
+  "title": "The ‘No’ Vote",
+  "container-title": "Weber Studies",
+  "volume": "13",
+  "issue": "1",
+  "URL": "https://www.weber.edu/weberjournal/Journal_Archives/Archive_B/Vol_13_1/AJSimmondsEss.html",
+  "issued": {
+   "date-parts": [
+    [
+     1996
+    ]
+   ]
+  }
+ },
+ {
   "id": "spendlove1970bloody",
   "type": "article-journal",
   "note": "Spendlove, Earl. “Bloody Sunday at Kingston Fort.” The West 13 (October 1970): 10–13. A popular retelling. Cited by Van Dyk (1977); not yet read for this guide.",
@@ -2778,6 +2882,86 @@
   "keyword": "Articles and papers",
   "title": "The Millennial Era, as Taught by William W. Davies",
   "publisher": "Church History Library (M294.8 M646)"
+ },
+ {
+  "id": "pentzold2023communicative",
+  "type": "article-journal",
+  "note": "Pentzold, Christian, Christine Lohmeier, and Thomas Birkner. “Communicative Remembering: Revisiting a Basic Mnemonic Concept.” Memory, Mind & Media 2 (2023): e9. Online",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Pentzold",
+    "given": "Christian"
+   },
+   {
+    "family": "Lohmeier",
+    "given": "Christine"
+   },
+   {
+    "family": "Birkner",
+    "given": "Thomas"
+   }
+  ],
+  "title": "Communicative Remembering: Revisiting a Basic Mnemonic Concept",
+  "container-title": "Memory, Mind & Media",
+  "volume": "2",
+  "URL": "https://www.cambridge.org/core/journals/memory-mind-and-media/article/communicative-remembering-revisiting-a-basic-mnemonic-concept/0DB1E50C22D65B62C667B6B542E228B8",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  }
+ },
+ {
+  "id": "pohnlauggas2021memory",
+  "type": "article-journal",
+  "note": "Pohn-Lauggas, Maria. “Memory in the Shadow of a Family History of Resistance.” Memory Studies 14, no. 2 (2021): 180–96. Online",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Pohn-Lauggas",
+    "given": "Maria"
+   }
+  ],
+  "title": "Memory in the Shadow of a Family History of Resistance",
+  "container-title": "Memory Studies",
+  "volume": "14",
+  "issue": "2",
+  "page": "180–96",
+  "URL": "https://doi.org/10.1177/1750698019849698",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  }
+ },
+ {
+  "id": "portelli1991what",
+  "type": "chapter",
+  "note": "Portelli, Alessandro. “What Makes Oral History Different.” In The Death of Luigi Trastulli and Other Stories, 45–58. Albany: State University of New York Press, 1991.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Portelli",
+    "given": "Alessandro"
+   }
+  ],
+  "title": "What Makes Oral History Different",
+  "container-title": "The Death of Luigi Trastulli and Other Stories",
+  "page": "45–58",
+  "publisher": "State University of New York Press",
+  "publisher-place": "Albany",
+  "issued": {
+   "date-parts": [
+    [
+     1991
+    ]
+   ]
+  }
  },
  {
   "id": "quinnndwhom",
@@ -2923,6 +3107,34 @@
   }
  },
  {
+  "id": "stone2012toward",
+  "type": "article-journal",
+  "note": "Stone, Charles B., and others. “Toward a Science of Silence: The Consequences of Leaving a Memory Unsaid.” Perspectives on Psychological Science 7, no. 1 (2012): 39–53.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Stone",
+    "given": "Charles B."
+   },
+   {
+    "family": "others",
+    "given": ""
+   }
+  ],
+  "title": "Toward a Science of Silence: The Consequences of Leaving a Memory Unsaid",
+  "container-title": "Perspectives on Psychological Science",
+  "volume": "7",
+  "issue": "1",
+  "page": "39–53",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  }
+ },
+ {
   "id": "thomas2015political",
   "type": "paper-conference",
   "note": "Thomas, Tyler. “The Political, Religious, and Legal Justifications of the Morrisite War.” Paper presented at Utah State University Research Week, April 9, 2015. Online",
@@ -2941,6 +3153,30 @@
      2015,
      4,
      9
+    ]
+   ]
+  }
+ },
+ {
+  "id": "walker2008mormon",
+  "type": "article-journal",
+  "note": "Walker, Ronald W. “Mormon Memories and the Tragedy at Mountain Meadows.” BYU Studies 47, no. 3 (2008). Online",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Walker",
+    "given": "Ronald W."
+   }
+  ],
+  "title": "Mormon Memories and the Tragedy at Mountain Meadows",
+  "container-title": "BYU Studies",
+  "volume": "47",
+  "issue": "3",
+  "URL": "https://byustudies.byu.edu/article/mormon-memories-and-the-tragedy-at-mountain-meadows",
+  "issued": {
+   "date-parts": [
+    [
+     2008
     ]
    ]
   }
@@ -3551,6 +3787,44 @@
   }
  },
  {
+  "id": "historyndhistory",
+  "type": "book",
+  "note": "“History of Johann Caspar Loosle and Anna Elizabeth Hunsberger.” Typescript, 5 pp., undated. In the Memories of FamilySearch Family Tree KWNF-BGT. Remembers the siege as the “Morrissite war” and does not say that the Looslis had joined Morris.",
+  "keyword": "Local and county histories",
+  "title": "History of Johann Caspar Loosle and Anna Elizabeth Hunsberger",
+  "URL": "https://ancestors.familysearch.org/en/KWNF-BGT"
+ },
+ {
+  "id": "john1985john",
+  "type": "book",
+  "note": "“John Bright.” Typescript, 4 pp., 1985, by a great-granddaughter. FamilySearch, Memories. Says that John Bright followed Bishop Cook and Morris and was excommunicated; its date for Morris’s coming and its account of Bright’s wife are wrong.",
+  "keyword": "Local and county histories",
+  "title": "John Bright",
+  "URL": "roll.html#r-bright-john",
+  "issued": {
+   "date-parts": [
+    [
+     1985
+    ]
+   ]
+  }
+ },
+ {
+  "id": "john2001john",
+  "type": "book",
+  "note": "“John Kasper Loosle and Anna Elisabeth Hundsperger Loosle.” Typescript, 10 pp., 2001 or later. In the Memories of FamilySearch Family Tree KWNF-BGR.",
+  "keyword": "Local and county histories",
+  "title": "John Kasper Loosle and Anna Elisabeth Hundsperger Loosle",
+  "URL": "https://ancestors.familysearch.org/en/KWNF-BGR",
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  }
+ },
+ {
   "id": "anon1973",
   "type": "book",
   "note": "Kendell, Albert F. Oral history, interviewed by Merle Stewart at Uintah, Utah. Undated; cataloged as 1973. OH10143, Student Oral History Project, University Archives, Stewart Library, Weber State University. Pp. 1–8 on the Kendell and Byrne families, the fort and the Morrisites. Transcript",
@@ -3618,6 +3892,21 @@
    "date-parts": [
     [
      1885
+    ]
+   ]
+  }
+ },
+ {
+  "id": "life1951life",
+  "type": "book",
+  "note": "“Life History of James Ritchie.” Typescript, 5 pp., dictated by his son Lawrence Ritchie, 1951. FamilySearch, Memories. On James Ritchie of South Weber and Marriott; says nothing of Morris.",
+  "keyword": "Local and county histories",
+  "title": "Life History of James Ritchie",
+  "URL": "roll.html#r-richie-james",
+  "issued": {
+   "date-parts": [
+    [
+     1951
     ]
    ]
   }
@@ -3904,6 +4193,20 @@
     ]
    ]
   }
+ },
+ {
+  "id": "wassonndjohn",
+  "type": "book",
+  "note": "Wasson, Elizabeth B. “John Kasper Loosle, 1831–1901.” Typescript, 2 pp., undated. In the Memories of FamilySearch Family Tree KWNF-BGT.",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Wasson",
+    "given": "Elizabeth B."
+   }
+  ],
+  "title": "John Kasper Loosle, 1831–1901",
+  "URL": "https://ancestors.familysearch.org/en/KWNF-BGT"
  },
  {
   "id": "wheeler1963history",
