@@ -564,6 +564,34 @@
   }
  },
  {
+  "id": "emigrationndemigration",
+  "type": "book",
+  "note": "“Emigration List for Spring, 1860.” Brigham Young office emigrating companies reports, CR 1234 5, Church History Library. Rosters of the year’s companies, among them William Budge’s, with Barbara Diethelm and her son John, and Jesse Murphy’s, with Barbara Anna Diethelm and her brother George.",
+  "keyword": "Primary texts",
+  "title": "Emigration List for Spring, 1860",
+  "URL": "https://catalog.churchofjesuschrist.org/assets/b35a602a-df3c-4d13-b502-a1fc3ab23004/0/0?lang=eng"
+ },
+ {
+  "id": "european1856emigration",
+  "type": "book",
+  "note": "European Mission. “Emigration Records, 1849–1925.” CR 271 25, Church History Library. The volume for 1856–1860 has the ship registers cited here as p. 134 (Emerald Isle, 1859) and p. 173 (William Tapscott, 1860), both with the Diethelms.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "literal": "European Mission"
+   }
+  ],
+  "title": "Emigration Records, 1849–1925",
+  "URL": "https://catalog.churchofjesuschrist.org/assets/e822121f-85b8-47b4-b805-dc74facb9d0d/0/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ]
+   ]
+  }
+ },
+ {
   "id": "fisk1864expedition",
   "type": "book",
   "note": "Fisk, James L. Expedition of Captain Fisk to the Rocky Mountains. Letter from the Secretary of War transmitting Captain Fisk’s report. Washington, 1864. Page 31: returning from the Montana mines late in 1863 by Connor’s military road, he “passed ‘Soda Springs,’ a small town of ‘Morrisites,’ seceders from Mormonism,” where Captain Black was camped with two companies of cavalry. HathiTrust",
@@ -982,6 +1010,28 @@
    "date-parts": [
     [
      1873
+    ]
+   ]
+  }
+ },
+ {
+  "id": "us1859passenger",
+  "type": "book",
+  "note": "U.S. Bureau of Customs. Passenger Lists of Vessels Arriving at New York, 1820–1897. National Archives Microfilm Publication M237. Roll 196, list 989 (Emerald Isle, October 1, 1859), and roll 201, list 473 (William Tapscott, June 16, 1860), Internet Archive.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "literal": "U.S. Bureau of Customs"
+   }
+  ],
+  "title": "Passenger Lists of Vessels Arriving at New York, 1820–1897",
+  "URL": "https://archive.org/details/passengerlistsoo0196unix",
+  "issued": {
+   "date-parts": [
+    [
+     1859,
+     10,
+     1
     ]
    ]
   }
