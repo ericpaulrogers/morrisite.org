@@ -712,6 +712,9 @@ footer .wrap { display: grid; gap: 8px; }
 .filter-bar button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
 .yearbar { margin-top: 6px; }
 .page-cite { margin-top: 0; }
+.cite-copy { font: inherit; font-family: var(--font-mono); font-size: 12px; margin-left: 6px; padding: 3px 9px; color: var(--accent); background: transparent; border: 1px solid var(--rule); border-radius: 3px; cursor: pointer; }
+.cite-copy:hover { border-color: var(--accent); }
+@media print { .cite-copy { display: none; } }
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--ink); color: var(--paper); padding: 8px 14px; font-family: var(--font-body); }
 .skip-link:focus { left: 8px; top: 8px; }
 .pn h4.pn-h{font-size:.95em;margin:1em 0 .2em;font-weight:600}
@@ -1079,7 +1082,7 @@ dd p{margin:.4em 0}
     </div>
   </section>
 
-  <div class="wrap"><p class="cite-box page-cite">Cite this page: Rogers, Eric Paul, ed. &ldquo;Repositories.&rdquo; <i>Morrisite.org.</i> https://morrisite.org/repositories.html. Add the date you consulted it.</p></div>
+  <div class="wrap"><p class="cite-box page-cite">Cite this page: Rogers, Eric Paul, ed. &ldquo;Repositories.&rdquo; <i>Morrisite.org.</i> https://morrisite.org/repositories.html. Updated December 24, 2026.</p></div>
 </main>
 
 <footer>
@@ -1164,6 +1167,14 @@ document.querySelectorAll('main h3[id], main dt[id], main .repo[id] > .repo-top 
  var a=document.createElement('a');a.className='anchor-link';a.href='#'+host.id;a.textContent='#';a.setAttribute('aria-label','Link to this entry');a.title='Copy a link to this entry';
  a.addEventListener('click',function(e){var u=location.href.split('#')[0]+'#'+host.id;try{navigator.clipboard.writeText(u);a.classList.add('copied');setTimeout(function(){a.classList.remove('copied')},1500);}catch(x){}});
  h.appendChild(a);});
+document.querySelectorAll('.cite-box').forEach(function(p){
+ var h=p.innerHTML.replace(/^\s*Cite this page:\s*/,'').trim(),x=p.textContent.replace(/^\s*Cite this page:\s*/,'').replace(/\s+/g,' ').trim();
+ var b=document.createElement('button');b.type='button';b.className='cite-copy';b.textContent='Copy';b.setAttribute('aria-label','Copy this citation');b.setAttribute('aria-live','polite');
+ function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800);}
+ function sel(){var r=document.createRange(),g=window.getSelection();r.setStart(p,0);r.setEndBefore(b);g.removeAllRanges();g.addRange(r);}
+ function plain(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(x).then(ok,sel);else sel();}
+ b.addEventListener('click',function(){if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){try{navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([h],{type:'text/html'}),'text/plain':new Blob([x],{type:'text/plain'})})]).then(ok,plain);}catch(e){plain();}}else plain();});
+ p.appendChild(document.createTextNode(' '));p.appendChild(b);});
 var t=document.createElement('a');t.href='#top';t.className='to-top';t.textContent='Top ↑';t.hidden=true;document.body.appendChild(t);
 window.addEventListener('scroll',function(){t.hidden=window.scrollY<1400;},{passive:true});
 var bib=document.querySelector('#bibliography .series-body');
