@@ -639,7 +639,7 @@
  {
   "id": "gibbs1909lights",
   "type": "book",
-  "note": "Gibbs, Josiah F. Lights and Shadows of Mormonism. Salt Lake City: Salt Lake Tribune Publishing, 1909. Chapter 26, pp. 242–46, gives an account of the Morrisite War at second hand and is often wrong, but its statement that the bodies were put on exhibition in the City Hall is borne out by Wilford Woodruff’s journal (June 16, 1862).",
+  "note": "Gibbs, Josiah F. Lights and Shadows of Mormonism. Salt Lake City: Salt Lake Tribune Publishing, 1909. Chapter 26, pp. 242–46, gives an account of the Morrisite War at second hand and is often wrong, but its statement that the bodies were put on exhibition in the City Hall is borne out by Wilford Woodruff’s journal (June 16, 1862). Internet Archive",
   "keyword": "Primary texts",
   "author": [
    {
@@ -650,6 +650,7 @@
   "title": "Lights and Shadows of Mormonism",
   "publisher": "Salt Lake Tribune Publishing",
   "publisher-place": "Salt Lake City",
+  "URL": "https://archive.org/details/lightsshadowsofm00gibb",
   "issued": {
    "date-parts": [
     [
@@ -661,7 +662,7 @@
  {
   "id": "gilbert1882historic",
   "type": "book",
-  "note": "Gilbert, Frank T. Historic Sketches of Walla Walla, Whitman, Columbia and Garfield Counties, Washington Territory, and Umatilla County, Oregon. Portland, 1882. Includes an interview with William W. Davies.",
+  "note": "Gilbert, Frank T. Historic Sketches of Walla Walla, Whitman, Columbia and Garfield Counties, Washington Territory, and Umatilla County, Oregon. Portland, 1882. Includes an interview with William W. Davies. Internet Archive",
   "keyword": "Primary texts",
   "author": [
    {
@@ -671,6 +672,7 @@
   ],
   "title": "Historic Sketches of Walla Walla, Whitman, Columbia and Garfield Counties, Washington Territory, and Umatilla County, Oregon",
   "publisher-place": "Portland",
+  "URL": "https://archive.org/details/historicsketches00gilb",
   "issued": {
    "date-parts": [
     [
@@ -749,9 +751,10 @@
  {
   "id": "keys1875keys",
   "type": "book",
-  "note": "Keys of the Priesthood. [San Francisco]: John Nielson, [1875]. 14 pp. The Church History Library catalogs it as probably a tract of the Doves’ circle; whether it prints Morris’s revelation of that title is not known. M294.7 K44 1875.",
+  "note": "Keys of the Priesthood. [San Francisco]: John Nielsen, [1875?]. 14 pp. Prints Morris’s revelation of that title, with its attack on the apostle George A. Smith, about eleven years before The Spirit Prevails printed it as No. 2. It doesn’t name Morris. It closes by inviting correspondence with “John Nielsen, San Francisco Post Office” (p. 14). The date is the library’s estimate. Church History Library, M294.7 K44 1875. Internet Archive",
   "keyword": "Primary texts",
   "title": "Keys of the Priesthood",
+  "URL": "https://archive.org/details/keysofpriesthood00unse",
   "issued": {
    "date-parts": [
     [
@@ -3964,7 +3967,7 @@
  {
   "id": "lever1898history",
   "type": "book",
-  "note": "Lever, W. H. History of Sanpete and Emery Counties, Utah. Ogden, 1898. Biographical sketches; p. 302 gives Henry Beal’s marriage to Mary Thorpe, Morris’s first wife, at Ephraim, July 4, 1854.",
+  "note": "Lever, W. H. History of Sanpete and Emery Counties, Utah. Ogden, 1898. Biographical sketches; p. 302 gives Henry Beal’s marriage to Mary Thorpe, Morris’s first wife, at Ephraim, July 4, 1854. Internet Archive",
   "keyword": "Local and county histories",
   "author": [
    {
@@ -3973,6 +3976,7 @@
    }
   ],
   "title": "History of Sanpete and Emery Counties, Utah",
+  "URL": "https://archive.org/details/historyofsanpete00leve",
   "issued": {
    "date-parts": [
     [
