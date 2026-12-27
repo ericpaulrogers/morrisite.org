@@ -1032,6 +1032,66 @@
   }
  },
  {
+  "id": "anon1951",
+  "type": "book",
+  "note": "Nevada State Department of Health. Certificate of death, Elizabeth Dixson, Reno, November 23, 1951. Washoe County, state file no. 1651. Names her parents, John Parson and Elizabeth Murch, and her birth at Sheridan, Nevada, in 1863.",
+  "keyword": "Primary texts",
+  "URL": "person/john-parson.html",
+  "issued": {
+   "date-parts": [
+    [
+     1951,
+     11,
+     23
+    ]
+   ]
+  }
+ },
+ {
+  "id": "anon1860",
+  "type": "book",
+  "note": "New York City Municipal Archives. Deaths Register, Manhattan, A–K, 1860. Page 110 has “Maria Deithus,” very probably Maria Diethelm, daughter of the roll’s Barbara Diethelm. Read on Ancestry (“New York, New York, U.S., Vital Records”).",
+  "keyword": "Primary texts",
+  "URL": "person/barbara-diethelm.html",
+  "issued": {
+   "date-parts": [
+    [
+     1860
+    ]
+   ]
+  }
+ },
+ {
+  "id": "anon1917",
+  "type": "book",
+  "note": "Oregon State Board of Health. Certificate of death, John Willard Rasmus, Heppner, April 8, 1917. Morrow County, registered no. 6. Names his parents, the roll’s Hans C. and Caroline H. Rasmussen. FamilySearch, image group 107155535, image 1509.",
+  "keyword": "Primary texts",
+  "URL": "roll.html#r-rasmussen-hans-c",
+  "issued": {
+   "date-parts": [
+    [
+     1917,
+     4,
+     8
+    ]
+   ]
+  }
+ },
+ {
+  "id": "anon1907",
+  "type": "book",
+  "note": "Salt Lake County, Utah. Record of Deaths, no. 12881 (p. 339), and Third District Court, wills, no. 4985: Mary Dow, February 1907. The wife of Alexander Dow Jr. of Clayton, Idaho. Read on Ancestry.",
+  "keyword": "Primary texts",
+  "URL": "roll.html#r-dow-alexander-jr",
+  "issued": {
+   "date-parts": [
+    [
+     1907
+    ]
+   ]
+  }
+ },
+ {
   "id": "us1859passenger",
   "type": "book",
   "note": "U.S. Bureau of Customs. Passenger Lists of Vessels Arriving at New York, 1820–1897. National Archives Microfilm Publication M237. Roll 196, list 989 (Emerald Isle, October 1, 1859), and roll 201, list 473 (William Tapscott, June 16, 1860), Internet Archive.",
@@ -1099,7 +1159,7 @@
   }
  },
  {
-  "id": "anon1860",
+  "id": "anon1860b",
   "type": "book",
   "note": "Woodruff, Wilford. Journal, January 1, 1860 – October 22, 1865. MS 1352, Church History Library. Transcribed online at the Wilford Woodruff Papers. Woodruff, then assistant Church historian, records the excommunications at South Weber (February 11, 1861), the siege as news reached Brigham Young’s office, the regalia and the bodies brought to the city, his notes of the hearing before Judge Kinney (June 18–19, 1862) and Young’s sermon of June 29, 1862.",
   "keyword": "Primary texts",

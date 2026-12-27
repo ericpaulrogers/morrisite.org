@@ -1,7 +1,7 @@
 ﻿roll_name,sex_from_name,name_origin,familysearch_id,familytree_name,born,birthplace,died,death_place,company,company_year,later_affiliation,person_page,dates_source
 "Adams, William",M,English-language,,,,,,,,,,,
 "Alvy, Richard D.",M,English-language,G3N5-33D,Richard Dean Alvey (1817–1907),1817-08,England,1907,Nevada,,,,https://morrisite.org/person/richard-d-alvey.html,"Family Tree; Carson City Daily Appeal, Dec. 19, 1907"
-"Alvy, Sarah",F,English-language,KWJ6-FLW,Sarah D. Cliff (b. 1811),1811,England,,,,,,,Family Tree; birthplace from the 1860 census
+"Alvy, Sarah",F,English-language,KWJ6-FLW,Sarah D. Cliff (b. 1811),1811-04,England,,,,,,,Family Tree
 "Anderson, Andrew",M,Scandinavian,,,,,,,,,,,
 "Anderson, Ann",F,Scandinavian,,,,,,,,,,,
 "Anderson, Niels",M,Scandinavian,LC37-Q71,Niels Anderson (1835–1926),1835-10,Denmark,1926,Idaho,,,Stayed with a Morrisite group,https://morrisite.org/person/niels-anderson.html,Family Tree
@@ -23,7 +23,7 @@
 "Baxter, Agnes",F,English-language,KWJ6-NYW,Agnes Grant (1807–1860),1807-01,Scotland,,,,,,,Family Tree
 "Baxter, Henry",M,English-language,KWJJ-G92,Henry Baxter (1806-1865),1806-11,Scotland,1865,Utah,John A. Hunt Company,1856,,https://morrisite.org/person/henry-baxter.html,Family Tree
 "Beck, Niels R.",M,Scandinavian,KWJ4-LNP,Niels Rasmussen Beck (1823–1888),1823-02,Denmark,1888,Montana,Jacob F. Secrist/Noah T. Guymon Company,1855,Stayed with a Morrisite group,https://morrisite.org/person/niels-r-beck.html,Family Tree
-"Bevington, Elizabeth",F,English-language,LNJJ-Y3R,Elizabeth Pass (1804–1870),1804-11,England,1870,,,,,,"Gravestone, Ogden City Cemetery; christening, Nantwich, Nov. 7, 1804"
+"Bevington, Elizabeth",F,English-language,LNJJ-Y3R,Elizabeth Pass (1804–1870),1804-11,England,1870,Utah,,,,,"Gravestone, Ogden City Cemetery; christening, Nantwich, Nov. 7, 1804; place of death from Family Tree"
 "Bowen, James",M,English-language,,,,,,,,,,,
 "Bowen, John",M,English-language,M56Z-RVQ,John David Bowen (1819–1885),1819,Wales,1885,California,,,,https://morrisite.org/person/john-david-bowen.html,Family Tree
 "Bowman, John",M,English-language,KWJN-MJF,John Bowman (1824–1898),1824-06,Scotland,1898,Utah,David Wilkin Company,1853,Stayed with a Morrisite group,,Family Tree
@@ -37,8 +37,8 @@
 "Brown, Alonzo",M,English-language,,,,,,,,,,,
 "Brown, Anne",F,English-language,,,,,,,,,,,
 "Bryne, Moses",M,English-language,KWNJ-JZ2,Moses Byrne (1820–1904),1820-01,England,1904,Wyoming,,,,https://morrisite.org/person/moses-byrne.html,Family Tree
-"Bryne, Catherine",F,English-language,KPSD-PCZ,Catherine Cardon (1829–1902),1829,Italy,1902,,,,,,Family Tree
-"Bryne, Ann",F,English-language,KWNJ-JZK,Anne Beus (1838–1905),1838,Italy,1905,,,,,https://morrisite.org/person/anne-beus.html,Family Tree
+"Bryne, Catherine",F,English-language,KPSD-PCZ,Catherine Cardon (1829–1902),1829,Italy,1902,Wyoming,,,,,Family Tree
+"Bryne, Ann",F,English-language,KWNJ-JZK,Anne Beus (1838–1905),1838,Italy,1905,Idaho,,,,https://morrisite.org/person/anne-beus.html,Family Tree
 "Bull, Agnes",F,English-language,2737-DGN,Agnes Cowan Bull (1839–1920),1839-12,Scotland,1920,Nevada,Moses Clawson Company,1853,,,Family Tree
 "Bull, William F.",M,English-language,KWJN-719,William Field Bull (1819–1896),1819-07,England,1896,Nevada,Joseph W. Young Company,1853,,,Family Tree
 "Bull, Mary Ann",F,English-language,LHX5-SJH,Mary Ann Vines (1825–1868),1825-10,,1868,Nevada,,,,,Family Tree
@@ -128,13 +128,13 @@
 "Garrett, Jane",F,English-language,,,,,,,,,,,
 "Geertsen, Lars Christian",M,Scandinavian,LHN8-BJ8,Lars Christian Geertsen (1832–1925),1832-05,Denmark,1925,Idaho,,,,https://morrisite.org/person/lars-christian-geertsen.html,Family Tree
 "Gray, John",M,English-language,MZQZ-XVR,John Gray (1822–1896),1822,Scotland,1896,Idaho,,,,,"Family Tree; death from Find a Grave 14092463, citing probate records"
-"Gray, Elizabeth",F,English-language,L47C-NKQ,Elisabeth Russell Gray (1814–1904),1814,Scotland,1904,,,,,,Family Tree
+"Gray, Elizabeth",F,English-language,L47C-NKQ,Elisabeth Russell Gray (1814–1904),1814-10,Scotland,1904,Idaho,,,,,Family Tree
 "Gudmundson, Gudmund",M,Scandinavian,KWV3-QD1,Gudmundur Gudmundsson (1825–1883),1825,Iceland,1883,Utah,Matthias Cowley Company,1857,"Stayed Morrisite, later returned to the LDS Church",https://morrisite.org/person/gudmund-gudmundsen.html,Family Tree
 "Gudmundson, Mary",F,Scandinavian,LLQX-C92,"Marie ""Mary"" Jacobsdatter (1820–1908)",1820-12,Denmark,1908,Utah,Matthias Cowley Company,1857,Returned to the LDS Church,,Family Tree
 "Gudmundson, Christian",M,Scandinavian,KWDS-VMD,Christian Nielsen Garff (1848–1927),1848-02,Denmark,1927,Utah,,,Returned to the LDS Church,,Family Tree
 "Gudmundsen, Lawritz",M,Scandinavian,,,,,,,,,Returned to the LDS Church,,
 "Guhl, Soren Peter",M,Scandinavian,KWJ8-9RQ,Soren Peder Guhl (1821-1883),1821-08,Denmark,1883,Iowa,Robert F. Neslen Company,1859,"Stayed Morrisite, later joined the RLDS Church",https://morrisite.org/person/soren-peter-guhl.html,Family Tree
-"Guhl, Maren",F,Scandinavian,KWJJ-JWX,Maren Sorensen (1802–1881),1802,Denmark,1881,,,,"Stayed Morrisite, later joined the RLDS Church",,"Family Tree; birthplace from the Council Bluffs register, MS 32226"
+"Guhl, Maren",F,Scandinavian,KWJJ-JWX,Maren Sorensen (1802–1881),1802,Denmark,1881,Iowa,,,"Stayed Morrisite, later joined the RLDS Church",,"Family Tree; birthplace from the Council Bluffs register, MS 32226"
 "Guhl, Marian",F,Scandinavian,KVLC-PLY,Mariane Madsen (1824–1904),1824,Denmark,1904,Utah,,,Returned to the LDS Church,,Family Tree and the family history there
 "Hanson, Lars Christian",M,Scandinavian,KC44-FBW,Lars Christian Hansen (1832–1889),1832-05,Denmark,1889,Montana,,,Stayed with a Morrisite group,https://morrisite.org/person/lars-christian-hansen.html,Family Tree
 "Hanson, Lars",M,Scandinavian,LY9T-Z79,Lars Hansen (1842–1911),1842-09,Denmark,1911,Canada,Robert F. Neslen Company,1859,,,Family Tree
@@ -161,7 +161,7 @@
 "Higham, Charles",M,English-language,LV14-G51,Charles Higham (1823-1891),1823-11,England,1891,Idaho,Robert L. Campbell Company,1854,,https://morrisite.org/person/charles-higham.html,Family Tree
 "Higham, Jane",F,English-language,K2VD-7R9,Jane Thompson (1824-1894),1824,England,1894,Idaho,Robert L. Campbell Company,1854,,https://morrisite.org/person/jane-higham.html,Family Tree
 "Hill, William",M,English-language,LHGC-NGF,William Hill (b. 1814),1814,England,,,,,,https://morrisite.org/person/william-hill.html,"Family Tree (the 1853 passenger list, age 36, suggests about 1816)"
-"Hill, Ann",F,English-language,LHGC-NPB,Ann Elizabeth Rice (1814–1861),1814,,,,,,,,"Christening, Nov. 27, 1814 (Church History Biographical Database)"
+"Hill, Ann",F,English-language,LHGC-NPB,Ann Elizabeth Rice (1814–1861),1814-08,England,,,,,,,"Family Tree (christened Nov. 27, 1814); its death year, 1861, has no source and is left out"
 "Hill, Ann 2",F,English-language,,,,,,,,,,,
 "Hill, Eleazar",M,English-language,LHGC-NY7,Eleazar Hill (b. 1840),1840-02,England,1922,California,,,,,Find a Grave 256529482; Church History Biographical Database
 "Hill, William H.",M,English-language,MN5G-HWV,William Henry Hill (1838–1907),1838,England,1907,Oregon,,,,https://morrisite.org/person/william-henry-hill.html,"Family Tree; Oregon death certificate, Marion County, 1907"
@@ -231,7 +231,7 @@
 "Livingstone, R. J.",,English-language,L4RB-P1W,Richard John Livingston (1828–1892),1828-03,England,1892,Washington,,,Stayed with a Morrisite group,https://morrisite.org/person/richard-john-livingston.html,Family Tree
 "Livingstone, Isabella",F,English-language,L41L-NPL,Isabella Napier (1818–1895),1818-09,Scotland,1895,Washington,,,,,Family Tree
 "Lloyd, Edward",M,English-language,,,,,,,,,,,
-"Lloyd, Margaret",F,English-language,LWS9-JRV,Margaret Williams (1833–1892),1833-09,Wales,1892,,,,,,Family Tree; birthplace from the 1861 passenger list
+"Lloyd, Margaret",F,English-language,LWS9-JRV,Margaret Williams (1833–1892),1833-09,Wales,1892,Utah,,,,,Family Tree; birthplace from the 1861 passenger list
 "Loasle, John C.",M,English-language,KWNF-BGT,John Kasper Loosle (1831–1901),1831-10,Switzerland,1901,Utah,James Darling Ross Company,1860,Returned to the LDS Church,https://morrisite.org/person/hans-kasper-loosli.html,Family Tree
 "Loasle, Anne Elizabeth",F,English-language,KWNF-BGR,Anna Elisabeth Hunsperger (1835–1923),1835-08,Switzerland,1923,Utah,James Darling Ross Company,1860,Returned to the LDS Church,,Family Tree
 "Lorensen, John Peter",M,Scandinavian,KLVC-XHL,Johan Peter Lorentzen (b. 1817),1817-05,Denmark,,,,,,,Family Tree
@@ -254,7 +254,7 @@
 "Mather, Mary",F,English-language,M1VV-GHK,Mary Magee (1822-1888),1822-11,Scotland,1888,Utah,Milo Andrus Company,1855,,https://morrisite.org/person/mary-magee-mather.html,Family Tree
 "Mather, Margaret",F,English-language,KWJ4-8ZW,Margaret Holt (1832–1906),1832-05,England,1906,Iowa,,,,,Family Tree
 "Mather, Ellen",F,English-language,KWJD-LSY,Helen Mather (1851-1919),1851-01,Scotland,1919,Utah,Milo Andrus Company,1855,,,Family Tree
-"McCue, Peter L.",M,English-language,KZ6K-1RV,Peter Lamb McCue,,Ireland,,,,,,,1860 census
+"McCue, Peter L.",M,English-language,KZ6K-1RV,Peter Lamb McCue,1799-07,Ireland,,,,,,,"Family Tree; birthplace also in the 1860 census (its death year, 1870, has no source and is left out)"
 "McCue, Mary",F,English-language,K4TC-R6F,Mary Rae (1827–1910),1827,Scotland,1910,,,,,,Family Tree
 "McCue, Peter",M,English-language,,,,,,,,,,,
 "McCue, Mary Ann",F,English-language,LTLB-38R,Mary A. McCue (born 1849),1849,Utah,,,,,,,Family Tree
@@ -268,11 +268,11 @@
 "Michaelson, Laritz",M,Scandinavian,GZZV-85W,Laurine 'Laura' Mikkelsen or Michelsen (1846–1934),1846,Denmark,1934,California,,,,,"Family Tree; San Bernardino County Sun, March 14, 1934"
 "Michaelson, Maria",F,Scandinavian,GZZV-SL6,Karen Marie 'Mary' Mikkelsen or Michelsen (1849–1921),1849-04,Denmark,1921,California,,,,,"Family Tree; Grand Island Independent, Feb. 7, 1921"
 "Mikkleson, Anne",F,Scandinavian,MT5Z-2S6,Anna Mette Laursen (1825–1899),1825,Denmark,1899,Nebraska,,,,,"Family Tree; Grand Island Daily Press, Jan. 11, 1899"
-"Miller, August",M,German or Swiss,K4K3-L1Q,August Muller,1850-08,,,,,,,,Church History Biographical Database
+"Miller, August",M,German or Swiss,K4K3-L1Q,August Muller,1850-08,Switzerland,,,,,,,Church History Biographical Database; Family Tree
 "Miller, Henry",M,German or Swiss,K4FV-Z37,Heinrich Muller (b. 1816),1816-12,Switzerland,,,,,,,Family Tree
-"Miller, Regina",F,German or Swiss,KCGH-ZP5,Regina Barbara Martin (b. 1823),1823,,,,,,,,Family Tree
-"Miller, Henry Jr.",M,German or Swiss,KH1V-JGF,Kaspar Heinrich Muller (b. 1845),1845-03,,,,,,,,Church History Biographical Database; Family Tree
-"Miller, Pauline",F,German or Swiss,K4FL-4V1,Paulina Muller,,,,,,,,,
+"Miller, Regina",F,German or Swiss,KCGH-ZP5,Regina Barbara Martin (b. 1823),1823-08,Germany,,,,,,,Family Tree
+"Miller, Henry Jr.",M,German or Swiss,KH1V-JGF,Kaspar Heinrich Muller (b. 1845),1845-03,Switzerland,,,,,,,Church History Biographical Database; Family Tree
+"Miller, Pauline",F,German or Swiss,K4FL-4V1,Paulina Muller,1847-08,Switzerland,,,,,,,Family Tree
 "Moller, Saren",M,Scandinavian,,,,,,,,,,,
 "Morris, Karen",F,Scandinavian,,,,,,,,,,,
 "Morris, Mary",F,English-language,,,,,,,,,,,
@@ -316,7 +316,7 @@
 "Park, Joseph Hyrum",M,English-language,LCZK-NVP,Joseph Hyrum Park (1849–1929),1849-12,Missouri,1929,Nevada,,,,,Family Tree
 "Parker, Thomas",M,English-language,K2H3-5N6,Thomas Hambly Parker (1826–1877),1826-01,England,1877,Oregon,John A. Hunt Company,1856,,,Family Tree
 "Parson, John",M,English-language,L7YM-D5Y,John Parson (1829–1892),1829-01,England,1892,Montana,John Hindley Company,1855,"Stayed Morrisite, later joined the RLDS Church",https://morrisite.org/person/john-parson.html,Family Tree
-"Parson, Elizabeth",F,English-language,LC8C-4L5,Elizabeth Mary Murch (1826–),1826,England,,Nevada,,,,,Family Tree
+"Parson, Elizabeth",F,English-language,LC8C-4L5,Elizabeth Mary Murch (1826–),1826,England,,,,,,,Family Tree
 "Peacock, James",M,English-language,KWN2-1VP,James Peacock (1844–1931),1844-08,Illinois,1931,Utah,,,Returned to the LDS Church,,Family Tree; death from Find a Grave 48009577
 "Peterson, Peter",M,Scandinavian,,,,,,,,,,,
 "Peterson, Soren",M,Scandinavian,,,,,,,,,,,
