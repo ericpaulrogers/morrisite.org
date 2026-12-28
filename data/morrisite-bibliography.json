@@ -3733,6 +3733,29 @@
   }
  },
  {
+  "id": "barnhart1971piedmont",
+  "type": "book",
+  "note": "Barnhart, Bill. “Piedmont Charcoal Kilns.” National Register of Historic Places Inventory–Nomination Form. Wyoming Recreation Commission; listed June 3, 1971 (NRIS 71000894). Dates the five kilns that Moses Byrne built at Piedmont to about 1869. Online",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Barnhart",
+    "given": "Bill"
+   }
+  ],
+  "title": "Piedmont Charcoal Kilns",
+  "URL": "person/moses-byrne.html",
+  "issued": {
+   "date-parts": [
+    [
+     1971,
+     6,
+     3
+    ]
+   ]
+  }
+ },
+ {
   "id": "beal1971henry",
   "type": "book",
   "note": "Beal, Merrill D. Henry Allen Beal and George Washington Bean: Pioneers on the Utah Frontier. Garland, Utah: V. W. Johns, Printing, 1971. A family history; ch. “The Beal Multiple Family Order,” p. 35, names the three children of Joseph Morris and Mary Thorpe who died in infancy and says that their daughter Ann Eliza was raised in the Beal household.",
@@ -4987,6 +5010,28 @@
    "date-parts": [
     [
      2020
+    ]
+   ]
+  }
+ },
+ {
+  "id": "wyoming2015town",
+  "type": "webpage",
+  "note": "Wyoming State Parks & Cultural Resources. “Town of Piedmont.” Interpretive sign at the Piedmont charcoal kilns, Uinta County, undated; in the Historical Marker Database, November 10, 2015. Names Moses and Catherine Byrne among the first settlers and tells how the town got its name. Online",
+  "keyword": "Video, audio, and web resources",
+  "author": [
+   {
+    "literal": "Wyoming State Parks & Cultural Resources"
+   }
+  ],
+  "title": "Town of Piedmont",
+  "URL": "person/moses-byrne.html",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     11,
+     10
     ]
    ]
   }
