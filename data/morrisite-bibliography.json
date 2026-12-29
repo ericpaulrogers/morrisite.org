@@ -1741,6 +1741,29 @@
   }
  },
  {
+  "id": "hilton1988wild",
+  "type": "book",
+  "note": "Hilton, Hope A. “Wild Bill” Hickman and the Mormon Frontier. Salt Lake City: Signature Books, 1988. Chapter 13, “The Morrisite Affair” (pp. 103–8), tells of Hickman’s signing the petition for the Morrisites’ pardon; Hilton has him ride thirty miles to do it, where Harding says fourteen. She prints parts of his letters to Brigham Young of June 25 and December 1862. The letters themselves, read for this guide, do not mention the Morrisites, and the second is dated December 30, not December 10 as in the book (Brigham Young office files, CR 1234 1, Church History Library). Internet Archive (to borrow)",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Hilton",
+    "given": "Hope A."
+   }
+  ],
+  "title": "“Wild Bill” Hickman and the Mormon Frontier",
+  "publisher": "Signature Books",
+  "publisher-place": "Salt Lake City",
+  "URL": "https://archive.org/details/wildbillhickmanm0000hilt",
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  }
+ },
+ {
   "id": "jensen1994seventh",
   "type": "book",
   "note": "Jensen, Leland. The Seventh Angel Sounded. Missoula, MT: Acme Press, 1994.",
