@@ -1653,6 +1653,26 @@
   }
  },
  {
+  "id": "carter1963salmon",
+  "type": "book",
+  "note": "Carter, Kate B. The Salmon River Mission. [Salt Lake City]: Utah Printing Company, 1963. “Notes on Lemhi Valley” (p. 59) has the story of Lars Geertsen’s first winter there, 1866–67, without a source.",
+  "keyword": "Books",
+  "author": [
+   {
+    "family": "Carter",
+    "given": "Kate B."
+   }
+  ],
+  "title": "The Salmon River Mission",
+  "issued": {
+   "date-parts": [
+    [
+     1963
+    ]
+   ]
+  }
+ },
+ {
   "id": "carter1952treasures",
   "type": "book",
   "note": "Carter, Kate B., comp. Treasures of Pioneer History. 6 vols. Salt Lake City: Daughters of Utah Pioneers, 1952–57. Vol. 2 (1953), p. 430, the text of DUP marker no. 112, “Pioneer Cannon”; vol. 6 (1957), pp. 54–55, Junius C. Banks, “John Banks,” a grandson’s sketch of John Banks.",
@@ -3824,6 +3844,28 @@
    "date-parts": [
     [
      1958
+    ]
+   ]
+  }
+ },
+ {
+  "id": "benedict2022living",
+  "type": "book",
+  "note": "Benedict, Hope Ann. Living with the Landscape: Mining, Ranching, and Conservation in the American West. Salmon, ID: Lemhi County Historical Society and Museum, 2022. Page 210 covers the lease of the Geertson ranch in the 1920s.",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Benedict",
+    "given": "Hope Ann"
+   }
+  ],
+  "title": "Living with the Landscape: Mining, Ranching, and Conservation in the American West",
+  "publisher": "Lemhi County Historical Society and Museum",
+  "publisher-place": "Salmon, ID",
+  "issued": {
+   "date-parts": [
+    [
+     2022
     ]
    ]
   }
