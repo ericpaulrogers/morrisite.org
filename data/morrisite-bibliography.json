@@ -3438,6 +3438,31 @@
   "archive_location": "Record Group 60, box 683"
  },
  {
+  "id": "us1853records",
+  "type": "document",
+  "note": "U.S. Department of Justice. Records Relating to the Appointment of Federal Judges, Attorneys, and Marshals for the Territory and State of Utah, 1853–1901. Microfilm M680, Record Group 60, National Archives. Roll 1, 1853–69, has Chief Justice Kinney’s letters of September 1 and October 21, 1862, on the Morrisites awaiting trial, and Chief Justice John Titus’s statement of March 27, 1866, on the siege.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "U.S. Department of Justice"
+   }
+  ],
+  "title": "Records Relating to the Appointment of Federal Judges, Attorneys, and Marshals for the Territory and State of Utah, 1853–1901",
+  "URL": "https://catalog.archives.gov/id/209357485",
+  "issued": {
+   "date-parts": [
+    [
+     1853
+    ],
+    [
+     1901
+    ]
+   ]
+  },
+  "archive": "National Archives",
+  "archive_location": "Microfilm M680, Record Group 60"
+ },
+ {
   "id": "us1853territorial",
   "type": "document",
   "note": "U.S. Department of State. Territorial Papers of Utah, 1853–1873. Microfilm M12, Record Group 59, National Archives. Letters from the territory’s governors and secretaries. No mention of the Morrisites was found in those of June 1862 to December 1863. (1860–73).",
