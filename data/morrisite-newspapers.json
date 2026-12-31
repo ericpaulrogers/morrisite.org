@@ -587,10 +587,30 @@
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDU18630108.2.8"
  },
  {
+  "id": "birminghamdailypost18630117",
+  "type": "article-newspaper",
+  "title": "A Voice from the City of the Saints",
+  "note": "Birmingham Daily Post (England), January 17, 1863, p. 3. “A Voice from the City of the Saints.” An eyewitness letter from a Morrisite, not named, who had left the neighborhood of Bristol for Utah “some ten years ago” and was writing to a friend from California. He says that about three hundred men, with some seven hundred wives and children, gathered around Morris and met daily for fourteen months. He names John Banks, Parsons and Richard Cook as the speakers. By his count ten were killed on the Morrisite side during the fighting, then Morris, Banks and two women after the white flag, shot by Burton as the writer stood close by. Bound over to appear in March 1863, he did not mean to return. His figure of 1,500 for the posse is far too high (see Common errors). The letter ran in at least a dozen British papers that January; this is the earliest printing found so far. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
+  "container-title": "Birmingham Daily Post",
+  "publisher-place": "England",
+  "issued": {
+   "date-parts": [
+    [
+     1863,
+     1,
+     17
+    ]
+   ]
+  },
+  "page": "3",
+  "URL": "https://www.newspapers.com/image/815671218/"
+ },
+ {
   "id": "brooklyneagle18630206",
   "type": "article-newspaper",
-  "title": "[Untitled item]",
-  "note": "Brooklyn Eagle, February 6, 1863. Listed on https://morrisite.org/newspapers.html#np-1863",
+  "title": "A Voice from the City of the Saints",
+  "note": "Brooklyn Eagle, February 6, 1863, p. 1, under “European News.” Reported alongside: Birmingham Daily Post (England), January 17, 1863, p. 3. “A Voice from the City of the Saints.” Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1863",
   "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
   "container-title": "Brooklyn Eagle",
   "issued": {
@@ -601,7 +621,9 @@
      6
     ]
    ]
-  }
+  },
+  "page": "1",
+  "URL": "https://www.newspapers.com/image/50370942/"
  },
  {
   "id": "deseretnews18630311",
@@ -816,8 +838,8 @@
  {
   "id": "marysvilledailyappea18630613",
   "type": "article-newspaper",
-  "title": "[Reprint of a Nevada Territory item]",
-  "note": "Marysville Daily Appeal, June 13, 1863. Reprint of: Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” Listed on https://morrisite.org/newspapers.html#np-1863",
+  "title": "Emigrants",
+  "note": "Marysville Daily Appeal, June 13, 1863, p. 3. “Emigrants.” Reprint of: Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” Listed on https://morrisite.org/newspapers.html#np-1863",
   "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
   "container-title": "Marysville Daily Appeal",
   "issued": {
@@ -829,13 +851,14 @@
     ]
    ]
   },
+  "page": "3",
   "URL": "https://cdnc.ucr.edu/?a=d&d=MDA18630613.2.13"
  },
  {
   "id": "stocktonindependent18630617",
   "type": "article-newspaper",
-  "title": "[Reprint of a Nevada Territory item]",
-  "note": "Stockton Independent, June 17, 1863. Reprint of: Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” Listed on https://morrisite.org/newspapers.html#np-1863",
+  "title": "Emigrants",
+  "note": "Stockton Independent, June 17, 1863, p. 4. “Emigrants.” Reprint of: Daily Alta California (San Francisco), June 12, 1863, p. 1. In “Nevada Territory Items.” Listed on https://morrisite.org/newspapers.html#np-1863",
   "keyword": "Trials, pardons and the removal to Soda Springs, 1863",
   "container-title": "Stockton Independent",
   "issued": {
@@ -847,6 +870,7 @@
     ]
    ]
   },
+  "page": "4",
   "URL": "https://cdnc.ucr.edu/?a=d&d=SDI18630617.2.13"
  },
  {
@@ -4030,8 +4054,8 @@
  {
   "id": "sanfranciscochronicl18920619",
   "type": "article-newspaper",
-  "title": "[Untitled item]",
-  "note": "San Francisco Chronicle, June 19, 1892. Listed on https://morrisite.org/newspapers.html#np-1891",
+  "title": "A Mormon Crime. Cold-Blooded Murder of the Morrisites. A Massacre of Just Thirty Years Ago",
+  "note": "San Francisco Chronicle, June 19, 1892, p. 1. “A Mormon Crime. Cold-Blooded Murder of the Morrisites. A Massacre of Just Thirty Years Ago.” A long, unsigned and hostile retelling for the thirtieth anniversary, “written for the Chronicle,” with a drawing of the killings and a portrait of Bill Hickman. It blames Brigham Young’s jealousy of a rival, quotes Alexander Dow’s affidavit on the deaths of Morris, Banks and the two women, and gives Hickman some credit in the petition for the prisoners’ pardon. It puts the posse at over a thousand men and calls Morris a Welshman (see Common errors). Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1891",
   "keyword": "1880–1900 and the 1891 letters",
   "container-title": "San Francisco Chronicle",
   "issued": {
@@ -4042,7 +4066,9 @@
      19
     ]
    ]
-  }
+  },
+  "page": "1",
+  "URL": "https://www.newspapers.com/image/1236483187/"
  },
  {
   "id": "saintsherald1886",
@@ -5298,6 +5324,31 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=28784617"
  },
  {
+  "id": "ogdenstandardexamine19700809",
+  "type": "article-newspaper",
+  "title": "Morrisite Followers Strong in Beliefs",
+  "note": "Ogden Standard-Examiner, August 9, 1970, p. 2B. Don Baker, “Morrisite Followers Strong in Beliefs.” A retelling for Weber County readers. Clipping at South Weber City. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
+  "keyword": "Recent retellings, 1951 to the present",
+  "author": [
+   {
+    "family": "Baker",
+    "given": "Don"
+   }
+  ],
+  "container-title": "Ogden Standard-Examiner",
+  "issued": {
+   "date-parts": [
+    [
+     1970,
+     8,
+     9
+    ]
+   ]
+  },
+  "page": "2B",
+  "URL": "https://www.newspapers.com/image/597351740/"
+ },
+ {
   "id": "standardexaminer19740530",
   "type": "article-newspaper",
   "title": "[Mark Stuart’s collection of Uintah artifacts]",
@@ -5320,8 +5371,8 @@
  {
   "id": "ogdenstandardexamine19750629",
   "type": "article-newspaper",
-  "title": "Morrisite War Touche[d] …",
-  "note": "Ogden Standard-Examiner, June 29, 1975, p. 22B. “Morrisite War Touche[d] …” (headline only partly read). An anniversary retelling. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
+  "title": "Morrisite War Touched Off by Arrest Order for Five",
+  "note": "Ogden Standard-Examiner, June 29, 1975, p. 22B. “Morrisite War Touched Off by Arrest Order for Five.” An anniversary retelling. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
   "keyword": "Recent retellings, 1951 to the present",
   "container-title": "Ogden Standard-Examiner",
   "issued": {
@@ -5335,6 +5386,31 @@
   },
   "page": "22B",
   "URL": "https://www.newspapers.com/image/597991751/"
+ },
+ {
+  "id": "ogdenstandardexamine19760905",
+  "type": "article-newspaper",
+  "title": "Morrisite Didn’t Accept Polygamy",
+  "note": "Ogden Standard-Examiner, September 5, 1976, p. 25 (front of section C). Marilyn Karras, “Morrisite Didn’t Accept Polygamy.” In the series “Utah History in Art,” with Farrell Collett’s painting of Richard Cook preaching. It repeats the claim that Morris broke with the church over plural marriage, which his own writings do not bear out (see Teachings). Clipping at South Weber City. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
+  "keyword": "Recent retellings, 1951 to the present",
+  "author": [
+   {
+    "family": "Karras",
+    "given": "Marilyn"
+   }
+  ],
+  "container-title": "Ogden Standard-Examiner",
+  "issued": {
+   "date-parts": [
+    [
+     1976,
+     9,
+     5
+    ]
+   ]
+  },
+  "page": "25",
+  "URL": "https://www.newspapers.com/image/598127603/"
  },
  {
   "id": "daviscountyclipper19761022",
@@ -5459,8 +5535,8 @@
  {
   "id": "saltlaketribune19810226",
   "type": "article-newspaper",
-  "title": "‘Morrisite War’ Disappears in H[istory] …",
-  "note": "Salt Lake Tribune, February 26, 1981, pp. D-1–D-2. “‘Morrisite War’ Disappears in H[istory] …” (headline only partly read). Local memory of the siege at South Weber, with the foundation of the fort’s schoolhouse on Brent Winchester’s land and the recollections of Mattie Ray. South Weber City holds a clipping. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
+  "title": "‘Morrisite War’ Disappears in History",
+  "note": "Salt Lake Tribune, February 26, 1981, pp. D-1–D-2. “‘Morrisite War’ Disappears in History.” Local memory of the siege at South Weber, with the foundation of the fort’s schoolhouse on Brent Winchester’s land and the recollections of Mattie Ray. South Weber City holds a clipping. Newspapers.com links need a subscription. Listed on https://morrisite.org/newspapers.html#np-1951",
   "keyword": "Recent retellings, 1951 to the present",
   "container-title": "Salt Lake Tribune",
   "issued": {
@@ -5847,26 +5923,6 @@
     ]
    ]
   }
- },
- {
-  "id": "newsnd",
-  "type": "article-newspaper",
-  "title": "Morrisite Followers Strong in Beliefs",
-  "note": "Don Baker, “Morrisite Followers Strong in Beliefs.” Paper and date not yet identified. A retelling for Weber County readers. Clipping at South Weber City. Listed on https://morrisite.org/newspapers.html#np-1951",
-  "keyword": "Recent retellings, 1951 to the present",
-  "author": [
-   {
-    "family": "Baker",
-    "given": "Don"
-   }
-  ]
- },
- {
-  "id": "newsndb",
-  "type": "article-newspaper",
-  "title": "Morrisites Didn’t Accept Polygamy",
-  "note": "“Morrisites Didn’t Accept Polygamy.” Paper and date not yet identified. It repeats the claim that Morris broke with the church over plural marriage, which his own writings do not bear out (see Teachings). Clipping at South Weber City. Listed on https://morrisite.org/newspapers.html#np-1951",
-  "keyword": "Recent retellings, 1951 to the present"
  },
  {
   "id": "bonnercountydailybee20130709",
