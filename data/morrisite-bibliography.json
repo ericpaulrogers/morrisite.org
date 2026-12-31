@@ -881,6 +881,26 @@
   }
  },
  {
+  "id": "reorganized1860saints",
+  "type": "periodical",
+  "note": "Saints’ Herald. Plano, Illinois, Lamoni, Iowa, and Independence, Missouri, 1860–. The Reorganized Church’s weekly, with letters from its missions and obituaries of former Morrisites (see Newspapers). Scans of most volumes to 1958 are at LatterDayTruth.org.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "literal": "Reorganized Church of Jesus Christ of Latter Day Saints"
+   }
+  ],
+  "title": "Saints’ Herald",
+  "URL": "https://www.latterdaytruth.org/",
+  "issued": {
+   "date-parts": [
+    [
+     1860
+    ]
+   ]
+  }
+ },
+ {
   "id": "sandette1878my",
   "type": "book",
   "note": "“Sandette” [pseud.]. My Queen: A Romance of the Great Salt Lake. 1878. A novel. Page 290 says the sect of Morrisites sprang “from the blood of Joseph Morris and his associates (shot by the Mormons because they assumed to have revelations)” and was driven out of the territory. HathiTrust",
@@ -1233,6 +1253,2215 @@
     ]
    ]
   }
+ },
+ {
+  "id": "baer1908autobiography",
+  "type": "manuscript",
+  "note": "Baer, Johann L. Autobiography, circa 1908. MS 10240, Church History Library. Typescript, 89 leaves, by the John L. Bear of the roll. Very probably the text behind his serial in the Journal of History, 1911–12.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Baer",
+    "given": "Johann L."
+   }
+  ],
+  "title": "Autobiography, circa 1908",
+  "URL": "https://catalog.churchofjesuschrist.org/record/de0b8566-564d-477b-bafc-349324a501dd/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1908
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 10240"
+ },
+ {
+  "id": "bowen1845reminiscence",
+  "type": "manuscript",
+  "note": "Bowen, David D. Reminiscence and journal, 1845–1863. MS 1873, Church History Library. On the Reorganization at Camp Floyd and his departure for Nevada in May 1862 (pp. 56–61).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Bowen",
+    "given": "David D."
+   }
+  ],
+  "title": "Reminiscence and journal, 1845–1863",
+  "URL": "https://catalog.churchofjesuschrist.org/record/cc153167-f360-41e0-952c-1554e52302e7/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1845
+    ],
+    [
+     1863
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1873"
+ },
+ {
+  "id": "brigham1832brigham",
+  "type": "manuscript",
+  "note": "Brigham Young Office. Brigham Young office files, 1832–1878. CR 1234 1, Church History Library. Morris’s letters to Young, 1857–60; manuscript revelations, 1859–62; reports on the Morrisites, 1861–62; Robert T. Burton’s reports from the siege, June 1862; and Young’s letterpress copybooks. Some of Young’s letters are quoted from the typescripts in MS 2736.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Brigham Young Office"
+   }
+  ],
+  "title": "Brigham Young office files, 1832–1878",
+  "URL": "https://catalog.churchofjesuschrist.org/record/02e985d2-0e16-45c3-8891-986d21e20b37/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1832
+    ],
+    [
+     1878
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 1234 1"
+ },
+ {
+  "id": "burton1856diaries",
+  "type": "manuscript",
+  "note": "Burton, Robert T. Diaries, 1856–1907. MS 1221, Church History Library. No volume covers the siege. Volumes 15 and 18 cover his arrest in 1877 and his trial in 1879.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Burton",
+    "given": "Robert T."
+   }
+  ],
+  "title": "Diaries, 1856–1907",
+  "URL": "https://catalog.churchofjesuschrist.org/record/ec32fa23-ee31-4a9c-9784-282e7b1b88b9/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ],
+    [
+     1907
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1221"
+ },
+ {
+  "id": "butte1898manuscript",
+  "type": "manuscript",
+  "note": "Butte District, Northwestern States Mission. Manuscript history and historical reports, 1898–1953. LR 16025 2, Church History Library. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Butte District, Northwestern States Mission"
+   }
+  ],
+  "title": "Manuscript history and historical reports, 1898–1953",
+  "URL": "https://catalog.churchofjesuschrist.org/record/da488b9b-bd1c-48ab-8bc1-774f3cc5c70d/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1898
+    ],
+    [
+     1953
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 16025 2"
+ },
+ {
+  "id": "bybee1961interview",
+  "type": "interview",
+  "note": "Bybee, Byron L. Interview, 1961. MS 6230 12, Church History Library. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Bybee",
+    "given": "Byron L."
+   }
+  ],
+  "title": "Interview, 1961",
+  "URL": "https://catalog.churchofjesuschrist.org/record/bd075832-8c6c-4e3b-b3f2-47a71e811ec8/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1961
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 6230 12"
+ },
+ {
+  "id": "christensen1892autobiography",
+  "type": "manuscript",
+  "note": "Christensen, Lars C. Autobiography, circa 1892. MS 5831, Church History Library. Typescript, by a Latter-day Saint neighbor of the fort.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Christensen",
+    "given": "Lars C."
+   }
+  ],
+  "title": "Autobiography, circa 1892",
+  "URL": "https://catalog.churchofjesuschrist.org/record/88f947c2-5139-4024-9eae-cc51c5e0dca4/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1892
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 5831"
+ },
+ {
+  "id": "church1864records",
+  "type": "manuscript",
+  "note": "Church of the Firstborn (Morrisites). Records, 1864–1901. MS 31876, Church History Library. Letters and epistles of George Williams (the Prophet Cainan), council minutes, record books and letters of the Montana followers, in English, Danish, Swedish and Welsh.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Church of the Firstborn (Morrisites)"
+   }
+  ],
+  "title": "Records, 1864–1901",
+  "URL": "https://catalog.churchofjesuschrist.org/record/6fb6fee7-7d04-4ba5-98be-ef06d8d91b04/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1864
+    ],
+    [
+     1901
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 31876"
+ },
+ {
+  "id": "church1869records",
+  "type": "manuscript",
+  "note": "Church of the Firstborn (Morrisites). Records, 1869–1890. MS 32226, Church History Library. Minute books, membership records for Council Bluffs, Omaha and Montana, and copybooks of Williams’s letters, mostly in Danish.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Church of the Firstborn (Morrisites)"
+   }
+  ],
+  "title": "Records, 1869–1890",
+  "URL": "https://catalog.churchofjesuschrist.org/record/41a7d2f2-27b5-4826-aadc-88e11cef89ca/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1869
+    ],
+    [
+     1890
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 32226"
+ },
+ {
+  "id": "condie1865reminiscences",
+  "type": "manuscript",
+  "note": "Condie, Gibson. Reminiscences and diary, 1865–1910. MS 8143, Church History Library. On Alexander Dow and Morris’s crown (pp. 47–48).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Condie",
+    "given": "Gibson"
+   }
+  ],
+  "title": "Reminiscences and diary, 1865–1910",
+  "URL": "https://catalog.churchofjesuschrist.org/record/244d0998-e88f-4df1-91c4-4bec0f52ebdc/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1865
+    ],
+    [
+     1910
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 8143"
+ },
+ {
+  "id": "critchlow1865reminiscences",
+  "type": "manuscript",
+  "note": "Critchlow, Benjamin C. Reminiscences, circa 1865. MS 1662, Church History Library. Not seen; described from the catalog. On the war.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Critchlow",
+    "given": "Benjamin C."
+   }
+  ],
+  "title": "Reminiscences, circa 1865",
+  "URL": "https://catalog.churchofjesuschrist.org/record/92667235-a4d1-47c5-b5a4-73485fe111cb/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1865
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1662"
+ },
+ {
+  "id": "first1877first",
+  "type": "manuscript",
+  "note": "First Presidency. First Presidency (John Taylor) correspondence, 1877–1887. CR 1 180, Church History Library. Gudmund Gudmundsen’s letters of 1879 and 1880.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "First Presidency"
+   }
+  ],
+  "title": "First Presidency (John Taylor) correspondence, 1877–1887",
+  "URL": "https://catalog.churchofjesuschrist.org/record/d686821e-ffa4-49b8-bd64-d8a2d7e6ba72/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1877
+    ],
+    [
+     1887
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 1 180"
+ },
+ {
+  "id": "first1901joseph",
+  "type": "manuscript",
+  "note": "First Presidency. Joseph F. Smith stake correspondence, 1901–1918. CR 1 191, Church History Library. “Niels Anderson matter, 1903”: letters asking help for Mary Christoffersen Anderson, wounded in 1862.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "First Presidency"
+   }
+  ],
+  "title": "Joseph F. Smith stake correspondence, 1901–1918",
+  "URL": "https://catalog.churchofjesuschrist.org/record/031e2b5d-542b-4116-bb28-61b628f3728c/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1901
+    ],
+    [
+     1918
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 1 191"
+ },
+ {
+  "id": "ford1863revelations",
+  "type": "manuscript",
+  "note": "Ford, Robert Henry. Revelations of Joseph Morris, 1863. MS 5576, Church History Library. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Ford",
+    "given": "Robert Henry"
+   }
+  ],
+  "title": "Revelations of Joseph Morris, 1863",
+  "URL": "https://catalog.churchofjesuschrist.org/record/15ac4a51-ed46-4e51-abe3-50a70778be4d/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1863
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 5576"
+ },
+ {
+  "id": "forscutt1884sketch",
+  "type": "manuscript",
+  "note": "Forscutt, Mark H. “Sketch of Joseph Morris.” MS 702, Church History Library. Manuscript, 54 leaves, undated; probably written in 1884–85. Not digitized.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Forscutt",
+    "given": "Mark H."
+   }
+  ],
+  "title": "Sketch of Joseph Morris",
+  "URL": "https://catalog.churchofjesuschrist.org/record/819d503f-1192-496f-a70c-945f8f80e71e/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1884
+    ],
+    [
+     1885
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 702"
+ },
+ {
+  "id": "geertsen1855mission",
+  "type": "manuscript",
+  "note": "Geertsen family. Mission journals, 1855–1902. MS 24296, Church History Library. Peter Christian Geertsen’s journal, on his brother Lars Christian, president of the Aarhus Conference, 1857–61.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Geertsen family"
+   }
+  ],
+  "title": "Mission journals, 1855–1902",
+  "URL": "https://catalog.churchofjesuschrist.org/record/e5ed5269-82ad-4218-bc6f-2f907711989c/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1855
+    ],
+    [
+     1902
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 24296"
+ },
+ {
+  "id": "hansen1855reminiscence",
+  "type": "manuscript",
+  "note": "Hansen, Hans F. Reminiscence and diary, 1855–1909. MS 14915, Church History Library. Entries of 1861–62 by a member of the posse, in Danish with an English typescript.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Hansen",
+    "given": "Hans F."
+   }
+  ],
+  "title": "Reminiscence and diary, 1855–1909",
+  "URL": "https://catalog.churchofjesuschrist.org/record/81ca9a75-8772-4597-98c8-fe62b6240456/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1855
+    ],
+    [
+     1909
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 14915"
+ },
+ {
+  "id": "high1845record",
+  "type": "manuscript",
+  "note": "High Priests Quorum. Record of members, 1845–1871. CR 1000 2, Church History Library. Morris’s ordination, July 5, 1854 (p. 21).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "High Priests Quorum"
+   }
+  ],
+  "title": "Record of members, 1845–1871",
+  "URL": "https://catalog.churchofjesuschrist.org/record/973e02d0-b0dd-4ecd-b58c-78e3dc909d99/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1845
+    ],
+    [
+     1871
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 1000 2"
+ },
+ {
+  "id": "historians1851collected",
+  "type": "manuscript",
+  "note": "Historian’s Office. Collected historical documents, circa 1851–1869. CR 100 397, Church History Library. John G. Chambers’s account of the siege, the lists of prisoners, copies of the inscriptions on the rods, and Patrick E. Connor’s letters of April 1863.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Historian’s Office"
+   }
+  ],
+  "title": "Collected historical documents, circa 1851–1869",
+  "URL": "https://catalog.churchofjesuschrist.org/record/ddede1f4-edf3-4bdc-978f-c41cb96a6a2e/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1851
+    ],
+    [
+     1869
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 100 397"
+ },
+ {
+  "id": "historians1856correspondence",
+  "type": "manuscript",
+  "note": "Historian’s Office. Correspondence files, 1856–1926. CR 100 394, Church History Library. Warren G. Child’s account of the siege, in a typed extract sent by Vincy R. Barker in 1922.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Historian’s Office"
+   }
+  ],
+  "title": "Correspondence files, 1856–1926",
+  "URL": "https://catalog.churchofjesuschrist.org/record/7d1b471c-0b0f-48a7-a4ce-d96074bbb0d9/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ],
+    [
+     1926
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 100 394"
+ },
+ {
+  "id": "historians1830journal",
+  "type": "manuscript",
+  "note": "Historian’s Office. Journal History of the Church. CR 100 137, Church History Library. Cataloged as Historical Department journal history of the Church, 1830–2008. Copies the minutes of the hearing of February 11, 1861.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Historian’s Office"
+   }
+  ],
+  "title": "Journal History of the Church",
+  "URL": "https://catalog.churchofjesuschrist.org/record/3ffad93a-5200-4a7e-9d68-2f4e42a13188/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1830
+    ],
+    [
+     2008
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 100 137"
+ },
+ {
+  "id": "historians1844office",
+  "type": "manuscript",
+  "note": "Historian’s Office. Office journal. CR 100 1, Church History Library. Volume 26 covers June 1862; it does not mention the scepters.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Historian’s Office"
+   }
+  ],
+  "title": "Office journal",
+  "URL": "https://catalog.churchofjesuschrist.org/record/0e6db48f-36df-4481-9bed-18435011ced2/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1844
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 100 1"
+ },
+ {
+  "id": "historians1845reports",
+  "type": "manuscript",
+  "note": "Historian’s Office. Reports of speeches, 1845–1885. CR 100 317, Church History Library. Brigham Young’s sermon of June 29, 1862, on the Morrisites, reported by George D. Watt.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Historian’s Office"
+   }
+  ],
+  "title": "Reports of speeches, 1845–1885",
+  "URL": "https://catalog.churchofjesuschrist.org/record/73160837-a293-4121-b723-41387a081cb8/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1845
+    ],
+    [
+     1885
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 100 317"
+ },
+ {
+  "id": "holmes1856journals",
+  "type": "manuscript",
+  "note": "Holmes, Henry. Journals, 1856–1874. MS 426, Church History Library. North Ogden converts, December 1861, and a visit to the camp, June 16, 1862. In shorthand; the typed transcriptions are restricted.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Holmes",
+    "given": "Henry"
+   }
+  ],
+  "title": "Journals, 1856–1874",
+  "URL": "https://catalog.churchofjesuschrist.org/record/34f2e1b9-ca2c-43b9-932a-c10dae2962d9/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ],
+    [
+     1874
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 426"
+ },
+ {
+  "id": "jacobsenndlife",
+  "type": "manuscript",
+  "note": "Jacobsen, Eva Sorensen. “Life History of Niels Rasmussen Beck.” MS 2735 275, Church History Library. Typescript, 4 leaves, undated.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Jacobsen",
+    "given": "Eva Sorensen"
+   }
+  ],
+  "title": "Life History of Niels Rasmussen Beck",
+  "URL": "https://catalog.churchofjesuschrist.org/record/9d489855-4521-4b83-9f63-374cfbfec570/0?lang=eng",
+  "archive": "Church History Library",
+  "archive_location": "MS 2735 275"
+ },
+ {
+  "id": "klingbaek1857journal",
+  "type": "manuscript",
+  "note": "Klingbaek, Johan F. F. Journal, circa 1857–1877. MS 8268, Church History Library. Emigration, the Morrisites and the Reorganized Church, in Danish. Parts of 1859–62 are covered by pasted clippings. Restricted.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Klingbaek",
+    "given": "Johan F. F."
+   }
+  ],
+  "title": "Journal, circa 1857–1877",
+  "URL": "https://catalog.churchofjesuschrist.org/record/b9e1de75-d25c-4562-aa2d-4815554a601e/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1857
+    ],
+    [
+     1877
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 8268"
+ },
+ {
+  "id": "larsen1860notebook",
+  "type": "manuscript",
+  "note": "Larsen, Lars C. Notebook, circa 1860–1873. MS 21929, Church History Library. Not seen; described from the catalog. In Danish, on Morris’s teachings.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Larsen",
+    "given": "Lars C."
+   }
+  ],
+  "title": "Notebook, circa 1860–1873",
+  "URL": "https://catalog.churchofjesuschrist.org/record/92469078-0938-4f21-b793-37f9b83ef49f/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1860
+    ],
+    [
+     1873
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 21929"
+ },
+ {
+  "id": "manti1850general",
+  "type": "manuscript",
+  "note": "Manti Ward, Sanpete Stake. General minutes, 1850–1862. LR 5253 11, Church History Library. Talk of Morris at Manti, 1861.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Manti Ward, Sanpete Stake"
+   }
+  ],
+  "title": "General minutes, 1850–1862",
+  "URL": "https://catalog.churchofjesuschrist.org/record/cc05c0d9-cf63-47e4-ab4a-4e58fea0519a/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1850
+    ],
+    [
+     1862
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 5253 11"
+ },
+ {
+  "id": "mckean1822theodore",
+  "type": "manuscript",
+  "note": "McKean, Theodore. Theodore McKean family collection, 1822–2006. MS 33041, Church History Library. The militia companies’ reports: the posse’s summary report and company rolls, June 12–18, 1862.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "McKean",
+    "given": "Theodore"
+   }
+  ],
+  "title": "Theodore McKean family collection, 1822–2006",
+  "URL": "https://catalog.churchofjesuschrist.org/record/77cf9395-0fa9-4eb1-9189-7aad3e931af1/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1822
+    ],
+    [
+     2006
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 33041"
+ },
+ {
+  "id": "middleton1836charles",
+  "type": "manuscript",
+  "note": "Middleton, Charles F. Charles F. Middleton collection, 1836–1941. MS 1263, Church History Library. His journal, volume 1, June 13–16, 1862.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Middleton",
+    "given": "Charles F."
+   }
+  ],
+  "title": "Charles F. Middleton collection, 1836–1941",
+  "URL": "https://catalog.churchofjesuschrist.org/record/b37e3493-f718-486d-8427-818acc2e845a/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1836
+    ],
+    [
+     1941
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1263"
+ },
+ {
+  "id": "montana1870manuscript",
+  "type": "manuscript",
+  "note": "Montana Mission. Manuscript history and historical reports, 1870–1898. LR 5693 2, Church History Library. Missionaries’ meetings with Morrisites in the Deer Lodge Valley, 1896–97.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Montana Mission"
+   }
+  ],
+  "title": "Manuscript history and historical reports, 1870–1898",
+  "URL": "https://catalog.churchofjesuschrist.org/record/e2121f2b-e91f-4d8f-bc0d-1c1bbbca136c/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1870
+    ],
+    [
+     1898
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 5693 2"
+ },
+ {
+  "id": "morris1867reminiscences",
+  "type": "manuscript",
+  "note": "Morris, George. Reminiscences, circa 1867–1886. MS 1614, Church History Library. By Joseph Morris’s elder brother.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Morris",
+    "given": "George"
+   }
+  ],
+  "title": "Reminiscences, circa 1867–1886",
+  "URL": "https://catalog.churchofjesuschrist.org/record/d268bb33-3cc1-44cf-826b-7fcd50dcc9f5/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1867
+    ],
+    [
+     1886
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1614"
+ },
+ {
+  "id": "morris1880reminiscences",
+  "type": "manuscript",
+  "note": "Morris, George. Reminiscences, circa 1880–1890. MS 5566, Church History Library. Not seen; described from the catalog. A second manuscript, perhaps a revision of MS 1614.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Morris",
+    "given": "George"
+   }
+  ],
+  "title": "Reminiscences, circa 1880–1890",
+  "URL": "https://catalog.churchofjesuschrist.org/record/83a43041-3d5b-4201-99d6-c8c7283d4875/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1880
+    ],
+    [
+     1890
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 5566"
+ },
+ {
+  "id": "morris1859revelations",
+  "type": "manuscript",
+  "note": "Morris, Joseph. Revelations, 1859–1862. MS 1266, Church History Library. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Morris",
+    "given": "Joseph"
+   }
+  ],
+  "title": "Revelations, 1859–1862",
+  "URL": "https://catalog.churchofjesuschrist.org/record/127f5f2f-a89f-466f-994b-9d7403d3e9da/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1859
+    ],
+    [
+     1862
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1266"
+ },
+ {
+  "id": "northwestern1857manuscript",
+  "type": "manuscript",
+  "note": "Northwestern States Mission. Manuscript history and historical reports, 1857–1972. LR 9361 2, Church History Library. Copies a letter of 1898 on the former “Davisites” near Walla Walla.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Northwestern States Mission"
+   }
+  ],
+  "title": "Manuscript history and historical reports, 1857–1972",
+  "URL": "https://catalog.churchofjesuschrist.org/record/51045dcf-bccb-467d-b3c9-eecb0482707a/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1857
+    ],
+    [
+     1972
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 9361 2"
+ },
+ {
+  "id": "oneil1936history",
+  "type": "manuscript",
+  "note": "O’Neil, Hugh F., and others. “History of the ‘Morrisites.’” MS 8305, Church History Library. A folder in Utah and the Mormons collection: copies of Utah Writers’ Project files of 1936–37 at the Bancroft Library (P-F 311, box V). Drawn mainly from John Banks’s thesis.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "O’Neil",
+    "given": "Hugh F."
+   }
+  ],
+  "title": "History of the ‘Morrisites’",
+  "URL": "https://catalog.churchofjesuschrist.org/record/cd268b9b-52f1-40eb-a08b-02ecd69a3c67/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1936
+    ],
+    [
+     1937
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 8305"
+ },
+ {
+  "id": "perpetual1849financial",
+  "type": "manuscript",
+  "note": "Perpetual Emigrating Fund Company. Financial accounts, 1849–1886. CR 376 2, Church History Library. Ledger B, 1854–1867, with the passages of the Evans and Beus families.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Perpetual Emigrating Fund Company"
+   }
+  ],
+  "title": "Financial accounts, 1849–1886",
+  "URL": "https://catalog.churchofjesuschrist.org/record/a4366f80-2a25-41be-bd7d-319dba6d4e20/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1849
+    ],
+    [
+     1886
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 376 2"
+ },
+ {
+  "id": "perris1877letter",
+  "type": "manuscript",
+  "note": "Perris, Frederick T. Letter to William S. Godbe, August 15, 1877. William S. Godbe collection, MS 8569, Church History Library. Not seen; described from the catalog. On the death of John Banks.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Perris",
+    "given": "Frederick T."
+   }
+  ],
+  "title": "Letter to William S. Godbe, August 15, 1877",
+  "URL": "https://catalog.churchofjesuschrist.org/record/888146b4-7998-48f6-bb30-3efe067fac91/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1877
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "William S. Godbe collection, MS 8569"
+ },
+ {
+  "id": "provo1849general",
+  "type": "manuscript",
+  "note": "Provo Utah Central Stake. General minutes, 1849–1977. LR 9629 11, Church History Library. Volume 10, 1855–1860: Morris before the high priests’ quorum.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Provo Utah Central Stake"
+   }
+  ],
+  "title": "General minutes, 1849–1977",
+  "URL": "https://catalog.churchofjesuschrist.org/record/15e3aed9-19fd-4fdf-b041-ac1ee994a3d6/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1849
+    ],
+    [
+     1977
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 9629 11"
+ },
+ {
+  "id": "reid1970interview",
+  "type": "interview",
+  "note": "Reid, Agnes J. Interview, Firth, Idaho, July 5, 1970. MS 21605, Church History Library. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Reid",
+    "given": "Agnes J."
+   }
+  ],
+  "title": "Interview, Firth, Idaho, July 5, 1970",
+  "URL": "https://catalog.churchofjesuschrist.org/record/b4b9fd9d-7662-44b0-9cd6-aa4f673851a6/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1970
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 21605"
+ },
+ {
+  "id": "slaterville1856manuscript",
+  "type": "manuscript",
+  "note": "Slaterville Branch, Weber Stake. Manuscript history and historical reports, 1856–1983. LR 8349 2, Church History Library. Not seen; described from the catalog. Probably the source of Andrew Jenson’s list of those who joined Morris.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Slaterville Branch, Weber Stake"
+   }
+  ],
+  "title": "Manuscript history and historical reports, 1856–1983",
+  "URL": "https://catalog.churchofjesuschrist.org/record/ce2ca14f-30cc-4832-9492-1359aacb97da/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ],
+    [
+     1983
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 8349 2"
+ },
+ {
+  "id": "smith1834papers",
+  "type": "manuscript",
+  "note": "Smith, George A. Papers, 1834–1877. MS 1322, Church History Library. Jesse N. Smith’s letter from Copenhagen, November 3, 1868.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "George A."
+   }
+  ],
+  "title": "Papers, 1834–1877",
+  "URL": "https://catalog.churchofjesuschrist.org/record/96f980e2-25c7-4563-a5e5-bb019850219e/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1834
+    ],
+    [
+     1877
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1322"
+ },
+ {
+  "id": "smith1854papers",
+  "type": "manuscript",
+  "note": "Smith, Joseph F. Papers, 1854–1918. MS 1325, Church History Library. Jacob G. Bigler’s letter of July 5, 1862.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Joseph F."
+   }
+  ],
+  "title": "Papers, 1854–1918",
+  "URL": "https://catalog.churchofjesuschrist.org/record/120ef45b-fb68-4ea8-bec4-0497c83f4f4d/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1854
+    ],
+    [
+     1918
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1325"
+ },
+ {
+  "id": "tuttle1859diary",
+  "type": "manuscript",
+  "note": "Tuttle, Newton. Diary, January 1859–June 1862. MS 4299 1, Church History Library. Not seen; described from the catalog. By a member of the militia.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Tuttle",
+    "given": "Newton"
+   }
+  ],
+  "title": "Diary, January 1859–June 1862",
+  "URL": "https://catalog.churchofjesuschrist.org/record/3d905d2a-4cfd-4bd8-9d2f-1146438c9818/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1859
+    ],
+    [
+     1862
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 4299 1"
+ },
+ {
+  "id": "welch1899missionary",
+  "type": "manuscript",
+  "note": "Welch, John. Missionary journal and correspondence, 1899–1902. MS 29881, Church History Library. Race Track and Warm Springs, July 1899.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Welch",
+    "given": "John"
+   }
+  ],
+  "title": "Missionary journal and correspondence, 1899–1902",
+  "URL": "https://catalog.churchofjesuschrist.org/record/aeda7955-c279-4b53-a060-267db613ae02/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1899
+    ],
+    [
+     1902
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 29881"
+ },
+ {
+  "id": "wells1789papers",
+  "type": "manuscript",
+  "note": "Wells, Daniel H. Papers, 1789–1891. MS 1344, Church History Library. His letters to Burton during and after the siege, June 14–16, 1862 (letterpress copybook, pp. 10–15).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Wells",
+    "given": "Daniel H."
+   }
+  ],
+  "title": "Papers, 1789–1891",
+  "URL": "https://catalog.churchofjesuschrist.org/record/ff9abd5a-d5a1-472d-8270-58e3b8893989/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1789
+    ],
+    [
+     1891
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 1344"
+ },
+ {
+  "id": "wild1884statement",
+  "type": "manuscript",
+  "note": "Wild, Joseph. Statement, March 5, 1884. MS 5852, Church History Library. Not seen; described from the catalog. On John Banks.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Wild",
+    "given": "Joseph"
+   }
+  ],
+  "title": "Statement, March 5, 1884",
+  "URL": "https://catalog.churchofjesuschrist.org/record/d50c353a-ab90-4058-99de-569ca9c2b779/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1884
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 5852"
+ },
+ {
+  "id": "woolley1838woolley",
+  "type": "manuscript",
+  "note": "Woolley family. Woolley family collection, 1838–1865, 1946. MS 32665, Church History Library. Samuel A. Woolley’s letter of September 14, 1862. The digital copy is open by request.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Woolley family"
+   }
+  ],
+  "title": "Woolley family collection, 1838–1865, 1946",
+  "URL": "https://catalog.churchofjesuschrist.org/record/ab44fba3-55b0-4916-a1dd-f5c74187e5f8/0?lang=eng",
+  "issued": {
+   "date-parts": [
+    [
+     1838
+    ],
+    [
+     1946
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "MS 32665"
+ },
+ {
+  "id": "scepter1862scepter",
+  "type": "document",
+  "note": "Scepter of Daniel Smith, “number seven,” 1862. LDS 65-3058, 65-3059 or 65-3060, Church History Museum. Painted wood with a printed inscription. The museum’s three numbers have not been matched to the three scepters.",
+  "keyword": "Archives and manuscripts",
+  "title": "Scepter of Daniel Smith, “number seven,” 1862",
+  "URL": "https://morrisite.org/repositories.html#rep-morrisite-scepters",
+  "issued": {
+   "date-parts": [
+    [
+     1862
+    ]
+   ]
+  },
+  "archive": "Church History Museum",
+  "archive_location": "LDS 65-3058, 65-3059 or 65-3060"
+ },
+ {
+  "id": "scepter1862scepterb",
+  "type": "document",
+  "note": "Scepter of Hugh Park, “number five,” 1862. LDS 65-3058, 65-3059 or 65-3060, Church History Museum. Painted wood with a printed inscription. The museum’s three numbers have not been matched to the three scepters.",
+  "keyword": "Archives and manuscripts",
+  "title": "Scepter of Hugh Park, “number five,” 1862",
+  "URL": "https://morrisite.org/repositories.html#rep-morrisite-scepters",
+  "issued": {
+   "date-parts": [
+    [
+     1862
+    ]
+   ]
+  },
+  "archive": "Church History Museum",
+  "archive_location": "LDS 65-3058, 65-3059 or 65-3060"
+ },
+ {
+  "id": "scepter1862scepterc",
+  "type": "document",
+  "note": "Scepter of Joseph Morris, 1862. LDS 65-3058, 65-3059 or 65-3060, Church History Museum. Painted wood with a printed inscription. The museum’s three numbers have not been matched to the three scepters.",
+  "keyword": "Archives and manuscripts",
+  "title": "Scepter of Joseph Morris, 1862",
+  "URL": "https://morrisite.org/repositories.html#rep-morrisite-scepters",
+  "issued": {
+   "date-parts": [
+    [
+     1862
+    ]
+   ]
+  },
+  "archive": "Church History Museum",
+  "archive_location": "LDS 65-3058, 65-3059 or 65-3060"
+ },
+ {
+  "id": "bearndpapers",
+  "type": "manuscript",
+  "note": "Bear, John L. Papers. P39-8, Community of Christ Library Archives. His mission diary, 1881–82 (folder 1).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Bear",
+    "given": "John L."
+   }
+  ],
+  "title": "Papers",
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "P39-8"
+ },
+ {
+  "id": "deer1881record",
+  "type": "manuscript",
+  "note": "Deer Lodge Branch, Montana District. Record of the Deer Lodge Branch, circa 1881–1919. No. 228, Community of Christ Library Archives. The Reorganized Church’s membership register, read to about 1900.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Deer Lodge Branch, Montana District"
+   }
+  ],
+  "title": "Record of the Deer Lodge Branch, circa 1881–1919",
+  "issued": {
+   "date-parts": [
+    [
+     1881
+    ],
+    [
+     1919
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "no. 228"
+ },
+ {
+  "id": "gallatin1867church",
+  "type": "document",
+  "note": "Gallatin Branch, Montana. Church records, 1867–1917. Shelf no. 340, Community of Christ Library Archives. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Gallatin Branch, Montana"
+   }
+  ],
+  "title": "Church records, 1867–1917",
+  "issued": {
+   "date-parts": [
+    [
+     1867
+    ],
+    [
+     1917
+    ]
+   ]
+  },
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "shelf no. 340"
+ },
+ {
+  "id": "miscellaneousndcopies",
+  "type": "manuscript",
+  "note": "Miscellaneous Collection. Copies of the 1886 Roll of Membership. P101, folders 3 and 32, Community of Christ Library Archives. One has tally marks.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Miscellaneous Collection"
+   }
+  ],
+  "title": "Copies of the 1886 Roll of Membership",
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "P101, folders 3 and 32"
+ },
+ {
+  "id": "morrisndjoseph",
+  "type": "manuscript",
+  "note": "Morris, Joseph. Joseph Morris Papers. P11-1, Community of Christ Library Archives. Apparently Alexander Dow’s papers: copies of Morris’s revelations, some of them not in The Spirit Prevails, and Dow’s account of the siege.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Morris",
+    "given": "Joseph"
+   }
+  ],
+  "title": "Joseph Morris Papers",
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "P11-1"
+ },
+ {
+  "id": "price1858journal",
+  "type": "manuscript",
+  "note": "Price, Josiah D. Journal, 1858–1873. P26-22, folder 1, Community of Christ Library Archives. Photocopy, in English and Welsh: baptisms, the consecration, the oath and the ordinances.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Price",
+    "given": "Josiah D."
+   }
+  ],
+  "title": "Journal, 1858–1873",
+  "issued": {
+   "date-parts": [
+    [
+     1858
+    ],
+    [
+     1873
+    ]
+   ]
+  },
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "P26-22, folder 1"
+ },
+ {
+  "id": "smithndletterpress",
+  "type": "manuscript",
+  "note": "Smith, Joseph, III. Letterpress books. P6, Community of Christ Library Archives. Letters of 1884–88 on Forscutt’s “Sketch,” John Parson and the “Order of Messiah.”",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Joseph, III"
+   }
+  ],
+  "title": "Letterpress books",
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "P6"
+ },
+ {
+  "id": "stebbinsndpapers",
+  "type": "manuscript",
+  "note": "Stebbins, Henry A. Papers. P24, Community of Christ Library Archives. Charles W. Wandell’s letters of 1873 on the Morrisites at San Juan, California, and Joseph Warner’s letter of 1877.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Stebbins",
+    "given": "Henry A."
+   }
+  ],
+  "title": "Papers",
+  "archive": "Community of Christ Library Archives",
+  "archive_location": "P24"
+ },
+ {
+  "id": "anderson1865morrisite",
+  "type": "manuscript",
+  "note": "Anderson, C. LeRoy, collector. Morrisite collection, 1865–1975. CAINE COLL MSS 10, Special Collections and Archives, Merrill-Cazier Library, Utah State University. His research files, largely copies of records held elsewhere, with oral histories. Used here through its indexes and a few items cited from it.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Anderson",
+    "given": "C. LeRoy"
+   }
+  ],
+  "title": "Morrisite collection, 1865–1975",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv02597",
+  "issued": {
+   "date-parts": [
+    [
+     1865
+    ],
+    [
+     1975
+    ]
+   ]
+  },
+  "archive": "Special Collections and Archives, Merrill-Cazier Library, Utah State University",
+  "archive_location": "CAINE COLL MSS 10"
+ },
+ {
+  "id": "banksndbrief",
+  "type": "manuscript",
+  "note": "Banks, Karl. “A Brief History of John Banks and the Morrisite Movement.” MS 0263, J. Willard Marriott Library, University of Utah. 12 pp., undated, by a grandson. Read except p. 8.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Banks",
+    "given": "Karl"
+   }
+  ],
+  "title": "A Brief History of John Banks and the Morrisite Movement",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv14126",
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0263"
+ },
+ {
+  "id": "blythe1858journal",
+  "type": "manuscript",
+  "note": "Blythe, John Law. Journal, 1858–1863. MS 0034, box 5, folder 5, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. Photocopy.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Blythe",
+    "given": "John Law"
+   }
+  ],
+  "title": "Journal, 1858–1863",
+  "URL": "https://collections.lib.utah.edu/ark:/87278/s68t0r62",
+  "issued": {
+   "date-parts": [
+    [
+     1858
+    ],
+    [
+     1863
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0034, box 5, folder 5"
+ },
+ {
+  "id": "crum1860deer",
+  "type": "manuscript",
+  "note": "Crum, Joan, compiler. Deer Lodge, Montana genealogy papers, 1860–1990. COLL MSS 157, Special Collections and Archives, Merrill-Cazier Library, Utah State University. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Crum",
+    "given": "Joan"
+   }
+  ],
+  "title": "Deer Lodge, Montana genealogy papers, 1860–1990",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv02322",
+  "issued": {
+   "date-parts": [
+    [
+     1860
+    ],
+    [
+     1990
+    ]
+   ]
+  },
+  "archive": "Special Collections and Archives, Merrill-Cazier Library, Utah State University",
+  "archive_location": "COLL MSS 157"
+ },
+ {
+  "id": "davies1929william",
+  "type": "manuscript",
+  "note": "Davies, William W. William W. Davies Collection, 1929–1976. WCMss124, Whitman College and Northwest Archives, Walla Walla. Not seen; described from the catalog. Clippings, copies of court papers, and his letters and articles.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Davies",
+    "given": "William W."
+   }
+  ],
+  "title": "William W. Davies Collection, 1929–1976",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv72476",
+  "issued": {
+   "date-parts": [
+    [
+     1929
+    ],
+    [
+     1976
+    ]
+   ]
+  },
+  "archive": "Whitman College and Northwest Archives, Walla Walla",
+  "archive_location": "WCMss124"
+ },
+ {
+  "id": "forscutt1862mark",
+  "type": "manuscript",
+  "note": "Forscutt, Mark H. Mark H. Forscutt paper, circa 1862. MS 0261, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. A photostat, perhaps of the “Sketch of Joseph Morris.”",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Forscutt",
+    "given": "Mark H."
+   }
+  ],
+  "title": "Mark H. Forscutt paper, circa 1862",
+  "URL": "https://archivespace.lib.utah.edu/repositories/3/resources/2856",
+  "issued": {
+   "date-parts": [
+    [
+     1862
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0261"
+ },
+ {
+  "id": "forscutt1855mark",
+  "type": "manuscript",
+  "note": "Forscutt, Mark Hill. Mark Hill Forscutt Collection, 1855–1900. Vault MSS 811, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. His journals, including the notebook he kept at Kington Fort in 1861–62. The Church History Library has digitized copies (MS 17393).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Forscutt",
+    "given": "Mark Hill"
+   }
+  ],
+  "title": "Mark Hill Forscutt Collection, 1855–1900",
+  "issued": {
+   "date-parts": [
+    [
+     1855
+    ],
+    [
+     1900
+    ]
+   ]
+  },
+  "archive": "L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University",
+  "archive_location": "Vault MSS 811"
+ },
+ {
+  "id": "godfrey1950kenneth",
+  "type": "manuscript",
+  "note": "Godfrey, Kenneth W., and Audrey M. Godfrey. Kenneth and Audrey Godfrey papers, 1950–2024. MSS 575, Special Collections and Archives, Merrill-Cazier Library, Utah State University. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Godfrey",
+    "given": "Kenneth W."
+   },
+   {
+    "family": "Godfrey",
+    "given": "Audrey M."
+   }
+  ],
+  "title": "Kenneth and Audrey Godfrey papers, 1950–2024",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv764329",
+  "issued": {
+   "date-parts": [
+    [
+     1950
+    ],
+    [
+     2024
+    ]
+   ]
+  },
+  "archive": "Special Collections and Archives, Merrill-Cazier Library, Utah State University",
+  "archive_location": "MSS 575"
+ },
+ {
+  "id": "hendrickson1962interview",
+  "type": "interview",
+  "note": "Hendrickson, Henry. Interview by Don Cornelius, April 19, 1962. OH 018-001, Mansfield Library, University of Montana. By a son of Andrew Hendrikson, who led the Montana church. Recording and 28-page transcript.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Hendrickson",
+    "given": "Henry"
+   }
+  ],
+  "title": "Interview by Don Cornelius, April 19, 1962",
+  "URL": "https://scholarworks.umt.edu/mtreligion_oralhistory/3",
+  "issued": {
+   "date-parts": [
+    [
+     1962
+    ]
+   ]
+  },
+  "archive": "Mansfield Library, University of Montana",
+  "archive_location": "OH 018-001"
+ },
+ {
+  "id": "holt1971interview",
+  "type": "interview",
+  "note": "Holt, Clayton. Interview by Ellery Bennett, May 20, 1971. OH10046, Stewart Library, Weber State University. Not seen; described from the catalog. By a teacher who researched the Morrisites in South Weber.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Holt",
+    "given": "Clayton"
+   }
+  ],
+  "title": "Interview by Ellery Bennett, May 20, 1971",
+  "URL": "https://digital.weber.edu/details?id=111566",
+  "issued": {
+   "date-parts": [
+    [
+     1971
+    ]
+   ]
+  },
+  "archive": "Stewart Library, Weber State University",
+  "archive_location": "OH10_046"
+ },
+ {
+  "id": "jenkins1930autobiography",
+  "type": "manuscript",
+  "note": "Jenkins, John. Autobiography, circa 1930. MSS SC 2641, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. By a man of Farmington who took part in the war.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Jenkins",
+    "given": "John"
+   }
+  ],
+  "title": "Autobiography, circa 1930",
+  "issued": {
+   "date-parts": [
+    [
+     1930
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University",
+  "archive_location": "MSS SC 2641"
+ },
+ {
+  "id": "kendell1875blaine",
+  "type": "manuscript",
+  "note": "Kendell, Blaine R., collector. Blaine R. Kendell Collection, 1875–1989. MS-124, Stewart Library, Weber State University. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Kendell",
+    "given": "Blaine R."
+   }
+  ],
+  "title": "Blaine R. Kendell Collection, 1875–1989",
+  "URL": "https://archivesspace.weber.edu/repositories/3/resources/259",
+  "issued": {
+   "date-parts": [
+    [
+     1875
+    ],
+    [
+     1989
+    ]
+   ]
+  },
+  "archive": "Stewart Library, Weber State University",
+  "archive_location": "MS-124"
+ },
+ {
+  "id": "kendell1969autobiography",
+  "type": "manuscript",
+  "note": "Kendell, Timothy. Autobiography, compiled September 1969. MS 0041, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Kendell",
+    "given": "Timothy"
+   }
+  ],
+  "title": "Autobiography, compiled September 1969",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv12338",
+  "issued": {
+   "date-parts": [
+    [
+     1969
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0041"
+ },
+ {
+  "id": "madsen1854papers",
+  "type": "manuscript",
+  "note": "Madsen, Brigham D. Papers, 1854–2000. MS 0671, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. Box 30 has his notes on Forscutt’s “Sketch.”",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Madsen",
+    "given": "Brigham D."
+   }
+  ],
+  "title": "Papers, 1854–2000",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv12445",
+  "issued": {
+   "date-parts": [
+    [
+     1854
+    ],
+    [
+     2000
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0671"
+ },
+ {
+  "id": "magleby1856papers",
+  "type": "manuscript",
+  "note": "Magleby, Hans Olsen. Papers, 1856–1875. MS 0047, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. Photocopies of his diary in Danish, with an English translation.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Magleby",
+    "given": "Hans Olsen"
+   }
+  ],
+  "title": "Papers, 1856–1875",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv35317",
+  "issued": {
+   "date-parts": [
+    [
+     1856
+    ],
+    [
+     1875
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0047"
+ },
+ {
+  "id": "mcquown1803papers",
+  "type": "manuscript",
+  "note": "McQuown, Madeline R. Papers, 1803–1976. MS 0143, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. Eight folders on the Morrisites, among them a membership roll of 1861–62.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "McQuown",
+    "given": "Madeline R."
+   }
+  ],
+  "title": "Papers, 1803–1976",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv81979",
+  "issued": {
+   "date-parts": [
+    [
+     1803
+    ],
+    [
+     1976
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0143"
+ },
+ {
+  "id": "miller1809papers",
+  "type": "manuscript",
+  "note": "Miller, Jacob. Papers, 1809–1960. MS 0111, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. His diary among them.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Miller",
+    "given": "Jacob"
+   }
+  ],
+  "title": "Papers, 1809–1960",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv28442",
+  "issued": {
+   "date-parts": [
+    [
+     1809
+    ],
+    [
+     1960
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0111"
+ },
+ {
+  "id": "morgan1877papers",
+  "type": "manuscript",
+  "note": "Morgan, Dale L. Papers, 1877–1971. BANC MSS 71/161 c, The Bancroft Library, University of California, Berkeley. Not seen; described from the catalog. Notes for his bibliography headed “Morrisites.”",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Morgan",
+    "given": "Dale L."
+   }
+  ],
+  "title": "Papers, 1877–1971",
+  "URL": "https://oac.cdlib.org/findaid/ark:/13030/tf2779n5rr",
+  "issued": {
+   "date-parts": [
+    [
+     1877
+    ],
+    [
+     1971
+    ]
+   ]
+  },
+  "archive": "The Bancroft Library, University of California, Berkeley",
+  "archive_location": "BANC MSS 71/161 c"
+ },
+ {
+  "id": "reid1850agnes",
+  "type": "manuscript",
+  "note": "Reid, Agnes Just. Agnes Just Reid papers, 1850–2004. MS 0365, J. Willard Marriott Library, University of Utah. Sketches of Emma Thompson Bennett Just, and correspondence on Letters of Long Ago.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Reid",
+    "given": "Agnes Just"
+   }
+  ],
+  "title": "Agnes Just Reid papers, 1850–2004",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv82369",
+  "issued": {
+   "date-parts": [
+    [
+     1850
+    ],
+    [
+     2004
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0365"
+ },
+ {
+  "id": "taylor1844john",
+  "type": "manuscript",
+  "note": "Taylor, John. John Taylor family papers, 1844–1994. MS 0050, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. Leonora Cannon Taylor’s letters to July 10, 1862, on conflict with the Morrisites.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Taylor",
+    "given": "John"
+   }
+  ],
+  "title": "John Taylor family papers, 1844–1994",
+  "URL": "https://archiveswest.orbiscascade.org/ark:80444/xv26409",
+  "issued": {
+   "date-parts": [
+    [
+     1844
+    ],
+    [
+     1994
+    ]
+   ]
+  },
+  "archive": "J. Willard Marriott Library, University of Utah",
+  "archive_location": "MS 0050"
+ },
+ {
+  "id": "affoltern1830burgerregister",
+  "type": "document",
+  "note": "Affoltern am Albis. Bürgerregister, volume 1, 1830–1872. E III 3.19, Staatsarchiv des Kantons Zürich. The family of Johann Lebrecht Bär (John L. Bear), p. 318.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Affoltern am Albis"
+   }
+  ],
+  "title": "Bürgerregister, volume 1, 1830–1872",
+  "URL": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=360661",
+  "issued": {
+   "date-parts": [
+    [
+     1830
+    ],
+    [
+     1872
+    ]
+   ]
+  },
+  "archive": "Staatsarchiv des Kantons Zürich",
+  "archive_location": "E III 3.19"
+ },
+ {
+  "id": "affolternndreformed",
+  "type": "document",
+  "note": "Affoltern am Albis. Reformed parish registers. E III 3.7, Staatsarchiv des Kantons Zürich. Bear’s marriage at Zürich, January 16, 1860.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Affoltern am Albis"
+   }
+  ],
+  "title": "Reformed parish registers",
+  "archive": "Staatsarchiv des Kantons Zürich",
+  "archive_location": "E III 3.7"
+ },
+ {
+  "id": "cilley1880cilley",
+  "type": "document",
+  "note": "Cilley, Evans and Courtney v. Davies. Case no. 2373, Washington Territorial District Court, Walla Walla County, 1880, Frontier Justice WAL-3153, Washington State Archives, Eastern Region Branch. Depositions of members and former members of William W. Davies’s community, with printed tracts as exhibits. Pages 133–157 are missing.",
+  "keyword": "Archives and manuscripts",
+  "title": "Cilley, Evans and Courtney v. Davies",
+  "URL": "https://digitalarchives.wa.gov/Record/View/6CCC8C9217FABBBE4034933F24F17712",
+  "issued": {
+   "date-parts": [
+    [
+     1880
+    ]
+   ]
+  },
+  "archive": "Washington State Archives, Eastern Region Branch",
+  "archive_location": "case no. 2373, Washington Territorial District Court, Walla Walla County, 1880, Frontier Justice WAL-3153"
+ },
+ {
+  "id": "eliasonndeliason",
+  "type": "manuscript",
+  "note": "“Eliason, Elias.” Montana Homesteading Project records, MC 340, box 2, folder 21, Montana Historical Society. A Historical Information Submission Form, on the Eliason family’s move from Soda Springs in 1871.",
+  "keyword": "Archives and manuscripts",
+  "title": "Eliason, Elias",
+  "archive": "Montana Historical Society",
+  "archive_location": "Montana Homesteading Project records, MC 340, box 2, folder 21"
+ },
+ {
+  "id": "first1885first",
+  "type": "document",
+  "note": "First National Bank of Walla Walla v. Davies, Davies and Bowman. Case no. 4262, Washington Territorial District Court, Walla Walla County, 1885, Frontier Justice WAL-4626, Washington State Archives, Eastern Region Branch. 28 pp.",
+  "keyword": "Archives and manuscripts",
+  "title": "First National Bank of Walla Walla v. Davies, Davies and Bowman",
+  "URL": "https://digitalarchives.wa.gov/Record/View/316DC30C00D752DF9C95A8CA4759582B",
+  "issued": {
+   "date-parts": [
+    [
+     1885
+    ]
+   ]
+  },
+  "archive": "Washington State Archives, Eastern Region Branch",
+  "archive_location": "case no. 4262, Washington Territorial District Court, Walla Walla County, 1885, Frontier Justice WAL-4626"
+ },
+ {
+  "id": "hallkinney1821papers",
+  "type": "manuscript",
+  "note": "Hall-Kinney Collection. Papers, 1821–1902. RG2839.AM, Nebraska State Historical Society. Not seen; described from the catalog. Includes letters of Judge John F. Kinney.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Hall-Kinney Collection"
+   }
+  ],
+  "title": "Papers, 1821–1902",
+  "URL": "https://history.nebraska.gov/wp-content/uploads/2018/02/doc_Hall-Kinney-Collection-RG2839.pdf",
+  "issued": {
+   "date-parts": [
+    [
+     1821
+    ],
+    [
+     1902
+    ]
+   ]
+  },
+  "archive": "Nebraska State Historical Society",
+  "archive_location": "RG2839.AM"
+ },
+ {
+  "id": "hardinndreminiscence",
+  "type": "manuscript",
+  "note": "Hardin, Eliza Eardley. Reminiscence, undated. SC 788, Montana Historical Society. Typescript, 11 pp., on Willow Glen in 1881; received in 1952.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Hardin",
+    "given": "Eliza Eardley"
+   }
+  ],
+  "title": "Reminiscence, undated",
+  "archive": "Montana Historical Society",
+  "archive_location": "SC 788"
+ },
+ {
+  "id": "harding1862papers",
+  "type": "manuscript",
+  "note": "Harding, Stephen Selwyn. Papers, 1862–1901. Mss B 29, Utah State Historical Society. Not seen; described from the catalog. By the governor who pardoned the convicted Morrisites.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Harding",
+    "given": "Stephen Selwyn"
+   }
+  ],
+  "title": "Papers, 1862–1901",
+  "URL": "https://collections.lib.utah.edu/details?id=462855",
+  "issued": {
+   "date-parts": [
+    [
+     1862
+    ],
+    [
+     1901
+    ]
+   ]
+  },
+  "archive": "Utah State Historical Society",
+  "archive_location": "Mss B 29"
+ },
+ {
+  "id": "howard1716papers",
+  "type": "manuscript",
+  "note": "Howard, Gordon M. Papers, 1716–1977. Mss B 279, Utah State Historical Society. Not seen; described from the catalog. Draft chapters on Morris, and copies of court papers of 1863.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Howard",
+    "given": "Gordon M."
+   }
+  ],
+  "title": "Papers, 1716–1977",
+  "URL": "https://history.utah.gov/finding-aids/data/B00279/B0279.xml",
+  "issued": {
+   "date-parts": [
+    [
+     1716
+    ],
+    [
+     1977
+    ]
+   ]
+  },
+  "archive": "Utah State Historical Society",
+  "archive_location": "Mss B 279"
+ },
+ {
+  "id": "sanpete1852minutes",
+  "type": "document",
+  "note": "Sanpete County Probate Court. Minutes, volume A, 1852–1866. FamilySearch DGS 007638304. Morris’s petition for divorce, 1854 (p. 6).",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Sanpete County Probate Court"
+   }
+  ],
+  "title": "Minutes, volume A, 1852–1866",
+  "issued": {
+   "date-parts": [
+    [
+     1852
+    ],
+    [
+     1866
+    ]
+   ]
+  },
+  "archive_location": "FamilySearch DGS 007638304"
+ },
+ {
+  "id": "usndchronological",
+  "type": "document",
+  "note": "U.S. Department of Justice. Chronological files, Utah. Record Group 60, box 683, National Archives. Sumner Howard to Attorney General Charles Devens, July 28, 1877, on the case against Burton.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "U.S. Department of Justice"
+   }
+  ],
+  "title": "Chronological files, Utah",
+  "archive": "National Archives",
+  "archive_location": "Record Group 60, box 683"
+ },
+ {
+  "id": "us1853territorial",
+  "type": "document",
+  "note": "U.S. Department of State. Territorial Papers of Utah, 1853–1873. Microfilm M12, Record Group 59, National Archives. Not seen; described from the catalog.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "title": "Territorial Papers of Utah, 1853–1873",
+  "issued": {
+   "date-parts": [
+    [
+     1853
+    ],
+    [
+     1873
+    ]
+   ]
+  },
+  "archive": "National Archives",
+  "archive_location": "Microfilm M12, Record Group 59"
+ },
+ {
+  "id": "utah1849territorial",
+  "type": "document",
+  "note": "Utah Territorial Militia. Territorial militia records, 1849–1877. Series 2210, Utah State Archives and Records Service. The South Weber company’s officers, April 22, 1859, and Weber District muster rolls of 1857. Governor Fuller’s order of June 1862 is listed under Primary texts.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Utah Territorial Militia"
+   }
+  ],
+  "title": "Territorial militia records, 1849–1877",
+  "URL": "https://archives.utah.gov/research/inventories/series/2210/",
+  "issued": {
+   "date-parts": [
+    [
+     1849
+    ],
+    [
+     1877
+    ]
+   ]
+  },
+  "archive": "Utah State Archives and Records Service",
+  "archive_location": "Series 2210"
+ },
+ {
+  "id": "utahndterritorial",
+  "type": "document",
+  "note": "Utah Territory. Third District Court. Territorial case files and minute books. Series 9802 and 1649, Utah State Archives and Records Service. Not seen; described from the catalog. The prosecutions of 1863.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Utah Territory. Third District Court"
+   }
+  ],
+  "title": "Territorial case files and minute books",
+  "URL": "https://archives.utah.gov/research/inventories/series/9802/",
+  "archive": "Utah State Archives and Records Service",
+  "archive_location": "Series 9802 and 1649"
+ },
+ {
+  "id": "internationalndpioneer",
+  "type": "manuscript",
+  "note": "International Society Daughters of Utah Pioneers. Pioneer histories. Cited by pioneer index number, Pioneer Memorial Museum, Salt Lake City. Family histories written by descendants. The histories read are listed on the Repositories page.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "International Society Daughters of Utah Pioneers"
+   }
+  ],
+  "title": "Pioneer histories",
+  "URL": "https://isdup.org/history/pioneer-index/",
+  "archive": "Pioneer Memorial Museum, Salt Lake City",
+  "archive_location": "cited by pioneer index number"
+ },
+ {
+  "id": "southndlocal",
+  "type": "manuscript",
+  "note": "South Weber City. Local history files on the Morrisites. South Weber City offices, South Weber, Utah. Three unsigned papers from the files are listed under Local and county histories.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "South Weber City"
+   }
+  ],
+  "title": "Local history files on the Morrisites",
+  "archive": "South Weber City offices, South Weber, Utah"
+ },
+ {
+  "id": "willowndwillow",
+  "type": "manuscript",
+  "note": "Willow Glen photographs. Marcus Daly Historical Society Museum and Archives, Anaconda, Montana. Among them two groups of 1915 captioned “Morrisites” (010-10-000332 and 010-10-000333).",
+  "keyword": "Archives and manuscripts",
+  "title": "Willow Glen photographs",
+  "archive": "Marcus Daly Historical Society Museum and Archives, Anaconda, Montana"
  },
  {
   "id": "allphin2017tell",
@@ -3605,7 +5834,7 @@
  {
   "id": "kendell1973oral",
   "type": "interview",
-  "note": "Kendell, Albert F. Oral history, interviewed by Merle Stewart at Uintah, Utah. Undated; cataloged as 1973. OH10143, Student Oral History Project, University Archives, Stewart Library, Weber State University. Pp. 1–8 on the Kendell and Byrne families, the fort and the Morrisites. Transcript",
+  "note": "Kendell, Albert F. Oral history, interviewed by Merle Stewart at Uintah, Utah. Undated; cataloged as 1973. OH10143, Student Oral History Project, University Archives, Stewart Library, Weber State University. Pp. 1–8 on the Kendell and Byrne families, the fort and the Morrisites.",
   "keyword": "Local and county histories",
   "author": [
    {
@@ -3629,7 +5858,7 @@
  {
   "id": "kendell1973oralb",
   "type": "interview",
-  "note": "Kendell, Parley P. Oral history, interviewed by Dixie Stratford, Ogden, Utah, February 27, 1973. OH10144, Student Oral History Project, University Archives, Stewart Library, Weber State University. Pp. 9–13 on the Morrisites, William J. Jones and the siege. Transcript",
+  "note": "Kendell, Parley P. Oral history, interviewed by Dixie Stratford, Ogden, Utah, February 27, 1973. OH10144, Student Oral History Project, University Archives, Stewart Library, Weber State University. Pp. 9–13 on the Morrisites, William J. Jones and the siege.",
   "keyword": "Local and county histories",
   "author": [
    {
@@ -3837,7 +6066,7 @@
  {
   "id": "peek1900early",
   "type": "manuscript",
-  "note": "Peek, Thomas (Thomas Henry, 1839–1911). “The Early Settlement of South Weber.” Written about 1900. Typewritten transcriptions, MSS 983, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. A short history of South Weber by a settler who came in 1855, with brief accounts of the Utah War and the Morrisite War. The copy consulted holds three transcriptions: one typed from a photocopy owned by Leonard Bowman of Ogden; one headed as written by Peek “in a notebook now owned by Richard M. Tucker” of Ogden; and a modern retyping. Where the notebook is now is not known. Its account of the war, from a Latter-day Saint neighbor, is the earliest local narrative found so far; its dates for the siege run two days late. Cited (pp. 4–5) in the 1963 talk below. Finding aid",
+  "note": "Peek, Thomas (Thomas Henry, 1839–1911). “The Early Settlement of South Weber.” Written about 1900. Typewritten transcriptions, MSS 983, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. A short history of South Weber by a settler who came in 1855, with brief accounts of the Utah War and the Morrisite War. The copy consulted holds three transcriptions: one typed from a photocopy owned by Leonard Bowman of Ogden; one headed as written by Peek “in a notebook now owned by Richard M. Tucker” of Ogden; and a modern retyping. Where the notebook is now is not known. Its account of the war, from a Latter-day Saint neighbor, is the earliest local narrative found so far; its dates for the siege run two days late. Cited (pp. 4–5) in the 1963 talk below.",
   "keyword": "Local and county histories",
   "author": [
    {
