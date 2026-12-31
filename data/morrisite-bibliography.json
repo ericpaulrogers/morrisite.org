@@ -949,6 +949,34 @@
   }
  },
  {
+  "id": "smith1979memoirs",
+  "type": "book",
+  "note": "Smith, Joseph, III. The Memoirs of President Joseph Smith III (1832–1914). Edited by Richard P. Howard. Independence, MO: Herald Publishing House, 1979. First printed in the Saints’ Herald, 1934–37. Pages 239–41, on Reese Creek, Montana, in 1885, read in a typed copy.",
+  "keyword": "Primary texts",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Joseph, III"
+   }
+  ],
+  "editor": [
+   {
+    "family": "Howard",
+    "given": "Richard P."
+   }
+  ],
+  "title": "The Memoirs of President Joseph Smith III (1832–1914)",
+  "publisher": "Herald Publishing House",
+  "publisher-place": "Independence, MO",
+  "issued": {
+   "date-parts": [
+    [
+     1979
+    ]
+   ]
+  }
+ },
+ {
   "id": "smith1908history",
   "type": "book",
   "note": "Smith, Joseph [III], and Heman C. Smith. History of the Church of Jesus Christ of Latter Day Saints. Vol. 3, 1844–1872. 3rd ed. Lamoni, IA: Board of Publication of the Reorganized Church, 1908. The Reorganized Church’s official history; pp. 309–14, under 1862, give a short account of Morris and reprint The Spirit Prevails, pp. 6–8, on the siege and the trial. LatterDayTruth.org",
@@ -4651,6 +4679,30 @@
     [
      1965,
      6
+    ]
+   ]
+  }
+ },
+ {
+  "id": "andes2020stories",
+  "type": "article-journal",
+  "note": "Andes, David K. “Stories My Mother Told Me.” Gallatin History Quarterly 43, no. 4 (2020): 14–17. Family tradition of the siege from a daughter of John E. Reese (pp. 14–15).",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Andes",
+    "given": "David K."
+   }
+  ],
+  "title": "Stories My Mother Told Me",
+  "container-title": "Gallatin History Quarterly",
+  "volume": "43",
+  "issue": "4",
+  "page": "14–17",
+  "issued": {
+   "date-parts": [
+    [
+     2020
     ]
    ]
   }
