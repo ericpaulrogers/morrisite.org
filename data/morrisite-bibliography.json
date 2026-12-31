@@ -3438,6 +3438,31 @@
   "archive_location": "Record Group 60, box 683"
  },
  {
+  "id": "us1818general",
+  "type": "document",
+  "note": "U.S. Department of Justice. General and Miscellaneous Letter Books, 1818–1913. Microfilm M699, Record Group 60, National Archives. Letters sent by the Attorney General. Roll 8 has the removal of Chief Justice Kinney, May 6, 1863; no mention of the Morrisites was found in the letters of 1862–64.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "U.S. Department of Justice"
+   }
+  ],
+  "title": "General and Miscellaneous Letter Books, 1818–1913",
+  "URL": "https://catalog.archives.gov/id/4958551",
+  "issued": {
+   "date-parts": [
+    [
+     1818
+    ],
+    [
+     1913
+    ]
+   ]
+  },
+  "archive": "National Archives",
+  "archive_location": "Microfilm M699, Record Group 60"
+ },
+ {
   "id": "us1853records",
   "type": "document",
   "note": "U.S. Department of Justice. Records Relating to the Appointment of Federal Judges, Attorneys, and Marshals for the Territory and State of Utah, 1853–1901. Microfilm M680, Record Group 60, National Archives. Roll 1, 1853–69, has Chief Justice Kinney’s letters of September 1 and October 21, 1862, on the Morrisites awaiting trial, and Chief Justice John Titus’s statement of March 27, 1866, on the siege.",
