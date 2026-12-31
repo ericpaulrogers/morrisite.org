@@ -4434,8 +4434,9 @@
  {
   "id": "anon1963",
   "type": "book",
-  "note": "[Speaker not identified.] Notes for a talk on the Morrisite War, June 14, 1963, apparently given to the Sons of Utah Pioneers. Manuscript, South Weber City. Draws on the speaker’s letters from Peter W. Anderson of Soda Springs and on Thomas Peek’s “Early Settlement”; names William Kendell, John Firth and Moses Byrne among the six first baptized.",
+  "note": "[Speaker not identified.] Notes for a talk on the Morrisite War, June 14, 1963, apparently given to the Sons of Utah Pioneers. Manuscript, South Weber City. Draws on the speaker’s letters from Peter W. Anderson of Soda Springs and on Thomas Peek’s “Early Settlement”; names William Kendell, John Firth and Moses Byrne among the six first baptized. Read it.",
   "keyword": "Local and county histories",
+  "URL": "documents.html#sw-talk-1963",
   "issued": {
    "date-parts": [
     [
@@ -4445,6 +4446,20 @@
     ]
    ]
   }
+ },
+ {
+  "id": "anonnd",
+  "type": "book",
+  "note": "[Author unknown.] “Morrisite Movement.” Undated manuscript, 3 pp., South Weber City. Local tradition of the siege; almost certainly the Bowman estate paper cited by Bell. Read it.",
+  "keyword": "Local and county histories",
+  "URL": "documents.html#sw-movement"
+ },
+ {
+  "id": "anonndb",
+  "type": "book",
+  "note": "[Author unknown.] “Morrisite War Incident.” Undated typescript, 1 p., South Weber City. Read it.",
+  "keyword": "Local and county histories",
+  "URL": "documents.html#sw-incident"
  },
  {
   "id": "wassonndjohn",
