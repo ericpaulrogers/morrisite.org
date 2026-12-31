@@ -2774,6 +2774,31 @@
   "archive_location": "WCMss124"
  },
  {
+  "id": "dickson1892life",
+  "type": "manuscript",
+  "note": "Dickson, Albert Douglas. Life history, 1892–1922. MSS 752, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. By a Kaysville man; it mentions the war.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Dickson",
+    "given": "Albert Douglas"
+   }
+  ],
+  "title": "Life history, 1892–1922",
+  "issued": {
+   "date-parts": [
+    [
+     1892
+    ],
+    [
+     1922
+    ]
+   ]
+  },
+  "archive": "L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University",
+  "archive_location": "MSS 752"
+ },
+ {
   "id": "forscutt1862mark",
   "type": "manuscript",
   "note": "Forscutt, Mark H. Mark H. Forscutt paper, circa 1862. MS 0261, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog. A photostat, perhaps of the “Sketch of Joseph Morris.”",
@@ -2800,7 +2825,7 @@
  {
   "id": "forscutt1855mark",
   "type": "manuscript",
-  "note": "Forscutt, Mark Hill. Mark Hill Forscutt Collection, 1855–1900. Vault MSS 811, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. His journals, including the notebook he kept at Kington Fort in 1861–62. The Church History Library has digitized copies (MS 17393).",
+  "note": "Forscutt, Mark Hill. Mark Hill Forscutt papers, 1855–1900. Vault MSS 811, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Cited on this site as the Mark Hill Forscutt Collection. His journals, including the notebook he kept at Kington Fort in 1861–62. The Church History Library has digitized copies (MS 17393).",
   "keyword": "Archives and manuscripts",
   "author": [
    {
@@ -2808,7 +2833,8 @@
     "given": "Mark Hill"
    }
   ],
-  "title": "Mark Hill Forscutt Collection, 1855–1900",
+  "title": "Mark Hill Forscutt papers, 1855–1900",
+  "URL": "https://archives.lib.byu.edu/repositories/ltpsc/resources/upb_vmss811",
   "issued": {
    "date-parts": [
     [
@@ -2901,7 +2927,7 @@
  {
   "id": "jenkins1930autobiography",
   "type": "manuscript",
-  "note": "Jenkins, John. Autobiography, circa 1930. MSS SC 2641, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. By a man of Farmington who took part in the war.",
+  "note": "Jenkins, John. Autobiography, circa 1930. MSS SC 2641, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. 8 pp., by a man of Farmington who took part in the war.",
   "keyword": "Archives and manuscripts",
   "author": [
    {
@@ -2910,6 +2936,7 @@
    }
   ],
   "title": "Autobiography, circa 1930",
+  "URL": "https://archives.lib.byu.edu/repositories/ltpsc/resources/upb_msssc2641",
   "issued": {
    "date-parts": [
     [
@@ -2969,6 +2996,32 @@
   },
   "archive": "J. Willard Marriott Library, University of Utah",
   "archive_location": "MS 0041"
+ },
+ {
+  "id": "luke1887papers",
+  "type": "manuscript",
+  "note": "Luke, Theron H. Papers, circa 1887–1990. MSS 2393, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. Cataloged under the Morrisite War. Luke, a Provo newspaperman, wrote and lectured on it.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "family": "Luke",
+    "given": "Theron H."
+   }
+  ],
+  "title": "Papers, circa 1887–1990",
+  "issued": {
+   "date-parts": [
+    [
+     1887
+    ],
+    [
+     1990
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University",
+  "archive_location": "MSS 2393"
  },
  {
   "id": "madsen1854papers",
@@ -3125,6 +3178,27 @@
   },
   "archive": "J. Willard Marriott Library, University of Utah",
   "archive_location": "MS 0365"
+ },
+ {
+  "id": "talbot1932historical",
+  "type": "manuscript",
+  "note": "Talbot family. Historical data on the Talbot family, 1932. MSS 845, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. Includes a history of the Morrisites and the war.",
+  "keyword": "Archives and manuscripts",
+  "author": [
+   {
+    "literal": "Talbot family"
+   }
+  ],
+  "title": "Historical data on the Talbot family, 1932",
+  "issued": {
+   "date-parts": [
+    [
+     1932
+    ]
+   ]
+  },
+  "archive": "L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University",
+  "archive_location": "MSS 845"
  },
  {
   "id": "taylor1844john",
@@ -3303,7 +3377,7 @@
  {
   "id": "howard1716papers",
   "type": "manuscript",
-  "note": "Howard, Gordon M. Papers, 1716–1977. Mss B 279, Utah State Historical Society. Not seen; described from the catalog. Draft chapters on Morris, and copies of court papers of 1863.",
+  "note": "Howard, Gordon M. Papers, 1716–1977. Mss B 279, Utah State Historical Society. Not seen; described from the catalog. Draft chapters on Morris, copies of court papers of 1863, and a register of arrests of Morrisites.",
   "keyword": "Archives and manuscripts",
   "author": [
    {
@@ -3366,7 +3440,7 @@
  {
   "id": "us1853territorial",
   "type": "document",
-  "note": "U.S. Department of State. Territorial Papers of Utah, 1853–1873. Microfilm M12, Record Group 59, National Archives. Not seen; described from the catalog.",
+  "note": "U.S. Department of State. Territorial Papers of Utah, 1853–1873. Microfilm M12, Record Group 59, National Archives. Letters from the territory’s governors and secretaries. No mention of the Morrisites was found in those of June 1862 to December 1863. (1860–73).",
   "keyword": "Archives and manuscripts",
   "author": [
    {
@@ -3374,6 +3448,7 @@
    }
   ],
   "title": "Territorial Papers of Utah, 1853–1873",
+  "URL": "https://catalog.archives.gov/id/221201588",
   "issued": {
    "date-parts": [
     [
@@ -3413,16 +3488,16 @@
   "archive_location": "Series 2210"
  },
  {
-  "id": "utahndterritorial",
+  "id": "utahndcase",
   "type": "document",
-  "note": "Utah Territory. Third District Court. Territorial case files and minute books. Series 9802 and 1649, Utah State Archives and Records Service. Not seen; described from the catalog. The prosecutions of 1863.",
+  "note": "Utah Territory. Third District Court. Case files, 1851–1896, and territorial minute books, 1858–1896. Series 9802 and 1649, Utah State Archives and Records Service. Not seen; described from the catalog. The prosecutions of 1863. Case files inventory; minute books inventory.",
   "keyword": "Archives and manuscripts",
   "author": [
    {
     "literal": "Utah Territory. Third District Court"
    }
   ],
-  "title": "Territorial case files and minute books",
+  "title": "Case files, 1851–1896, and territorial minute books, 1858–1896",
   "URL": "https://archives.utah.gov/research/inventories/series/9802/",
   "archive": "Utah State Archives and Records Service",
   "archive_location": "Series 9802 and 1649"

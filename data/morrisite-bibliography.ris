@@ -1392,6 +1392,17 @@ ID  - davies1929william
 ER  - 
 
 TY  - MANSCPT
+AU  - Dickson, Albert Douglas
+TI  - Life history, 1892–1922
+PY  - 1892
+DP  - L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University
+CN  - MSS 752
+KW  - Archives and manuscripts
+N1  - Dickson, Albert Douglas. Life history, 1892–1922. MSS 752, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. By a Kaysville man; it mentions the war.
+ID  - dickson1892life
+ER  - 
+
+TY  - MANSCPT
 AU  - Forscutt, Mark H.
 TI  - Mark H. Forscutt paper, circa 1862
 PY  - 1862
@@ -1405,12 +1416,13 @@ ER  -
 
 TY  - MANSCPT
 AU  - Forscutt, Mark Hill
-TI  - Mark Hill Forscutt Collection, 1855–1900
+TI  - Mark Hill Forscutt papers, 1855–1900
 PY  - 1855
 DP  - L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University
 CN  - Vault MSS 811
+UR  - https://archives.lib.byu.edu/repositories/ltpsc/resources/upb_vmss811
 KW  - Archives and manuscripts
-N1  - Forscutt, Mark Hill. Mark Hill Forscutt Collection, 1855–1900. Vault MSS 811, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. His journals, including the notebook he kept at Kington Fort in 1861–62. The Church History Library has digitized copies (MS 17393).
+N1  - Forscutt, Mark Hill. Mark Hill Forscutt papers, 1855–1900. Vault MSS 811, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Cited on this site as the Mark Hill Forscutt Collection. His journals, including the notebook he kept at Kington Fort in 1861–62. The Church History Library has digitized copies (MS 17393).
 ID  - forscutt1855mark
 ER  - 
 
@@ -1457,8 +1469,9 @@ TI  - Autobiography, circa 1930
 PY  - 1930
 DP  - L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University
 CN  - MSS SC 2641
+UR  - https://archives.lib.byu.edu/repositories/ltpsc/resources/upb_msssc2641
 KW  - Archives and manuscripts
-N1  - Jenkins, John. Autobiography, circa 1930. MSS SC 2641, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. By a man of Farmington who took part in the war.
+N1  - Jenkins, John. Autobiography, circa 1930. MSS SC 2641, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. 8 pp., by a man of Farmington who took part in the war.
 ID  - jenkins1930autobiography
 ER  - 
 
@@ -1484,6 +1497,17 @@ UR  - https://archiveswest.orbiscascade.org/ark:80444/xv12338
 KW  - Archives and manuscripts
 N1  - Kendell, Timothy. Autobiography, compiled September 1969. MS 0041, J. Willard Marriott Library, University of Utah. Not seen; described from the catalog.
 ID  - kendell1969autobiography
+ER  - 
+
+TY  - MANSCPT
+AU  - Luke, Theron H.
+TI  - Papers, circa 1887–1990
+PY  - 1887
+DP  - L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University
+CN  - MSS 2393
+KW  - Archives and manuscripts
+N1  - Luke, Theron H. Papers, circa 1887–1990. MSS 2393, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. Cataloged under the Morrisite War. Luke, a Provo newspaperman, wrote and lectured on it.
+ID  - luke1887papers
 ER  - 
 
 TY  - MANSCPT
@@ -1556,6 +1580,17 @@ UR  - https://archiveswest.orbiscascade.org/ark:80444/xv82369
 KW  - Archives and manuscripts
 N1  - Reid, Agnes Just. Agnes Just Reid papers, 1850–2004. MS 0365, J. Willard Marriott Library, University of Utah. Sketches of Emma Thompson Bennett Just, and correspondence on Letters of Long Ago.
 ID  - reid1850agnes
+ER  - 
+
+TY  - MANSCPT
+AU  - Talbot family
+TI  - Historical data on the Talbot family, 1932
+PY  - 1932
+DP  - L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University
+CN  - MSS 845
+KW  - Archives and manuscripts
+N1  - Talbot family. Historical data on the Talbot family, 1932. MSS 845, L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University. Not seen; described from the catalog. Includes a history of the Morrisites and the war.
+ID  - talbot1932historical
 ER  - 
 
 TY  - MANSCPT
@@ -1665,7 +1700,7 @@ DP  - Utah State Historical Society
 CN  - Mss B 279
 UR  - https://history.utah.gov/finding-aids/data/B00279/B0279.xml
 KW  - Archives and manuscripts
-N1  - Howard, Gordon M. Papers, 1716–1977. Mss B 279, Utah State Historical Society. Not seen; described from the catalog. Draft chapters on Morris, and copies of court papers of 1863.
+N1  - Howard, Gordon M. Papers, 1716–1977. Mss B 279, Utah State Historical Society. Not seen; described from the catalog. Draft chapters on Morris, copies of court papers of 1863, and a register of arrests of Morrisites.
 ID  - howard1716papers
 ER  - 
 
@@ -1695,8 +1730,9 @@ TI  - Territorial Papers of Utah, 1853–1873
 PY  - 1853
 DP  - National Archives
 CN  - Microfilm M12, Record Group 59
+UR  - https://catalog.archives.gov/id/221201588
 KW  - Archives and manuscripts
-N1  - U.S. Department of State. Territorial Papers of Utah, 1853–1873. Microfilm M12, Record Group 59, National Archives. Not seen; described from the catalog.
+N1  - U.S. Department of State. Territorial Papers of Utah, 1853–1873. Microfilm M12, Record Group 59, National Archives. Letters from the territory’s governors and secretaries. No mention of the Morrisites was found in those of June 1862 to December 1863. (1860–73).
 ID  - us1853territorial
 ER  - 
 
@@ -1714,13 +1750,13 @@ ER  -
 
 TY  - GEN
 AU  - Utah Territory. Third District Court
-TI  - Territorial case files and minute books
+TI  - Case files, 1851–1896, and territorial minute books, 1858–1896
 DP  - Utah State Archives and Records Service
 CN  - Series 9802 and 1649
 UR  - https://archives.utah.gov/research/inventories/series/9802/
 KW  - Archives and manuscripts
-N1  - Utah Territory. Third District Court. Territorial case files and minute books. Series 9802 and 1649, Utah State Archives and Records Service. Not seen; described from the catalog. The prosecutions of 1863.
-ID  - utahndterritorial
+N1  - Utah Territory. Third District Court. Case files, 1851–1896, and territorial minute books, 1858–1896. Series 9802 and 1649, Utah State Archives and Records Service. Not seen; described from the catalog. The prosecutions of 1863. Case files inventory; minute books inventory.
+ID  - utahndcase
 ER  - 
 
 TY  - MANSCPT
