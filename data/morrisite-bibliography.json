@@ -6408,6 +6408,27 @@
   "archive_location": "MS 351"
  },
  {
+  "id": "donahoe1983sociological",
+  "type": "review",
+  "note": "Donahoe, Bernard. Review of For Christ Will Come Tomorrow, by C. LeRoy Anderson. Sociological Analysis 44, no. 2 (Summer 1983): 166–68. (subscription)",
+  "keyword": "Reviews",
+  "author": [
+   {
+    "family": "Donahoe",
+    "given": "Bernard. Review of _For Christ Will Come Tomorrow_, by C. LeRoy Anderson"
+   }
+  ],
+  "title": "Sociological Analysis",
+  "URL": "https://doi.org/10.2307/3711403",
+  "issued": {
+   "date-parts": [
+    [
+     1983
+    ]
+   ]
+  }
+ },
+ {
   "id": "holley2011review",
   "type": "review",
   "note": "Holley, Val. Review of Joseph Morris and the Saga of the Morrisites (Revisited), by C. LeRoy Anderson. Utah Historical Quarterly 79, no. 3 (2011): 284.",
