@@ -6996,6 +6996,30 @@
   "archive_location": "CR 1234 5"
  },
  {
+  "id": "uintah1870record",
+  "type": "document",
+  "note": "Uintah Ward, Weber County, Utah. Record of members, Part 1, 1870–1941. Record of members collection, 1836–1970, CR 375 8, Church History Library (digital copy by request). Library no. 8943, begun about 1878, has the baptism of Moses Byrne and his wife Catherine in 1901 (p. 19), the rebaptism of Mahlon Chase in 1878 (p. 1) and the Kendells (pp. 11, 18). A note of 1937 says that the earlier records seem to have burned.",
+  "keyword": "Records cited",
+  "author": [
+   {
+    "literal": "Uintah Ward, Weber County, Utah"
+   }
+  ],
+  "title": "Record of members, Part 1, 1870–1941",
+  "issued": {
+   "date-parts": [
+    [
+     1870
+    ],
+    [
+     1941
+    ]
+   ]
+  },
+  "archive": "Church History Library",
+  "archive_location": "CR 375 8"
+ },
+ {
   "id": "us1820passenger",
   "type": "document",
   "note": "U.S. Bureau of Customs. Passenger Lists of Vessels Arriving at New York, 1820–1897. National Archives Microfilm Publication M237. Roll 196, list 989 (Emerald Isle, October 1, 1859), and roll 201, list 473 (William Tapscott, June 16, 1860), Internet Archive.",
