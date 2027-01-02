@@ -6620,6 +6620,27 @@
   }
  },
  {
+  "id": "smith1973history",
+  "type": "book",
+  "note": "Smith, Elizabeth. A History of the Salmon National Forest. U.S. Forest Service, [1973]. University of Idaho Library. Pages 42–44 cover the ranching of Lars Geertsen near Salmon.",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Smith",
+    "given": "Elizabeth"
+   }
+  ],
+  "title": "A History of the Salmon National Forest",
+  "URL": "https://lib.uidaho.edu/digital/cccidaho/items/cccidaho1221.html",
+  "issued": {
+   "date-parts": [
+    [
+     1973
+    ]
+   ]
+  }
+ },
+ {
   "id": "southndpioneer",
   "type": "manuscript",
   "note": "South Weber City. Pioneer Cemetery records: burial records, Mattie G. Ray’s compiled list (typed February 5, 1998), plot map (2002–05) and notes on the cemetery’s history. South Weber City offices. See Repositories.",
