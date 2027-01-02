@@ -5119,7 +5119,7 @@
  {
   "id": "ham1988musical",
   "type": "chapter",
-  "note": "Ham, Wayne. “The Musical Legacy of Mark Hill Forscutt.” In Restoration Studies IV. Independence, MO: Herald House, 1988.",
+  "note": "Ham, Wayne. “The Musical Legacy of Mark Hill Forscutt.” In Restoration Studies IV, edited by Marjorie B. Troeh and Eileen M. Terril, 156–61. Independence, MO: Herald House, 1988.",
   "keyword": "Articles and papers",
   "author": [
    {
@@ -5127,8 +5127,19 @@
     "given": "Wayne"
    }
   ],
+  "editor": [
+   {
+    "family": "Troeh",
+    "given": "Marjorie B."
+   },
+   {
+    "family": "Terril",
+    "given": "Eileen M."
+   }
+  ],
   "title": "The Musical Legacy of Mark Hill Forscutt",
   "container-title": "Restoration Studies IV",
+  "page": "156–61",
   "publisher": "Herald House",
   "publisher-place": "Independence, MO",
   "issued": {
