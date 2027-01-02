@@ -4981,6 +4981,29 @@
   }
  },
  {
+  "id": "clothier2003cultivate",
+  "type": "article-journal",
+  "note": "Clothier, Richard. “‘Cultivate the Gifts of Music and of Song’: The Hymnals of the Reorganization.” John Whitmer Historical Association Journal 23 (2003): 137–48. On Mark H. Forscutt’s work on The Saints’ Harp and The Saints’ Harmony (pp. 140–43).",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Clothier",
+    "given": "Richard"
+   }
+  ],
+  "title": "‘Cultivate the Gifts of Music and of Song’: The Hymnals of the Reorganization",
+  "container-title": "John Whitmer Historical Association Journal",
+  "volume": "23",
+  "page": "137–48",
+  "issued": {
+   "date-parts": [
+    [
+     2003
+    ]
+   ]
+  }
+ },
+ {
   "id": "faunce1934biography",
   "type": "article-journal",
   "note": "Faunce, Ruby C., arr. “Biography of Mark Hill Forscutt.” Saints’ Herald 81 (1934), in fifteen weekly installments, January 16–May 1, 1934: 75, 111, 143, 173, 207, 271, 303, 333, 368, 399, 431, 463, 497, 531, 555. “Arranged from his diaries by his daughter”: excerpts from Forscutt’s diaries with her commentary. Forscutt’s Morrisite years are in the installment of January 30 (pp. 143 ff.).",
@@ -5094,6 +5117,52 @@
   }
  },
  {
+  "id": "ham1988musical",
+  "type": "chapter",
+  "note": "Ham, Wayne. “The Musical Legacy of Mark Hill Forscutt.” In Restoration Studies IV. Independence, MO: Herald House, 1988.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Ham",
+    "given": "Wayne"
+   }
+  ],
+  "title": "The Musical Legacy of Mark Hill Forscutt",
+  "container-title": "Restoration Studies IV",
+  "publisher": "Herald House",
+  "publisher-place": "Independence, MO",
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ham1987truth",
+  "type": "article-journal",
+  "note": "Ham, Wayne A. “Truth Affirmed, Error Denied: The Great Debates of the Early Reorganization.” John Whitmer Historical Association Journal 7 (1987): 3–11. Includes a section on Forscutt as a debater (p. 7).",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Ham",
+    "given": "Wayne A."
+   }
+  ],
+  "title": "Truth Affirmed, Error Denied: The Great Debates of the Early Reorganization",
+  "container-title": "John Whitmer Historical Association Journal",
+  "volume": "7",
+  "page": "3–11",
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  }
+ },
+ {
   "id": "holley2008slouching",
   "type": "article-journal",
   "note": "Holley, Val. “Slouching Towards Slaterville: Joseph Morris’s Wide Swath in Weber County.” Utah Historical Quarterly 76, no. 3 (Summer 2008): 247–64. Names eleven Slaterville and Marriott men among the prisoners of June 1862. Its notes list the Slaterville Morrisites cut off from the LDS Church, with dates (February–September 1861), and the Marriott Morrisite families (p. 253 n. 19); it places Morris as a boarder with Thomas Virgo at Slaterville, and notes the deaths of William Jones and Joseph Astle in the spring of 1862. Issuu",
@@ -5173,6 +5242,29 @@
    "date-parts": [
     [
      1976
+    ]
+   ]
+  }
+ },
+ {
+  "id": "launius1980mark",
+  "type": "article-journal",
+  "note": "Launius, Roger D. “Mark H. Forscutt: Forgotten Poet of the Reorganization.” Restoration Witness, September 1980, 18–23.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Launius",
+    "given": "Roger D."
+   }
+  ],
+  "title": "Mark H. Forscutt: Forgotten Poet of the Reorganization",
+  "container-title": "Restoration Witness",
+  "page": "18–23",
+  "issued": {
+   "date-parts": [
+    [
+     1980,
+     9
     ]
    ]
   }
@@ -6522,6 +6614,30 @@
   },
   "archive": "Stewart Library, Weber State University",
   "archive_location": "MS 351"
+ },
+ {
+  "id": "bringhurst2013evolving",
+  "type": "review",
+  "note": "Bringhurst, Newell G. “The Evolving Craft of Mormon Biography: Progress & Persistent Problems.” John Whitmer Historical Association Journal 33, no. 1 (Spring/Summer 2013): 209–15. Review essay; Joseph Morris and the Saga of the Morrisites is discussed on pp. 211–13.",
+  "keyword": "Reviews",
+  "author": [
+   {
+    "family": "Bringhurst",
+    "given": "Newell G."
+   }
+  ],
+  "title": "The Evolving Craft of Mormon Biography: Progress & Persistent Problems",
+  "container-title": "John Whitmer Historical Association Journal",
+  "volume": "33",
+  "issue": "1",
+  "page": "209–15",
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  }
  },
  {
   "id": "donahoe1983sociological",
