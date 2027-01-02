@@ -3100,6 +3100,21 @@ N1  - Fisher, Alta Byrne. Histories of the Parents, Grandparents and Great-grand
 ID  - fisher2018histories
 ER  - 
 
+TY  - BOOK
+AU  - Guinn, J. M.
+AU  - Leese, Jacob R.
+AU  - Tinkham, George H.
+TI  - History and Biographical Record of Monterey and San Benito Counties
+VL  - 2
+PB  - Historic Record Co.
+CY  - Los Angeles
+PY  - 1910
+UR  - https://archive.org/details/historybiographi02guin/page/599/mode/1up
+KW  - Local and county histories
+N1  - Guinn, J. M., with Jacob R. Leese and George H. Tinkham. History and Biographical Record of Monterey and San Benito Counties. Vol. 2. Los Angeles: Historic Record Co., 1910. Page 599 has a sketch of Perry L. Brown, very probably a son of Alonzo Brown of the roll, with the family’s move from Utah to Sacramento in 1863.
+ID  - guinn1910history
+ER  - 
+
 TY  - MANSCPT
 TI  - History of Johann Caspar Loosle and Anna Elizabeth Hunsberger
 UR  - https://ancestors.familysearch.org/en/KWNF-BGT
@@ -3469,6 +3484,17 @@ UR  - https://catalog.churchofjesuschrist.org/assets/1790917e-a78a-4304-a665-7db
 KW  - Records cited
 N1  - Gudmundsen, Gudmund. Report of his mission to Iceland and Denmark, 1857. Missionary reports, 1831–1900, MS 6104, Church History Library. Written about three years before he joined Morris.
 ID  - gudmundsen1857report
+ER  - 
+
+TY  - GEN
+AU  - Kaysville Ward, Davis County, Utah
+TI  - Record of members, circa 1880–1902
+PY  - 1880
+DP  - Church History Library
+CN  - LR 4531 7 1
+KW  - Records cited
+N1  - Kaysville Ward, Davis County, Utah. Record of members, circa 1880–1902. LR 4531 7 1, Church History Library (digital copy by request). Pages 230–77 list 907 children’s blessings, from the 1850s to 1881, copied from older records in 1902; the source for Matha C. Clifford and for Alonzo Brown’s children.
+ID  - kaysville1880record
 ER  - 
 
 TY  - GEN

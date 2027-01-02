@@ -6116,6 +6116,38 @@
   }
  },
  {
+  "id": "guinn1910history",
+  "type": "book",
+  "note": "Guinn, J. M., with Jacob R. Leese and George H. Tinkham. History and Biographical Record of Monterey and San Benito Counties. Vol. 2. Los Angeles: Historic Record Co., 1910. Page 599 has a sketch of Perry L. Brown, very probably a son of Alonzo Brown of the roll, with the family’s move from Utah to Sacramento in 1863.",
+  "keyword": "Local and county histories",
+  "author": [
+   {
+    "family": "Guinn",
+    "given": "J. M."
+   },
+   {
+    "family": "Leese",
+    "given": "Jacob R."
+   },
+   {
+    "family": "Tinkham",
+    "given": "George H."
+   }
+  ],
+  "title": "History and Biographical Record of Monterey and San Benito Counties",
+  "volume": "2",
+  "publisher": "Historic Record Co.",
+  "publisher-place": "Los Angeles",
+  "URL": "https://archive.org/details/historybiographi02guin/page/599/mode/1up",
+  "issued": {
+   "date-parts": [
+    [
+     1910
+    ]
+   ]
+  }
+ },
+ {
   "id": "historyndhistory",
   "type": "manuscript",
   "note": "“History of Johann Caspar Loosle and Anna Elizabeth Hunsberger.” Typescript, 5 pp., undated. In the Memories of FamilySearch Family Tree KWNF-BGT. Remembers the siege as the “Morrissite war” and does not say that the Looslis had joined Morris.",
@@ -6784,6 +6816,31 @@
   },
   "archive": "Church History Library",
   "archive_location": "MS 6104"
+ },
+ {
+  "id": "kaysville1880record",
+  "type": "document",
+  "note": "Kaysville Ward, Davis County, Utah. Record of members, circa 1880–1902. LR 4531 7 1, Church History Library (digital copy by request). Pages 230–77 list 907 children’s blessings, from the 1850s to 1881, copied from older records in 1902; the source for Matha C. Clifford and for Alonzo Brown’s children.",
+  "keyword": "Records cited",
+  "author": [
+   {
+    "literal": "Kaysville Ward, Davis County, Utah"
+   }
+  ],
+  "title": "Record of members, circa 1880–1902",
+  "issued": {
+   "date-parts": [
+    [
+     1880
+    ],
+    [
+     1902
+    ]
+   ],
+   "circa": true
+  },
+  "archive": "Church History Library",
+  "archive_location": "LR 4531 7 1"
  },
  {
   "id": "nevada1951certificate",
