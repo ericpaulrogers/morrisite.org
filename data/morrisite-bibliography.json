@@ -5084,6 +5084,32 @@
   }
  },
  {
+  "id": "green1912leaves",
+  "type": "article-journal",
+  "note": "Green, Henry. “Leaves from Life: Autobiography of Elder Henry Green.” Saints’ Herald 59 (May 15, 1912): 465–66. A Welsh convert’s memory of John Banks as a missionary in Ohio in 1855. LatterDayTruth.org.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Green",
+    "given": "Henry"
+   }
+  ],
+  "title": "Leaves from Life: Autobiography of Elder Henry Green",
+  "container-title": "Saints’ Herald",
+  "volume": "59",
+  "page": "465–66",
+  "URL": "https://latterdaytruth.org/pdf/100226.pdf#page=466",
+  "issued": {
+   "date-parts": [
+    [
+     1912,
+     5,
+     15
+    ]
+   ]
+  }
+ },
+ {
   "id": "halford1981prophecy",
   "type": "article-journal",
   "note": "Halford, Larry J., C. LeRoy Anderson, and Robert E. Clark. “Prophecy Fails Again and Again: The Morrisites.” Free Inquiry in Creative Sociology 9, no. 1 (May 1981): 5–10.",
@@ -5253,6 +5279,32 @@
    "date-parts": [
     [
      1976
+    ]
+   ]
+  }
+ },
+ {
+  "id": "kinney1937deborah",
+  "type": "article-journal",
+  "note": "Kinney, Inez. “Deborah Louisa Chapman.” Saints’ Herald 84 (November 20, 1937): 1486–89. Page 1488 recalls hearing the cannon of June 1862 from a farm near Ogden. LatterDayTruth.org.",
+  "keyword": "Articles and papers",
+  "author": [
+   {
+    "family": "Kinney",
+    "given": "Inez"
+   }
+  ],
+  "title": "Deborah Louisa Chapman",
+  "container-title": "Saints’ Herald",
+  "volume": "84",
+  "page": "1486–89",
+  "URL": "https://latterdaytruth.org/pdf/100251.pdf#page=1488",
+  "issued": {
+   "date-parts": [
+    [
+     1937,
+     11,
+     20
     ]
    ]
   }

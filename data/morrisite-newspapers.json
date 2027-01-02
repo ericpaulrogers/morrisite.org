@@ -1817,6 +1817,25 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=11721395"
  },
  {
+  "id": "saintsherald18761215",
+  "type": "article-newspaper",
+  "title": "Notes of Travel",
+  "note": "Saints’ Herald (Plano, Ill.) 23 (December 15, 1876): 752–53. “Notes of Travel,” dated Salt Lake City, November 22, 1876. Joseph Smith III, unsigned, on Davies’s followers at Genoa and Mottsville, Nevada, the child at Walla Walla, and John Parson and “Petric” at Virginia City. See the Chronology. Listed on https://morrisite.org/newspapers.html#np-1870",
+  "keyword": "Who was in command? 1870–1876",
+  "container-title": "Saints’ Herald",
+  "publisher-place": "Plano, IL",
+  "issued": {
+   "date-parts": [
+    [
+     1876,
+     12,
+     15
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100190.pdf#page=754"
+ },
+ {
   "id": "newnorthwest18750416",
   "type": "article-newspaper",
   "title": "Railroad Meeting at Gwendale",
@@ -2173,6 +2192,25 @@
   },
   "page": "4",
   "URL": "https://www.loc.gov/resource/sn84038125/1877-07-13/ed-1/?sp=4"
+ },
+ {
+  "id": "saintsherald18770715",
+  "type": "article-newspaper",
+  "title": "[Untitled item], Saints’ Herald",
+  "note": "Saints’ Herald (Plano, Ill.) 24 (July 15, 1877): 220. Letter of J. C. Clapp, Prairie City, Oregon, June 4, 1877. A Reorganized Church missionary hopes to work among “the Morrisites or Davisites, near Walla Walla.” Listed on https://morrisite.org/newspapers.html#np-1877",
+  "keyword": "Burton’s arrest and trial, 1877–1879",
+  "container-title": "Saints’ Herald",
+  "publisher-place": "Plano, IL",
+  "issued": {
+   "date-parts": [
+    [
+     1877,
+     7,
+     15
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100191.pdf#page=220"
  },
  {
   "id": "chicagotribune18770715",
@@ -4723,6 +4761,24 @@
   "URL": "https://newspapers.lib.utah.edu/details?id=15940066"
  },
  {
+  "id": "saintsherald19120515",
+  "type": "article-newspaper",
+  "title": "Leaves from Life",
+  "note": "Saints’ Herald 59 (May 15, 1912): 465–66. Henry Green, “Leaves from Life.” A Welsh convert remembers a talk with John Banks, then a missionary in Ohio, in 1855. Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Saints’ Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1912,
+     5,
+     15
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100226.pdf#page=466"
+ },
+ {
   "id": "anacondastandard19150705",
   "type": "article-newspaper",
   "title": "John Staffanson Is Killed by Lightning",
@@ -5007,6 +5063,24 @@
   },
   "page": "2",
   "URL": "https://www.newspapers.com/image/528019717/"
+ },
+ {
+  "id": "saintsherald19371120",
+  "type": "article-newspaper",
+  "title": "Deborah Louisa Chapman",
+  "note": "Saints’ Herald 84 (November 20, 1937): 1486–89. Inez Kinney, “Deborah Louisa Chapman.” Chapman, a girl on a farm near Ogden in 1862, remembered hearing the cannon at the siege (p. 1488). Listed on https://morrisite.org/newspapers.html#np-1901",
+  "keyword": "Early twentieth century, 1901–1950",
+  "container-title": "Saints’ Herald",
+  "issued": {
+   "date-parts": [
+    [
+     1937,
+     11,
+     20
+    ]
+   ]
+  },
+  "URL": "https://latterdaytruth.org/pdf/100251.pdf#page=1488"
  },
  {
   "id": "ogdenstandardexamine19480108",
